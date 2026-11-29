@@ -1,0 +1,161 @@
+{
+ "id": "016_report_cards",
+ "series": "BEFORE / AFTER",
+ "speed": 1.15,
+ "beats": [
+  {
+   "say": "Exams are over. So why are report cards still not ready?",
+   "show": {
+    "kind": "hook",
+    "place": "school",
+    "kicker": "BEFORE / AFTER",
+    "lines": [
+     "Exams: over.",
+     "Cards: waiting."
+    ],
+    "hl": [
+     "waiting."
+    ],
+    "person": [
+     "teacher",
+     "stress",
+     2
+    ],
+    "badge": "REPORT CARDS"
+   }
+  },
+  {
+   "say": "Picture a typical school office in exam season.",
+   "pause": 0.5
+  },
+  {
+   "say": "Teachers write marks on paper sheets.",
+   "show": {
+    "kind": "problem",
+    "place": "school",
+    "lines": [
+     "Marks on paper.",
+     "Typed again."
+    ],
+    "hl": [
+     "again."
+    ],
+    "papers": true,
+    "badge": "EVERY EXAM"
+   }
+  },
+  {
+   "say": "Then the office types them into Excel, for every exam."
+  },
+  {
+   "say": "And every total is checked by hand.",
+   "pause": 0.5
+  },
+  {
+   "say": "Before: marks are written, typed and checked again.",
+   "show": {
+    "kind": "compare",
+    "place": "school",
+    "before": {
+     "title": "BEFORE",
+     "lines": [
+      "Marks on paper",
+      "Typed into Excel",
+      "Totals by hand"
+     ]
+    },
+    "after": {
+     "title": "AFTER",
+     "lines": [
+      "Marks typed once",
+      "Totals and ranks",
+      "Report card ready"
+     ]
+    }
+   }
+  },
+  {
+   "say": "After: teachers type marks once, from a phone or a computer."
+  },
+  {
+   "say": "Totals, percent, rank and grade are worked out for the class.",
+   "pause": 0.5
+  },
+  {
+   "say": "In the school demo, the marks screen shows every result.",
+   "show": {
+    "kind": "screen",
+    "shot": "school-marks",
+    "device": "browser",
+    "title": [
+     "Marks in once.",
+     "Results ready."
+    ],
+    "hl": [
+     "ready."
+    ],
+    "callout": "Click a name: report card"
+   }
+  },
+  {
+   "say": "Click a name, and the report card opens, ready to print.",
+   "pause": 0.5
+  },
+  {
+   "say": "Try a live demo at resolve A I dot C C.",
+   "cap": "Try a live demo at resolveai.cc",
+   "show": {
+    "kind": "ending",
+    "lines": [
+     "Type marks once.",
+     "Not twice."
+    ],
+    "hl": [
+     "once."
+    ]
+   }
+  },
+  {
+   "say": "Follow for more."
+  }
+ ],
+ "cover": {
+  "kicker": "BEFORE / AFTER",
+  "big": [
+   "REPORT CARDS",
+   "WITHOUT EXCEL"
+  ],
+  "sub": "Type marks once",
+  "place": "school",
+  "person": [
+   "teacher",
+   "stress",
+   2
+  ]
+ },
+ "sources": [
+  {
+   "fact": "ResolveAI School Management Software page: 'Report cards take weeks. Marks are collected on paper and typed into spreadsheets for every exam.'; 'Exams and marks entry, with class results'; FAQ 'Can teachers enter marks and attendance from a phone? Yes, it runs in any browser on a phone or computer.'; 'The demo opens a working copy with sample data. View only, no sign-up.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/school-management-software",
+   "fetched": "2026-11-29"
+  },
+  {
+   "fact": "ResolveAI guide 'Excel vs School Management Software': 'Marks and results: Collected on paper, typed per exam' vs 'Entered once, results by class'; 'attendance or marks entry takes minutes to learn.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/compare/spreadsheets-vs-school-software",
+   "fetched": "2026-11-29"
+  },
+  {
+   "fact": "School demo Exams & marks screen (school.resolveai.cc, sample data): 'Marks & results' table with Total, %, Rank and Grade per student, 'Click a name for the report card.'; the report card sheet has a Print button (client/src/pages/Marks.tsx, read on this date; matches assets/shots/school-marks)",
+   "url": "https://school.resolveai.cc",
+   "fetched": "2026-11-29"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-11-29T20:30:00+05:30",
+  "instagram_caption": "Exams are over. So why are report cards still not ready?\n\nIn a typical school office, teachers write marks on paper, the office types them into Excel for every exam, and every total is checked by hand. The same marks get handled again and again. This is a typical example, not a real school.\n\nLet teachers type marks once, from a phone or a computer, and let the system work out totals, percent, rank and grade for the class. Then each report card opens in a click, ready to print.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: ResolveAI School Management Software page and the Excel vs school software guide.\n\nHow does your school prepare report cards today?\n\n#resolveai #schoolmanagement #reportcard #education #schoolerp",
+  "youtube_title": "Report Card Week at a School: Paper and Excel vs One System",
+  "youtube_description": "In a typical school, marks are written on paper, typed into Excel for every exam and totals are checked by hand. On one system, teachers type marks once from a phone or computer, totals, percent, rank and grade are worked out, and each report card opens in a click, ready to print. The school is a typical example, not a real client.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• ResolveAI, \"School Management Software (Fees, Attendance, Marks)\" (fetched Nov 29, 2026)\n• ResolveAI, \"Excel vs School Management Software: Which Does Your School Need?\" (fetched Nov 29, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Education"
+ }
+}
