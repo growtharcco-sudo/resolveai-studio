@@ -1,0 +1,6 @@
+{
+ "post_at": "2026-12-01T09:30:00+05:30",
+ "text": "Why does your fastest selling item always run out first?\n\nOften, because reordering is done from memory.\n\nPicture a typical distributor on a Monday morning. A shop orders 20 bags of tur dal. Only 12 are left, and the supplier takes 7 days. This is a typical example, not a real client.\n\nThe fix is a reorder level for every item:\n• Reorder level = average daily sales x lead time in days, plus safety stock.\n• Sell 40 a day, wait 7 days for the supplier, keep 100 spare.\n• 40 x 7 + 100 = 380. When stock falls to 380, you order.\n\nIn our trading demo, with sample data and no sign-up, one tick shows every item below its reorder level.\n\nWatch the short version:\nhttps://youtube.com/shorts/hxyipypJ3W4\n\nHow do you decide when to reorder your fastest selling item?\n\n#ERP #Distribution #InventoryManagement",
+ "link": "https://youtube.com/shorts/hxyipypJ3W4",
+ "image": "linkedin/L007_reorder_level.jpg"
+}

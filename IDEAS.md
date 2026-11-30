@@ -20,3 +20,4 @@ Rotate industries and series. Examples are typical examples, never real clients.
 - N STEPS: 4 steps to move from Excel to a system without stopping work. Any.
 - [used 011] ONE SCREEN: pharmacy expiry on the hospital demo (Indian J Pharmacol 2016 survey, 53% of pharmacists). Hospital.
 - [used 016] BEFORE / AFTER: report card week in a school, marks on paper and Excel vs marks typed once on the marks screen. School.
+- [used 017] MONEY LEAK: IPD charges missed at discharge (ResolveAI blog worked example, typical example). Hospital.
