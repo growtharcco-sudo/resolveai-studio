@@ -1,0 +1,6 @@
+{
+ "post_at": "2026-12-02T09:30:00+05:30",
+ "text": "Your store shows 585 kg of raw material. Can you actually use it?\n\nOften, no. Stock on hand is not the stock you can plan with.\n\nSome of it is already promised to open sales orders and work orders. Some more is on the way from suppliers. The number that matters is net stock:\n\nNet stock = on hand + incoming - committed.\n\nIn our factory ERP demo, with sample data, one raw material shows 585 kg on hand, 9,772 kg incoming and 12,218 kg committed. Net stock is minus 1,860 kg. The planning screen suggests buying 4,860 kg to get back to the reorder level of 3,000 kg.\n\nWhat to do this week:\n• Before you promise a delivery date, check net stock, not on hand.\n• Before you raise a purchase order, check what is already incoming.\n• Flag every item where net stock is below its reorder level.\n\nSource: the Planning screen in the ResolveAI factory ERP demo (sample data, not a real client). Open it with no sign-up:\nhttps://www.resolveai.cc/manufacturing-erp\n\nDo you plan purchases from on hand stock or from net stock?\n\n#ERP #Manufacturing #InventoryManagement",
+ "link": "https://www.resolveai.cc/manufacturing-erp",
+ "image": "linkedin/L008_net_stock.jpg"
+}

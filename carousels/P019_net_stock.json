@@ -1,0 +1,50 @@
+{
+ "id": "P019_net_stock",
+ "type": "image",
+ "series": "ONE SCREEN",
+ "slides": [
+  {
+   "kind": "point",
+   "n": 1,
+   "title": "Plan from net stock, not on hand",
+   "shot": "factory-planning",
+   "hl": [
+    "net",
+    "stock,"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "fact": "Factory ERP demo Planning screen (sample data, Sahyadri Polymers demo): columns On hand, Incoming, Committed, Net, Reorder at, Suggested; row PP Scrap Natural (sorted): on hand 585.015, incoming 9,772.485, committed 12,217.5, net -1,860, reorder at 3,000, suggested 4,860 KG. server/src/lib/plan.ts: 'Net-requirement planning: on hand + incoming - committed, compared with the reorder level'; committed = open sales orders + work order needs; incoming = open purchase orders + work order output; suggest = reorder level - net. (code read on this date; matches assets/shots/factory-planning)",
+   "url": "https://erp.resolveai.cc",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Manufacturing ERP page: 'A planning screen that says what to buy and what to make next'; the demo opens with sample data, no sign-up. (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/manufacturing-erp",
+   "fetched": "2026-12-01"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(585.015)",
+   "expect": "585",
+   "note": "kg on hand, demo sample data"
+  },
+  {
+   "expr": "round(585.015 + 9772.485 - 12217.5)",
+   "expect": "-1860",
+   "note": "net = on hand + incoming - committed, demo row PP Scrap Natural"
+  },
+  {
+   "expr": "3000 - (-1860)",
+   "expect": "4860",
+   "note": "suggested buy = reorder level 3,000 - net"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-02T11:00:00+05:30",
+  "instagram_caption": "Your store shows 585 kg on hand. Can you actually use it?\n\nStock on hand is not stock you can use. Some of it is already promised to sales orders and work orders, and some is still on the way from suppliers. Net stock = on hand + incoming - committed. In our factory demo, with sample data, one raw material shows 585 kg on hand but nets to minus 1,860 kg, so the screen suggests buying 4,860 kg to get back to its reorder level of 3,000.\n\nCheck net stock, not on hand, before you promise a delivery date or place a purchase order.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: ResolveAI factory ERP demo, Planning screen (sample data).\n\nDo you plan purchases from on hand stock or from net stock?\n\n#resolveai #manufacturing #inventorymanagement #productionplanning #msme"
+ }
+}
