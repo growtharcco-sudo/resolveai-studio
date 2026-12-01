@@ -1,0 +1,228 @@
+{
+ "id": "018_bill_to_ship_to",
+ "series": "QUICK FACT",
+ "speed": 1.15,
+ "beats": [
+  {
+   "say": "The goods never left Maharashtra. So why is the invoice I G S T?",
+   "cap": "The goods never left Maharashtra. So why is the invoice IGST?",
+   "show": {
+    "kind": "hook",
+    "place": "warehouse",
+    "kicker": "QUICK FACT",
+    "lines": [
+     "Same state.",
+     "Still IGST."
+    ],
+    "hl": [
+     "IGST."
+    ],
+    "person": [
+     "owner",
+     "stress",
+     1
+    ],
+    "badge": "GST INVOICE"
+   }
+  },
+  {
+   "say": "Picture a typical distributor in Thane.",
+   "pause": 0.4
+  },
+  {
+   "say": "A buyer in Ahmedabad says: bill us, but deliver to our shop in Nashik.",
+   "show": {
+    "kind": "story",
+    "place": "warehouse",
+    "sub": "TYPICAL EXAMPLE",
+    "person": [
+     "clerk",
+     "phone",
+     2
+    ],
+    "bubble": [
+     "Bill us in Ahmedabad.",
+     "Ship to our",
+     "Nashik shop."
+    ],
+    "reply": [
+     "Nashik? So",
+     "CGST + SGST."
+    ]
+   }
+  },
+  {
+   "say": "The clerk sees Nashik, and adds C G S T plus S G S T.",
+   "cap": "The clerk sees Nashik, and adds CGST plus SGST.",
+   "pause": 0.4
+  },
+  {
+   "say": "That is wrong.",
+   "pause": 0.5
+  },
+  {
+   "say": "G S T looks at the place of supply, not the truck.",
+   "cap": "GST looks at the place of supply, not the truck.",
+   "show": {
+    "kind": "steps",
+    "title": "Place of supply",
+    "steps": [
+     [
+      "check",
+      "Same state: CGST + SGST"
+     ],
+     [
+      "truck",
+      "Other state: IGST"
+     ],
+     [
+      "user",
+      "Bill to, ship to: buyer's state"
+     ]
+    ],
+    "hl": 2,
+    "place": "office"
+   }
+  },
+  {
+   "say": "Another state? I G S T, at the full rate.",
+   "cap": "Another state? IGST, at the full rate."
+  },
+  {
+   "say": "Bill to, ship to? The buyer's own state decides.",
+   "pause": 0.5
+  },
+  {
+   "say": "On a one lakh rupee sale at eighteen percent, the tax is eighteen thousand rupees.",
+   "cap": "On a ₹1 lakh sale at 18%, the tax is ₹18,000.",
+   "show": {
+    "kind": "number",
+    "to": 18000,
+    "prefix": "₹",
+    "indian": true,
+    "label": "Tax on ₹1 lakh at 18%",
+    "sub": "All IGST, not 9% + 9%",
+    "color": "gold",
+    "place": "city"
+   }
+  },
+  {
+   "say": "The buyer is in Gujarat, so all of it is I G S T, not nine plus nine.",
+   "cap": "The buyer is in Gujarat, so all of it is IGST, not 9 + 9.",
+   "pause": 0.5
+  },
+  {
+   "say": "In the trading demo, each invoice takes its tax from the buyer's state.",
+   "show": {
+    "kind": "screen",
+    "shot": "trading-sales",
+    "device": "browser",
+    "title": [
+     "Tax set by the",
+     "buyer's state."
+    ],
+    "hl": [
+     "state."
+    ],
+    "callout": "CGST + SGST or IGST",
+    "place": "warehouse"
+   }
+  },
+  {
+   "say": "Save every buyer with the right state once, and the clerk never picks by hand.",
+   "pause": 0.5
+  },
+  {
+   "say": "Try a live demo at resolve A I dot C C.",
+   "cap": "Try a live demo at resolveai.cc",
+   "show": {
+    "kind": "ending",
+    "lines": [
+     "Right state.",
+     "Right tax."
+    ],
+    "hl": [
+     "tax."
+    ]
+   }
+  },
+  {
+   "say": "Follow for more."
+  }
+ ],
+ "cover": {
+  "kicker": "QUICK FACT",
+  "big": [
+   "SAME STATE,",
+   "STILL IGST"
+  ],
+  "sub": "Bill to, ship to GST invoices",
+  "place": "warehouse",
+  "person": [
+   "owner",
+   "stress",
+   1
+  ]
+ },
+ "sources": [
+  {
+   "fact": "The Integrated Goods and Services Tax Act, 2017 [As on 23rd May, 2025], published by Maharashtra GST Department. Section 7(1): supply of goods where the location of the supplier and the place of supply are in two different States is inter-State. Section 8(1): same State is intra-State. Section 7(5)(b): supply to or by an SEZ developer or SEZ unit is inter-State. Section 10(1)(b): where goods are delivered by the supplier to a recipient or any other person on the direction of a third person, it shall be deemed that the said third person has received the goods and the place of supply shall be the principal place of business of such person.",
+   "url": "https://www.mahagst.gov.in/public/uploads/mvatservices/1760513935IGST_Act.pdf",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "CBIC flier 'Integrated Goods and Services Tax': 'the kind of tax to be paid (IGST or CGST+SGST) depends on' whether the supply is inter-State or intra-State; intra-State is where the location of the supplier and the place of supply are in the same State; place of supply table under Section 10: goods delivered on the direction of a third person, place of supply is the principal place of business of such person.",
+   "url": "https://cbic-gst.gov.in/hindi/pdf/e-version-igst-fliers/eflier-IGST-23062017.pdf",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "ResolveAI blog 'GST Invoice: CGST + SGST vs IGST Explained for Manufacturers' (2026-11-30): on an item taxed at 18%, a sale within your state shows 9% CGST and 9% SGST, a sale to another state shows 18% IGST; worked example with taxable value ₹1,00,000 at 18%: IGST ₹18,000 or CGST ₹9,000 + SGST ₹9,000; bill-to ship-to: place of supply is the buyer's principal place of business; usual cause of errors is a wrong state in the party master. (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/blog/gst-invoice-cgst-sgst-vs-igst",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Trading demo (trading.resolveai.cc, sample data, Shree Ganesh Distributors, GST state 27 Maharashtra) runs the same ERP code: server/src/lib/docs.ts computes invoice totals with totals(rows, p.stateCode === s.stateCode), and core.ts splits tax into CGST + SGST half each when intra-State, else IGST at the full rate. Sales screen has a Tax invoices tab (matches assets/shots/trading-sales). Manufacturing ERP page: 'GST invoices with CGST + SGST or IGST picked by the buyer's state'. (code and page read on this date)",
+   "url": "https://www.resolveai.cc/manufacturing-erp",
+   "fetched": "2026-12-01"
+  }
+ ],
+ "math": [
+  {
+   "expr": "100000",
+   "expect": "100000",
+   "note": "₹1 lakh taxable value, blog worked example (typical example)"
+  },
+  {
+   "expr": "1",
+   "expect": "1",
+   "note": "₹1 lakh"
+  },
+  {
+   "expr": "18",
+   "expect": "18",
+   "note": "GST rate in the example"
+  },
+  {
+   "expr": "100000 * 18 / 100",
+   "expect": "18000.0",
+   "note": "IGST at the full rate on ₹1 lakh"
+  },
+  {
+   "expr": "18 / 2",
+   "expect": "9.0",
+   "note": "CGST and SGST are half the rate each"
+  },
+  {
+   "expr": "9 + 9",
+   "expect": "18",
+   "note": "9% + 9% equals the same 18%"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-01T20:30:00+05:30",
+  "instagram_caption": "The goods never left Maharashtra. So why is the invoice IGST?\n\nPicture a typical distributor in Thane. A buyer in Ahmedabad says: bill us, but deliver to our shop in Nashik. Under GST, when goods are delivered on the buyer's direction to another person, the place of supply is the buyer's principal place of business. The buyer is in Gujarat, so a ₹1 lakh sale at 18% carries ₹18,000 IGST, not 9% CGST plus 9% SGST. This is a typical example, not a real client.\n\nSave every buyer with the correct GSTIN and state, and let the invoice pick the tax type. For unusual cases, check with your tax adviser.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: IGST Act 2017, sections 7, 8 and 10; CBIC IGST flier; ResolveAI blog on CGST + SGST vs IGST.\n\nWho picks the tax type on invoices in your business today?\n\n#resolveai #gst #gstinvoice #distribution #msme",
+  "youtube_title": "Same State, Still IGST: The Bill To, Ship To GST Rule",
+  "youtube_description": "A typical distributor in Thane gets an order from a buyer in Ahmedabad, to be delivered to the buyer's shop in Nashik. Under section 10(1)(b) of the IGST Act, the place of supply is the buyer's principal place of business, so a ₹1 lakh sale at 18% carries ₹18,000 IGST, not CGST plus SGST. The distributor is a typical example, not a real client; check unusual cases with your tax adviser.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• Maharashtra GST Department, \"The Integrated Goods and Services Tax Act, 2017\" (fetched Dec 1, 2026)\n• CBIC, \"Integrated Goods and Services Tax\" flier (fetched Dec 1, 2026)\n• ResolveAI, \"GST Invoice: CGST + SGST vs IGST Explained for Manufacturers\" (fetched Dec 1, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #GST"
+ }
+}
