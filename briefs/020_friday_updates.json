@@ -1,0 +1,45 @@
+{
+ "id": "020_friday_updates",
+ "series": "BEFORE / AFTER",
+ "speed": 1.15,
+ "beats": [
+  {"say": "Why does your agency lose every Friday to client updates?",
+   "show": {"kind": "hook", "place": "office", "kicker": "BEFORE / AFTER", "lines": ["Fridays lost", "to updates?"], "hl": ["updates?"], "person": ["staff", "stress", 2], "badge": "CLIENT UPDATES"}},
+  {"say": "Picture a typical agency on a Friday afternoon.", "pause": 0.5},
+  {"say": "Every client wants to know how their work is going.",
+   "show": {"kind": "story", "place": "office", "sub": "A TYPICAL AGENCY", "person": ["staff", "phone", 1], "bubble": ["Client: Quick", "update on this", "month's posts?"], "reply": ["Checking chats,", "will revert."]}},
+  {"say": "So the account manager scrolls WhatsApp, email and spreadsheets.", "pause": 0.5},
+  {"say": "And builds the same update again, every single week.",
+   "show": {"kind": "problem", "place": "office", "lines": ["Same update.", "Every week."], "hl": ["Every", "week."], "papers": true, "badge": "FRIDAY GONE"}},
+  {"say": "Because the status lives in chats, not in one place.", "pause": 0.5},
+  {"say": "Before: status is hunted down in chats, emails and sheets.",
+   "show": {"kind": "compare", "place": "office",
+    "before": {"title": "BEFORE", "lines": ["Status in chats", "Copied to sheets", "Rebuilt weekly"]},
+    "after": {"title": "AFTER", "lines": ["Work in one place", "Progress live", "Late work flagged"]}}},
+  {"say": "After: every deliverable has an owner, a due date and a status."},
+  {"say": "So each project's progress is already up to date.", "pause": 0.5},
+  {"say": "In the agency demo, the projects screen shows every client's work.",
+   "show": {"kind": "screen", "shot": "hub-projects", "device": "browser", "title": ["Every client,", "one screen"], "hl": ["one", "screen"], "callout": "Done, to do and late"}},
+  {"say": "How much is done, and what is running late.", "pause": 0.5},
+  {"say": "Try a live demo at resolve A I dot C C.", "cap": "Try a live demo at resolveai.cc",
+   "show": {"kind": "ending", "lines": ["Get your", "Fridays back."], "hl": ["Fridays", "back."]}},
+  {"say": "Follow for more."}
+ ],
+ "cover": {"kicker": "BEFORE / AFTER", "big": ["CLIENT UPDATES", "EVERY FRIDAY?"], "sub": "Stop rebuilding them each week", "place": "office", "person": ["staff", "stress", 2]},
+ "sources": [
+  {"fact": "ResolveAI Agency Hub page: 'Reporting eats Fridays. Account managers rebuild the same client updates every week.'; 'Delivery lives in chats. Who is doing what for which client is spread across WhatsApp, email and spreadsheets.'; 'Deliverables with owners, due dates and status'; 'Overdue and due-this-week views for the whole team'; 'Automations for instant lead replies and client reports (optional)'; 'The demo opens a working copy with sample data. View only, no sign-up.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/agency-management-software",
+   "fetched": "2026-12-02"},
+  {"fact": "Agency Hub demo Projects screen (hub.resolveai.cc, sample data): one row per client project with Type (Retainer or One-off), Lead, Progress shown as '<done>/<total> done' plus '<n> late' for overdue deliverables, Ends, Budget and Status (client/src/pages/Projects.tsx, read on this date; matches assets/shots/hub-projects)",
+   "url": "https://hub.resolveai.cc",
+   "fetched": "2026-12-02"}
+ ],
+ "math": [],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-02T20:30:00+05:30",
+  "instagram_caption": "Why does your agency lose every Friday to client updates?\n\nPicture a typical agency: every client wants to know how their work is going, so the account manager scrolls WhatsApp, email and spreadsheets and builds the same update again, every week. The status lives in chats, not in one place. This is a typical example, not a real client.\n\nGive every deliverable an owner, a due date and a status in one place. Then each project's progress, and what is running late, is already up to date when the client asks.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: ResolveAI Agency Hub product page and demo.\n\nHow long does your team spend on client updates each week?\n\n#resolveai #agencylife #digitalagency #clientmanagement #agencyowner",
+  "youtube_title": "Client Updates Every Friday: Chats and Sheets vs One System",
+  "youtube_description": "In a typical agency, the account manager scrolls WhatsApp, email and spreadsheets every Friday to rebuild the same client update. With every deliverable in one place, with an owner, a due date and a status, the Agency Hub projects screen shows each client's progress and late work, already up to date. This is a typical example, not a real client.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• ResolveAI, \"Agency Management Software: Leads, Clients & Deliverables\" (fetched Dec 2, 2026)\n• ResolveAI Agency Hub live demo, Projects screen (fetched Dec 2, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #AgencyLife"
+ }
+}

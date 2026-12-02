@@ -22,3 +22,4 @@ Rotate industries and series. Examples are typical examples, never real clients.
 - [used 016] BEFORE / AFTER: report card week in a school, marks on paper and Excel vs marks typed once on the marks screen. School.
 - [used 017] MONEY LEAK: IPD charges missed at discharge (ResolveAI blog worked example, typical example). Hospital.
 - [used 018] QUICK FACT: bill to, ship to GST invoice, same state but IGST (IGST Act s.10(1)(b), ResolveAI GST blog). Distributor.
+- [used 020] BEFORE / AFTER: client updates every Friday, rebuilt from chats vs the Projects screen (progress and late work). Agency.
