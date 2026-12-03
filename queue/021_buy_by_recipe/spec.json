@@ -1,0 +1,606 @@
+{
+ "id": "021_buy_by_recipe",
+ "series": "3 STEPS",
+ "voice": "am_liam",
+ "speed": 1.15,
+ "header": "3 STEPS",
+ "phrases": [
+  {
+   "say": "A big order lands. Do you know what to buy?",
+   "cap": "A big order lands. Do you know what to buy?",
+   "pause": 0.18
+  },
+  {
+   "say": "Guess, and you run short halfway through a batch.",
+   "cap": "Guess, and you run short halfway through a batch.",
+   "pause": 0.5
+  },
+  {
+   "say": "Step one: write the recipe once, with the loss in it.",
+   "cap": "Step one: write the recipe once, with the loss in it.",
+   "pause": 0.18
+  },
+  {
+   "say": "Step two: multiply it by the batches you plan.",
+   "cap": "Step two: multiply it by the batches you plan.",
+   "pause": 0.18
+  },
+  {
+   "say": "Step three: subtract stock in hand and on the way. Buy only the gap.",
+   "cap": "Step three: subtract stock in hand and on the way. Buy only the gap.",
+   "pause": 0.5
+  },
+  {
+   "say": "Take a typical spice mix recipe.",
+   "cap": "Take a typical spice mix recipe.",
+   "pause": 0.18
+  },
+  {
+   "say": "Sixty chilli, twenty five coriander, thirteen cumin, four salt.",
+   "cap": "60 chilli, 25 coriander, 13 cumin, 4 salt.",
+   "pause": 0.18
+  },
+  {
+   "say": "Plan ten batches, and you need six hundred kilos of chilli.",
+   "cap": "Plan 10 batches, and you need 600 kg of chilli.",
+   "pause": 0.5
+  },
+  {
+   "say": "In the factory demo, the planning screen does this math.",
+   "cap": "In the factory demo, the planning screen does this math.",
+   "pause": 0.18
+  },
+  {
+   "say": "It counts what open work orders will use, and suggests what to buy.",
+   "cap": "It counts what open work orders will use, and suggests what to buy.",
+   "pause": 0.5
+  },
+  {
+   "say": "Try a live demo at resolve A I dot C C.",
+   "cap": "Try a live demo at resolveai.cc",
+   "pause": 0.18
+  },
+  {
+   "say": "Follow for more.",
+   "cap": "Follow for more.",
+   "pause": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "place": "factory",
+   "dim": 0.15,
+   "els": [
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "3 STEPS"
+      ],
+      "kw": {
+       "size": 42
+      }
+     },
+     "x": 540.0,
+     "y": 300,
+     "at": -1,
+     "anim": "pop",
+     "delay": 0
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Big order.",
+      "What to buy?"
+     ],
+     "hl": [
+      "What",
+      "to",
+      "buy?"
+     ],
+     "size": 104,
+     "x": 540.0,
+     "y": 370,
+     "at": -1,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "person",
+      "args": [
+       "owner",
+       "stress",
+       1
+      ],
+      "kw": {
+       "scale": 1.3
+      }
+     },
+     "x": 760,
+     "y": 981.0,
+     "at": -1,
+     "anim": "rise",
+     "delay": 0,
+     "float": 0
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "BUYING BY GUESS"
+      ],
+      "kw": {
+       "size": 50,
+       "bg": [
+        228,
+        87,
+        46
+       ],
+       "fg": [
+        255,
+        255,
+        255
+       ]
+      }
+     },
+     "x": 330,
+     "y": 1180,
+     "at": 1,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "until": 2,
+   "kind": "hook",
+   "seed": 3
+  },
+  {
+   "place": "factory",
+   "dim": 0.6,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "3 steps"
+     ],
+     "hl": [],
+     "size": 84,
+     "x": 540.0,
+     "y": 290,
+     "at": 2,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "card",
+      "args": [
+       null,
+       [
+        "Write the recipe once"
+       ]
+      ],
+      "kw": {
+       "w": 800,
+       "size": 52,
+       "accent": [
+        46,
+        196,
+        182
+       ],
+       "dark": true
+      }
+     },
+     "x": 600.0,
+     "y": 600,
+     "at": 2,
+     "anim": "left",
+     "delay": 0.15
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "icon",
+      "args": [
+       "paper"
+      ],
+      "kw": {
+       "size": 130,
+       "bg": [
+        46,
+        196,
+        182
+       ]
+      }
+     },
+     "x": 150,
+     "y": 600,
+     "at": 2,
+     "anim": "pop",
+     "delay": 0.05
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "card",
+      "args": [
+       null,
+       [
+        "Multiply by batches"
+       ]
+      ],
+      "kw": {
+       "w": 800,
+       "size": 52,
+       "accent": [
+        46,
+        196,
+        182
+       ],
+       "dark": true
+      }
+     },
+     "x": 600.0,
+     "y": 800,
+     "at": 3,
+     "anim": "left",
+     "delay": 0.15
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "icon",
+      "args": [
+       "chart"
+      ],
+      "kw": {
+       "size": 130,
+       "bg": [
+        46,
+        196,
+        182
+       ]
+      }
+     },
+     "x": 150,
+     "y": 800,
+     "at": 3,
+     "anim": "pop",
+     "delay": 0.05
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "card",
+      "args": [
+       null,
+       [
+        "Buy only the gap"
+       ]
+      ],
+      "kw": {
+       "w": 800,
+       "size": 52,
+       "accent": [
+        201,
+        162,
+        39
+       ],
+       "dark": false
+      }
+     },
+     "x": 600.0,
+     "y": 1000,
+     "at": 4,
+     "anim": "left",
+     "delay": 0.15
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "icon",
+      "args": [
+       "box"
+      ],
+      "kw": {
+       "size": 130,
+       "bg": [
+        201,
+        162,
+        39
+       ]
+      }
+     },
+     "x": 150,
+     "y": 1000,
+     "at": 4,
+     "anim": "pop",
+     "delay": 0.05
+    }
+   ],
+   "until": 5,
+   "kind": "steps",
+   "seed": 4
+  },
+  {
+   "place": "factory",
+   "dim": 0.62,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "In, for 100 kg out"
+     ],
+     "hl": [],
+     "size": 76,
+     "x": 540.0,
+     "y": 470,
+     "at": 5,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "count",
+     "to": 102,
+     "prefix": "",
+     "suffix": " kg",
+     "dec": 0,
+     "indian": false,
+     "size": 210,
+     "x": 540.0,
+     "y": 700,
+     "color": "gold",
+     "at": 5,
+     "delay": 0.15,
+     "dur": 1.1
+    },
+    {
+     "type": "head",
+     "lines": [
+      "60 chilli, 25 coriander,",
+      "13 cumin, 4 salt"
+     ],
+     "hl": [],
+     "size": 60,
+     "x": 540.0,
+     "y": 1040,
+     "at": 6,
+     "delay": 0.1,
+     "align": "center",
+     "color": "white"
+    }
+   ],
+   "until": 8,
+   "kind": "number",
+   "seed": 5
+  },
+  {
+   "place": "office",
+   "dim": 0.7,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "What to buy,",
+      "what to make"
+     ],
+     "hl": [
+      "buy,"
+     ],
+     "size": 80,
+     "x": 540.0,
+     "y": 230,
+     "at": 8,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "browser",
+      "args": [
+       "assets/shots/factory-planning-1600.webp"
+      ],
+      "kw": {
+       "w": 960
+      }
+     },
+     "x": 540.0,
+     "y": 860,
+     "at": 8,
+     "anim": "rise",
+     "delay": 0.1
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "Recipe x orders, minus stock"
+      ],
+      "kw": {
+       "size": 46
+      }
+     },
+     "x": 540.0,
+     "y": 1315,
+     "at": 9,
+     "anim": "pop",
+     "delay": 0.2
+    }
+   ],
+   "until": 10,
+   "kind": "screen",
+   "seed": 6
+  },
+  {
+   "place": "city",
+   "dim": 0.55,
+   "no_caps": true,
+   "els": [
+    {
+     "type": "img",
+     "make": {
+      "fn": "logo",
+      "args": [],
+      "kw": {
+       "size": 190
+      }
+     },
+     "x": 540.0,
+     "y": 420,
+     "at": 10,
+     "anim": "pop",
+     "delay": 0
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Buy by recipe,",
+      "not by guess."
+     ],
+     "hl": [
+      "not",
+      "by",
+      "guess."
+     ],
+     "size": 90,
+     "x": 540.0,
+     "y": 600,
+     "at": 10,
+     "delay": 0.2,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "Try a live demo: resolveai.cc"
+      ],
+      "kw": {
+       "size": 46
+      }
+     },
+     "x": 540.0,
+     "y": 1000,
+     "at": 10,
+     "anim": "pop",
+     "delay": 0.6
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Follow for more"
+     ],
+     "hl": [],
+     "size": 56,
+     "x": 540.0,
+     "y": 1120,
+     "at": 11,
+     "delay": 0.3,
+     "align": "center",
+     "color": "white"
+    }
+   ],
+   "until": "end",
+   "kind": "ending",
+   "seed": 7
+  }
+ ],
+ "cover": {
+  "kicker": "3 STEPS",
+  "big": [
+   "BIG ORDER?",
+   "BUY BY RECIPE"
+  ],
+  "sub": "Recipe x batches, minus stock",
+  "place": "factory",
+  "person": [
+   "owner",
+   "point",
+   1
+  ]
+ },
+ "sources": [
+  {
+   "fact": "ResolveAI glossary, 'What is a bill of materials (BOM)?': 'the recipe for a product: the list of every raw material, component and packing item needed to make one unit or one batch'; contains 'The expected process loss'; example: 'A BOM for a 100 kg batch of spice mix: 60 kg chilli, 25 kg coriander, 13 kg cumin and 4 kg salt. That is 102 kg going in for 100 kg coming out, a planned loss of about 2%.'; 'Planning: multiply the BOM by the batches you plan and you know what to buy.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/glossary/bill-of-materials",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "ResolveAI Factory ERP page: 'Bills of material (recipes) with process loss built in'; 'Production batches (work orders) that consume material'; 'A planning screen that says what to buy and what to make next'; 'The demo opens a working copy with sample data. View only, no sign-up.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/manufacturing-erp",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "Factory demo Planning screen (erp.resolveai.cc, sample data): columns On hand, Incoming, Committed, Net, Reorder at, Suggested; the app source computes net = on hand + incoming - committed, where committed includes material needed by open work orders from their recipes (with scrap %), and suggests buy or make up to the reorder level (server/src/lib/plan.ts, read on this date)",
+   "url": "https://erp.resolveai.cc",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-03T20:30:00+05:30",
+  "instagram_caption": "A big order lands. Do you know what to buy?\n\nWhen raw material is bought by guess, a batch can run short halfway through. A bill of materials is the recipe for one batch, with the expected loss built in. A typical spice mix needs 102 kg in for 100 kg out: 60 kg chilli, 25 coriander, 13 cumin and 4 salt. Plan 10 batches and you need 600 kg of chilli. This is a typical example, not a real client.\n\n3 steps: write the recipe once, multiply it by the batches you plan, then subtract stock in hand and on the way and buy only the gap. In our factory demo, the planning screen does this math for open work orders.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: ResolveAI glossary (bill of materials) and Factory ERP page.\n\nHow does your plant decide how much raw material to buy for a big order?\n\n#resolveai #manufacturing #billofmaterials #msme #factory",
+  "youtube_title": "Big Order Coming? 3 Steps to Know What Raw Material to Buy",
+  "youtube_description": "Buying raw material by guess means batches run short. Write the recipe (bill of materials) once with the loss in it, multiply it by the batches you plan, then buy only the gap after stock in hand and on the way. The spice mix recipe is a typical example from the ResolveAI glossary, not a real client.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• ResolveAI, \"What Is a Bill of Materials (BOM)? Meaning and Example\" (fetched Dec 3, 2026)\n• ResolveAI, \"Manufacturing ERP for Small & Mid-Size Factories in India\" (fetched Dec 3, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Manufacturing"
+ },
+ "math": [
+  {
+   "expr": "60 + 25 + 13 + 4",
+   "expect": "102",
+   "note": "spice mix BOM inputs in kg, ResolveAI glossary example (typical example)"
+  },
+  {
+   "expr": "100",
+   "expect": "100",
+   "note": "kg of output per batch in the glossary example"
+  },
+  {
+   "expr": "round((102 - 100) / 102 * 100)",
+   "expect": "2",
+   "note": "planned loss about 2%, glossary example"
+  },
+  {
+   "expr": "60",
+   "expect": "60",
+   "note": "kg chilli per batch"
+  },
+  {
+   "expr": "25",
+   "expect": "25",
+   "note": "kg coriander per batch"
+  },
+  {
+   "expr": "13",
+   "expect": "13",
+   "note": "kg cumin per batch"
+  },
+  {
+   "expr": "4",
+   "expect": "4",
+   "note": "kg salt per batch"
+  },
+  {
+   "expr": "10 * 60",
+   "expect": "600",
+   "note": "typical example: 10 batches x 60 kg chilli"
+  },
+  {
+   "expr": "3",
+   "expect": "3",
+   "note": "three steps in the Reel"
+  }
+ ]
+}

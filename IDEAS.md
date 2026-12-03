@@ -17,9 +17,10 @@ Rotate industries and series. Examples are typical examples, never real clients.
 - [used 009] ONE SCREEN: attendance in one tap on the school demo. School.
 - [used 015] MONEY LEAK: production wastage nobody records. Factory. (process loss, ResolveAI glossary example)
 - [used 006] QUICK FACT: how many businesses use AI (find a sourced survey, India or global). Office.
-- N STEPS: 4 steps to move from Excel to a system without stopping work. Any.
+- [used C014] N STEPS: 4 steps to move from Excel to a system without stopping work. Any.
 - [used 011] ONE SCREEN: pharmacy expiry on the hospital demo (Indian J Pharmacol 2016 survey, 53% of pharmacists). Hospital.
 - [used 016] BEFORE / AFTER: report card week in a school, marks on paper and Excel vs marks typed once on the marks screen. School.
 - [used 017] MONEY LEAK: IPD charges missed at discharge (ResolveAI blog worked example, typical example). Hospital.
 - [used 018] QUICK FACT: bill to, ship to GST invoice, same state but IGST (IGST Act s.10(1)(b), ResolveAI GST blog). Distributor.
 - [used 020] BEFORE / AFTER: client updates every Friday, rebuilt from chats vs the Projects screen (progress and late work). Agency.
+- [used 021] 3 STEPS: buy raw material by recipe (BOM x batches, minus stock), spice mix glossary example, planning screen. Factory.
