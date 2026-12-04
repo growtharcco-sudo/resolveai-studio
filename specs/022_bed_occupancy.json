@@ -1,0 +1,473 @@
+{
+ "id": "022_bed_occupancy",
+ "series": "QUICK FACT",
+ "voice": "am_liam",
+ "speed": 1.15,
+ "header": "QUICK FACT",
+ "phrases": [
+  {
+   "say": "Your hospital beds are ninety percent full. Is that good news?",
+   "cap": "Your hospital beds are 90% full. Is that good news?",
+   "pause": 0.18
+  },
+  {
+   "say": "A full ward looks like good business. Not always.",
+   "cap": "A full ward looks like good business. Not always.",
+   "pause": 0.5
+  },
+  {
+   "say": "A study in the B M J modelled how hospitals use beds.",
+   "cap": "A study in the BMJ modelled how hospitals use beds.",
+   "pause": 0.18
+  },
+  {
+   "say": "Risks show up when average occupancy goes above eighty five percent.",
+   "cap": "Risks show up when average occupancy goes above 85%.",
+   "pause": 0.18
+  },
+  {
+   "say": "At ninety percent or more, expect regular bed shortages.",
+   "cap": "At 90% or more, expect regular bed shortages.",
+   "pause": 0.5
+  },
+  {
+   "say": "Here is how to work yours out. Take a typical fifty bed hospital.",
+   "cap": "Here is how to work yours out. Take a typical 50 bed hospital.",
+   "pause": 0.18
+  },
+  {
+   "say": "Thirty days gives one thousand five hundred bed days.",
+   "cap": "30 days gives 1,500 bed days.",
+   "pause": 0.18
+  },
+  {
+   "say": "Patients used one thousand two hundred. That is eighty percent.",
+   "cap": "Patients used 1,200. That is 80%.",
+   "pause": 0.5
+  },
+  {
+   "say": "In the hospital demo, the dashboard shows beds occupied.",
+   "cap": "In the hospital demo, the dashboard shows beds occupied.",
+   "pause": 0.18
+  },
+  {
+   "say": "Right now, ward by ward, so you see a full ward early.",
+   "cap": "Right now, ward by ward, so you see a full ward early.",
+   "pause": 0.5
+  },
+  {
+   "say": "Try a live demo at resolve A I dot C C.",
+   "cap": "Try a live demo at resolveai.cc",
+   "pause": 0.18
+  },
+  {
+   "say": "Follow for more.",
+   "cap": "Follow for more.",
+   "pause": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "place": "hospital",
+   "dim": 0.15,
+   "els": [
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "QUICK FACT"
+      ],
+      "kw": {
+       "size": 42
+      }
+     },
+     "x": 540.0,
+     "y": 300,
+     "at": -1,
+     "anim": "pop",
+     "delay": 0
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Beds 90% full.",
+      "Good news?"
+     ],
+     "hl": [
+      "Good",
+      "news?"
+     ],
+     "size": 104,
+     "x": 540.0,
+     "y": 370,
+     "at": -1,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "person",
+      "args": [
+       "doctor",
+       "stress",
+       2
+      ],
+      "kw": {
+       "scale": 1.3
+      }
+     },
+     "x": 760,
+     "y": 981.0,
+     "at": -1,
+     "anim": "rise",
+     "delay": 0,
+     "float": 0
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "NO ROOM LEFT"
+      ],
+      "kw": {
+       "size": 50,
+       "bg": [
+        228,
+        87,
+        46
+       ],
+       "fg": [
+        255,
+        255,
+        255
+       ]
+      }
+     },
+     "x": 330,
+     "y": 1180,
+     "at": 1,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "until": 2,
+   "kind": "hook",
+   "seed": 3
+  },
+  {
+   "place": "hospital",
+   "dim": 0.62,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "Risk starts above"
+     ],
+     "hl": [],
+     "size": 76,
+     "x": 540.0,
+     "y": 470,
+     "at": 2,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "count",
+     "to": 85,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "indian": false,
+     "size": 210,
+     "x": 540.0,
+     "y": 700,
+     "color": "red",
+     "at": 2,
+     "delay": 0.15,
+     "dur": 1.1
+    },
+    {
+     "type": "head",
+     "lines": [
+      "average bed occupancy",
+      "BMJ study, 1999"
+     ],
+     "hl": [],
+     "size": 60,
+     "x": 540.0,
+     "y": 1040,
+     "at": 3,
+     "delay": 0.1,
+     "align": "center",
+     "color": "white"
+    }
+   ],
+   "until": 5,
+   "kind": "number",
+   "seed": 4
+  },
+  {
+   "place": "hospital",
+   "dim": 0.62,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "50 beds, 30 days"
+     ],
+     "hl": [],
+     "size": 76,
+     "x": 540.0,
+     "y": 470,
+     "at": 5,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "count",
+     "to": 80,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "indian": false,
+     "size": 210,
+     "x": 540.0,
+     "y": 700,
+     "color": "gold",
+     "at": 5,
+     "delay": 0.15,
+     "dur": 1.1
+    },
+    {
+     "type": "head",
+     "lines": [
+      "1,200 of 1,500 bed days used",
+      "typical example"
+     ],
+     "hl": [],
+     "size": 60,
+     "x": 540.0,
+     "y": 1040,
+     "at": 6,
+     "delay": 0.1,
+     "align": "center",
+     "color": "white"
+    }
+   ],
+   "until": 8,
+   "kind": "number",
+   "seed": 5
+  },
+  {
+   "place": "office",
+   "dim": 0.7,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "How full",
+      "are your beds?"
+     ],
+     "hl": [
+      "beds?"
+     ],
+     "size": 80,
+     "x": 540.0,
+     "y": 230,
+     "at": 8,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "browser",
+      "args": [
+       "assets/shots/hospital-home-1600.webp"
+      ],
+      "kw": {
+       "w": 960
+      }
+     },
+     "x": 540.0,
+     "y": 860,
+     "at": 8,
+     "anim": "rise",
+     "delay": 0.1
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "Beds occupied, ward by ward"
+      ],
+      "kw": {
+       "size": 46
+      }
+     },
+     "x": 540.0,
+     "y": 1315,
+     "at": 9,
+     "anim": "pop",
+     "delay": 0.2
+    }
+   ],
+   "until": 10,
+   "kind": "screen",
+   "seed": 6
+  },
+  {
+   "place": "city",
+   "dim": 0.55,
+   "no_caps": true,
+   "els": [
+    {
+     "type": "img",
+     "make": {
+      "fn": "logo",
+      "args": [],
+      "kw": {
+       "size": 190
+      }
+     },
+     "x": 540.0,
+     "y": 420,
+     "at": 10,
+     "anim": "pop",
+     "delay": 0
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Know how full",
+      "your beds are."
+     ],
+     "hl": [
+      "your",
+      "beds",
+      "are."
+     ],
+     "size": 90,
+     "x": 540.0,
+     "y": 600,
+     "at": 10,
+     "delay": 0.2,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "Try a live demo: resolveai.cc"
+      ],
+      "kw": {
+       "size": 46
+      }
+     },
+     "x": 540.0,
+     "y": 1000,
+     "at": 10,
+     "anim": "pop",
+     "delay": 0.6
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Follow for more"
+     ],
+     "hl": [],
+     "size": 56,
+     "x": 540.0,
+     "y": 1120,
+     "at": 11,
+     "delay": 0.3,
+     "align": "center",
+     "color": "white"
+    }
+   ],
+   "until": "end",
+   "kind": "ending",
+   "seed": 7
+  }
+ ],
+ "cover": {
+  "kicker": "QUICK FACT",
+  "big": [
+   "BEDS OVER 85%?",
+   "RISK STARTS"
+  ],
+  "sub": "BMJ bed study, 1999",
+  "place": "hospital",
+  "person": [
+   "doctor",
+   "point",
+   2
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Bagust A, Place M, Posnett JW. 'Dynamics of bed use in accommodating emergency admissions: stochastic simulation model', BMJ 1999;319:155-158. Results: 'Risks are discernible when average bed occupancy rates exceed about 85%' and 'an acute hospital can expect regular bed shortages and periodic bed crises if average bed occupancy rises to 90% or more.'",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC28163",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "ResolveAI glossary, 'What is bed occupancy rate?': formula 'inpatient days / (available beds x days in the period) x 100'; example: 'A hospital has 50 beds. In a 30-day month that is 50 x 30 = 1,500 bed-days available. Patients used 1,200 of them. Occupancy = 1,200 / 1,500 x 100 = 80%.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/glossary/bed-occupancy-rate",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "ResolveAI Hospital ERP page: 'Live bed board by ward'; 'Dashboard: OPD today, bed occupancy, collections, unpaid bills, low stock'. Hospital demo dashboard (hospital.resolveai.cc, sample data) shows 'Beds occupied' with % occupancy and a 'Beds by ward' panel of beds in use per ward right now (client/src/pages/Dashboard.tsx, read on this date)",
+   "url": "https://www.resolveai.cc/hospital-management-software",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-04T20:30:00+05:30",
+  "instagram_caption": "Your hospital beds are 90% full. Is that good news?\n\nA full ward looks like good business, but it leaves no room for the next emergency. A BMJ study that modelled hospital bed use found risks show up when average occupancy goes above about 85%, and at 90% or more a hospital can expect regular bed shortages.\n\nWork out yours: inpatient days divided by (beds x days) x 100. A typical 50 bed hospital has 1,500 bed days in 30 days. If patients used 1,200, that is 80%. This is a typical example, not a real client. Then watch it ward by ward, not once a year.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: Bagust et al., BMJ 1999; ResolveAI glossary (bed occupancy rate).\n\nWhat was your hospital's bed occupancy last month?\n\n#resolveai #hospital #healthcare #nursinghome #hospitalmanagement",
+  "youtube_title": "Beds 90% Full Is Not Good News: The 85% Bed Occupancy Line",
+  "youtube_description": "A BMJ study that modelled hospital bed use found risks show up when average bed occupancy goes above about 85%, with regular bed shortages at 90% or more. Work out yours as inpatient days divided by beds times days. The 50 bed hospital is a typical example, not a real client.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• BMJ, \"Dynamics of bed use in accommodating emergency admissions: stochastic simulation model\" (fetched Dec 4, 2026)\n• ResolveAI, \"What Is Bed Occupancy Rate? Formula and Example\" (fetched Dec 4, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Hospital"
+ },
+ "math": [
+  {
+   "expr": "85",
+   "expect": "85",
+   "note": "risks discernible above about 85% average bed occupancy, Bagust et al., BMJ 1999"
+  },
+  {
+   "expr": "90",
+   "expect": "90",
+   "note": "regular bed shortages at 90% or more, Bagust et al., BMJ 1999"
+  },
+  {
+   "expr": "1999",
+   "expect": "1999",
+   "note": "BMJ publication year"
+  },
+  {
+   "expr": "50 * 30",
+   "expect": "1500",
+   "note": "typical example: 50 beds x 30 days = bed days available (ResolveAI glossary)"
+  },
+  {
+   "expr": "1200",
+   "expect": "1200",
+   "note": "bed days used in the glossary example"
+  },
+  {
+   "expr": "round(1200 / (50 * 30) * 100)",
+   "expect": "80",
+   "note": "occupancy in the typical example"
+  }
+ ]
+}

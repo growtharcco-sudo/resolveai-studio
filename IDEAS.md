@@ -24,3 +24,4 @@ Rotate industries and series. Examples are typical examples, never real clients.
 - [used 018] QUICK FACT: bill to, ship to GST invoice, same state but IGST (IGST Act s.10(1)(b), ResolveAI GST blog). Distributor.
 - [used 020] BEFORE / AFTER: client updates every Friday, rebuilt from chats vs the Projects screen (progress and late work). Agency.
 - [used 021] 3 STEPS: buy raw material by recipe (BOM x batches, minus stock), spice mix glossary example, planning screen. Factory.
+- [used 022] QUICK FACT: bed occupancy above about 85% brings risk (Bagust et al., BMJ 1999), bed-days formula, hospital dashboard beds by ward. Hospital.

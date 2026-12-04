@@ -1,0 +1,51 @@
+{
+ "id": "022_bed_occupancy",
+ "series": "QUICK FACT",
+ "speed": 1.15,
+ "beats": [
+  {"say": "Your hospital beds are ninety percent full. Is that good news?", "cap": "Your hospital beds are 90% full. Is that good news?",
+   "show": {"kind": "hook", "place": "hospital", "kicker": "QUICK FACT", "lines": ["Beds 90% full.", "Good news?"], "hl": ["Good", "news?"], "person": ["doctor", "stress", 2], "badge": "NO ROOM LEFT"}},
+  {"say": "A full ward looks like good business. Not always.", "pause": 0.5},
+  {"say": "A study in the B M J modelled how hospitals use beds.", "cap": "A study in the BMJ modelled how hospitals use beds.",
+   "show": {"kind": "number", "to": 85, "suffix": "%", "label": "Risk starts above", "sub": ["average bed occupancy", "BMJ study, 1999"], "color": "red", "place": "hospital"}},
+  {"say": "Risks show up when average occupancy goes above eighty five percent.", "cap": "Risks show up when average occupancy goes above 85%."},
+  {"say": "At ninety percent or more, expect regular bed shortages.", "cap": "At 90% or more, expect regular bed shortages.", "pause": 0.5},
+  {"say": "Here is how to work yours out. Take a typical fifty bed hospital.", "cap": "Here is how to work yours out. Take a typical 50 bed hospital.",
+   "show": {"kind": "number", "to": 80, "suffix": "%", "label": "50 beds, 30 days", "sub": ["1,200 of 1,500 bed days used", "typical example"], "color": "gold", "place": "hospital"}},
+  {"say": "Thirty days gives one thousand five hundred bed days.", "cap": "30 days gives 1,500 bed days."},
+  {"say": "Patients used one thousand two hundred. That is eighty percent.", "cap": "Patients used 1,200. That is 80%.", "pause": 0.5},
+  {"say": "In the hospital demo, the dashboard shows beds occupied.",
+   "show": {"kind": "screen", "shot": "hospital-home", "device": "browser", "title": ["How full", "are your beds?"], "hl": ["beds?"], "callout": "Beds occupied, ward by ward"}},
+  {"say": "Right now, ward by ward, so you see a full ward early.", "pause": 0.5},
+  {"say": "Try a live demo at resolve A I dot C C.", "cap": "Try a live demo at resolveai.cc",
+   "show": {"kind": "ending", "lines": ["Know how full", "your beds are."], "hl": ["your", "beds", "are."]}},
+  {"say": "Follow for more."}
+ ],
+ "cover": {"kicker": "QUICK FACT", "big": ["BEDS OVER 85%?", "RISK STARTS"], "sub": "BMJ bed study, 1999", "place": "hospital", "person": ["doctor", "point", 2]},
+ "sources": [
+  {"fact": "Bagust A, Place M, Posnett JW. 'Dynamics of bed use in accommodating emergency admissions: stochastic simulation model', BMJ 1999;319:155-158. Results: 'Risks are discernible when average bed occupancy rates exceed about 85%' and 'an acute hospital can expect regular bed shortages and periodic bed crises if average bed occupancy rises to 90% or more.'",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC28163",
+   "fetched": "2026-12-04"},
+  {"fact": "ResolveAI glossary, 'What is bed occupancy rate?': formula 'inpatient days / (available beds x days in the period) x 100'; example: 'A hospital has 50 beds. In a 30-day month that is 50 x 30 = 1,500 bed-days available. Patients used 1,200 of them. Occupancy = 1,200 / 1,500 x 100 = 80%.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/glossary/bed-occupancy-rate",
+   "fetched": "2026-12-04"},
+  {"fact": "ResolveAI Hospital ERP page: 'Live bed board by ward'; 'Dashboard: OPD today, bed occupancy, collections, unpaid bills, low stock'. Hospital demo dashboard (hospital.resolveai.cc, sample data) shows 'Beds occupied' with % occupancy and a 'Beds by ward' panel of beds in use per ward right now (client/src/pages/Dashboard.tsx, read on this date)",
+   "url": "https://www.resolveai.cc/hospital-management-software",
+   "fetched": "2026-12-04"}
+ ],
+ "math": [
+  {"expr": "85", "expect": "85", "note": "risks discernible above about 85% average bed occupancy, Bagust et al., BMJ 1999"},
+  {"expr": "90", "expect": "90", "note": "regular bed shortages at 90% or more, Bagust et al., BMJ 1999"},
+  {"expr": "1999", "expect": "1999", "note": "BMJ publication year"},
+  {"expr": "50 * 30", "expect": "1500", "note": "typical example: 50 beds x 30 days = bed days available (ResolveAI glossary)"},
+  {"expr": "1200", "expect": "1200", "note": "bed days used in the glossary example"},
+  {"expr": "round(1200 / (50 * 30) * 100)", "expect": "80", "note": "occupancy in the typical example"}
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-04T20:30:00+05:30",
+  "instagram_caption": "Your hospital beds are 90% full. Is that good news?\n\nA full ward looks like good business, but it leaves no room for the next emergency. A BMJ study that modelled hospital bed use found risks show up when average occupancy goes above about 85%, and at 90% or more a hospital can expect regular bed shortages.\n\nWork out yours: inpatient days divided by (beds x days) x 100. A typical 50 bed hospital has 1,500 bed days in 30 days. If patients used 1,200, that is 80%. This is a typical example, not a real client. Then watch it ward by ward, not once a year.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: Bagust et al., BMJ 1999; ResolveAI glossary (bed occupancy rate).\n\nWhat was your hospital's bed occupancy last month?\n\n#resolveai #hospital #healthcare #nursinghome #hospitalmanagement",
+  "youtube_title": "Beds 90% Full Is Not Good News: The 85% Bed Occupancy Line",
+  "youtube_description": "A BMJ study that modelled hospital bed use found risks show up when average bed occupancy goes above about 85%, with regular bed shortages at 90% or more. Work out yours as inpatient days divided by beds times days. The 50 bed hospital is a typical example, not a real client.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• BMJ, \"Dynamics of bed use in accommodating emergency admissions: stochastic simulation model\" (fetched Dec 4, 2026)\n• ResolveAI, \"What Is Bed Occupancy Rate? Formula and Example\" (fetched Dec 4, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Hospital"
+ }
+}
