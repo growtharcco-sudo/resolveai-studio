@@ -1,0 +1,35 @@
+{
+ "id": "C023_batch_cost",
+ "series": "4 STEPS",
+ "slides": [
+  {"kind": "cover", "kicker": "SAVE THIS", "lines": ["What did this", "batch cost?"], "hl": ["cost?"], "place": "factory", "sub": "4 steps. Swipe."},
+  {"kind": "point", "n": 1, "title": "Add the material used", "body": "Count what the batch really used, not what the recipe said. Typical example: ₹90,000 of material.", "icon": "box"},
+  {"kind": "point", "n": 2, "title": "Add labour and overheads", "body": "Add the labour and running costs of that batch. In the example: ₹6,000 labour, ₹4,000 overheads. ₹1,00,000 in all.", "icon": "rupee"},
+  {"kind": "point", "n": 3, "title": "Divide by good output only", "body": "950 kg of good product means ₹105.26 a kg. If the same batch gave 980 kg, it would be ₹102.04 a kg.", "icon": "chart"},
+  {"kind": "point", "n": 4, "title": "Compare, batch by batch", "body": "Check each batch against the standard cost and your selling price. Find a loss within days, not at year end.", "icon": "check"},
+  {"kind": "cta", "lines": ["Cost every", "batch."], "hl": ["batch."]}
+ ],
+ "sources": [
+  {"fact": "ResolveAI glossary, 'What is batch costing?': 'Cost per unit = (materials used + labour + overheads for the batch) / good output'; example: 'A batch uses ₹90,000 of material, ₹6,000 of labour and ₹4,000 of overheads, a total of ₹1,00,000. It gives 950 kg of good product, so the cost is ₹105.26 per kg. Had the same batch given 980 kg, the cost would be ₹102.04 per kg.'; 'Costing each batch on the day it is made ... catches abnormal loss within days, not at year end.'; FAQ: 'Comparing the two [standard and batch cost] shows where money was lost.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/glossary/batch-costing",
+   "fetched": "2026-12-04"},
+  {"fact": "ResolveAI Factory ERP page: 'Production batches (work orders) that consume material and book output at true cost'. Factory demo: BOM screen shows 'Standard cost per unit' and the yield report shows 'Cost per unit' per product (client/src/pages/Boms.tsx, Reports.tsx, read on this date). 'The demo opens a working copy with sample data.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/manufacturing-erp",
+   "fetched": "2026-12-04"}
+ ],
+ "math": [
+  {"expr": "90000", "expect": "90000", "note": "material in the glossary example (typical example)"},
+  {"expr": "6000", "expect": "6000", "note": "labour in the glossary example"},
+  {"expr": "4000", "expect": "4000", "note": "overheads in the glossary example"},
+  {"expr": "90000 + 6000 + 4000", "expect": "100000", "note": "total batch cost ₹1,00,000"},
+  {"expr": "950", "expect": "950", "note": "kg of good output in the example"},
+  {"expr": "980", "expect": "980", "note": "kg of good output in the alternative"},
+  {"expr": "round(100000 / 950, 2)", "expect": "105.26", "note": "cost per kg at 950 kg"},
+  {"expr": "round(100000 / 980, 2)", "expect": "102.04", "note": "cost per kg at 980 kg"},
+  {"expr": "1 + 1 + 1 + 1", "expect": "4", "note": "four steps on the slides"}
+ ],
+ "post": {
+  "post_at": "2026-12-05T11:00:00+05:30",
+  "instagram_caption": "Do you know what your last batch really cost? Save this.\n\nA selling price set on an assumed cost can lose money on every kilo without anyone noticing. Batch costing adds what one batch really used, then shares it over the good output only. In a typical example, a ₹1,00,000 batch that gives 950 kg costs ₹105.26 a kg. At 980 kg the same batch costs ₹102.04 a kg. This is a typical example, not a real client.\n\n4 steps: add the material used, add labour and overheads, divide by good output only, then compare each batch with the standard cost and your price.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: ResolveAI glossary (batch costing) and Factory ERP page.\n\nDo you work out the cost of each batch, or once a year?\n\n#resolveai #manufacturing #costing #msme #factory"
+ }
+}
