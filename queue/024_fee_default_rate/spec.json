@@ -1,0 +1,641 @@
+{
+ "id": "024_fee_default_rate",
+ "series": "MONEY LEAK",
+ "voice": "am_liam",
+ "speed": 1.15,
+ "header": "MONEY LEAK",
+ "phrases": [
+  {
+   "say": "Your fee due date has passed. How much is still unpaid?",
+   "cap": "Your fee due date has passed. How much is still unpaid?",
+   "pause": 0.18
+  },
+  {
+   "say": "Many schools find out only at the end of term.",
+   "cap": "Many schools find out only at the end of term.",
+   "pause": 0.5
+  },
+  {
+   "say": "Take a typical school with sixty lakh rupees of fees due this term.",
+   "cap": "Take a typical school with ₹60 lakh of fees due this term.",
+   "pause": 0.18
+  },
+  {
+   "say": "After the due date, four point eight lakh is still unpaid.",
+   "cap": "After the due date, ₹4.8 lakh is still unpaid.",
+   "pause": 0.18
+  },
+  {
+   "say": "That is a fee default rate of eight percent.",
+   "cap": "That is a fee default rate of 8%.",
+   "pause": 0.5
+  },
+  {
+   "say": "But salaries and bills still go out on time.",
+   "cap": "But salaries and bills still go out on time.",
+   "pause": 0.18
+  },
+  {
+   "say": "Late fees leave a gap the school has to fill.",
+   "cap": "Late fees leave a gap the school has to fill.",
+   "pause": 0.5
+  },
+  {
+   "say": "The fix. Track the default rate by class.",
+   "cap": "The fix: track the default rate by class.",
+   "pause": 0.18
+  },
+  {
+   "say": "Remind parents before the due date.",
+   "cap": "Remind parents before the due date.",
+   "pause": 0.18
+  },
+  {
+   "say": "Check the defaulter list every week, not at term end.",
+   "cap": "Check the defaulter list every week, not at term end.",
+   "pause": 0.5
+  },
+  {
+   "say": "In the school demo, the defaulter list shows who owes and since when.",
+   "cap": "In the school demo, the defaulter list shows who owes and since when.",
+   "pause": 0.18
+  },
+  {
+   "say": "Filter by class, then send a WhatsApp reminder in one tap.",
+   "cap": "Filter by class, then send a WhatsApp reminder in one tap.",
+   "pause": 0.5
+  },
+  {
+   "say": "Try a live demo at resolve A I dot C C.",
+   "cap": "Try a live demo at resolveai.cc",
+   "pause": 0.18
+  },
+  {
+   "say": "Follow for more.",
+   "cap": "Follow for more.",
+   "pause": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "place": "school",
+   "dim": 0.15,
+   "els": [
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "MONEY LEAK"
+      ],
+      "kw": {
+       "size": 42
+      }
+     },
+     "x": 540.0,
+     "y": 300,
+     "at": -1,
+     "anim": "pop",
+     "delay": 0
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Fees past due.",
+      "How much?"
+     ],
+     "hl": [
+      "How",
+      "much?"
+     ],
+     "size": 104,
+     "x": 540.0,
+     "y": 370,
+     "at": -1,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "person",
+      "args": [
+       "clerk",
+       "stress",
+       1
+      ],
+      "kw": {
+       "scale": 1.3
+      }
+     },
+     "x": 760,
+     "y": 981.0,
+     "at": -1,
+     "anim": "rise",
+     "delay": 0,
+     "float": 0
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "STILL UNPAID"
+      ],
+      "kw": {
+       "size": 50,
+       "bg": [
+        228,
+        87,
+        46
+       ],
+       "fg": [
+        255,
+        255,
+        255
+       ]
+      }
+     },
+     "x": 330,
+     "y": 1180,
+     "at": 1,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "until": 2,
+   "kind": "hook",
+   "seed": 3
+  },
+  {
+   "place": "school",
+   "dim": 0.62,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "Fee default rate"
+     ],
+     "hl": [],
+     "size": 76,
+     "x": 540.0,
+     "y": 470,
+     "at": 2,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "count",
+     "to": 8,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "indian": false,
+     "size": 210,
+     "x": 540.0,
+     "y": 700,
+     "color": "red",
+     "at": 2,
+     "delay": 0.15,
+     "dur": 1.1
+    },
+    {
+     "type": "head",
+     "lines": [
+      "₹4.8 lakh of ₹60 lakh unpaid",
+      "typical example"
+     ],
+     "hl": [],
+     "size": 60,
+     "x": 540.0,
+     "y": 1040,
+     "at": 3,
+     "delay": 0.1,
+     "align": "center",
+     "color": "white"
+    }
+   ],
+   "until": 5,
+   "kind": "number",
+   "seed": 4
+  },
+  {
+   "place": "school",
+   "dim": 0.35,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "Salaries go out",
+      "on time."
+     ],
+     "hl": [
+      "on",
+      "time."
+     ],
+     "size": 96,
+     "x": 540.0,
+     "y": 300,
+     "at": 5,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "papers",
+     "n": 14,
+     "at": 5,
+     "delay": 0.4,
+     "y0": 820,
+     "y1": 1260
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "FEES DO NOT"
+      ],
+      "kw": {
+       "size": 56,
+       "bg": [
+        228,
+        87,
+        46
+       ],
+       "fg": [
+        255,
+        255,
+        255
+       ]
+      }
+     },
+     "x": 540.0,
+     "y": 1150,
+     "at": 6,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "until": 7,
+   "kind": "problem",
+   "seed": 5
+  },
+  {
+   "place": "school",
+   "dim": 0.6,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "The fix"
+     ],
+     "hl": [],
+     "size": 84,
+     "x": 540.0,
+     "y": 290,
+     "at": 7,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "card",
+      "args": [
+       null,
+       [
+        "Track the rate by class"
+       ]
+      ],
+      "kw": {
+       "w": 800,
+       "size": 52,
+       "accent": [
+        46,
+        196,
+        182
+       ],
+       "dark": true
+      }
+     },
+     "x": 600.0,
+     "y": 600,
+     "at": 7,
+     "anim": "left",
+     "delay": 0.15
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "icon",
+      "args": [
+       "chart"
+      ],
+      "kw": {
+       "size": 130,
+       "bg": [
+        46,
+        196,
+        182
+       ]
+      }
+     },
+     "x": 150,
+     "y": 600,
+     "at": 7,
+     "anim": "pop",
+     "delay": 0.05
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "card",
+      "args": [
+       null,
+       [
+        "Remind before the due date"
+       ]
+      ],
+      "kw": {
+       "w": 800,
+       "size": 52,
+       "accent": [
+        46,
+        196,
+        182
+       ],
+       "dark": true
+      }
+     },
+     "x": 600.0,
+     "y": 800,
+     "at": 8,
+     "anim": "left",
+     "delay": 0.15
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "icon",
+      "args": [
+       "bell"
+      ],
+      "kw": {
+       "size": 130,
+       "bg": [
+        46,
+        196,
+        182
+       ]
+      }
+     },
+     "x": 150,
+     "y": 800,
+     "at": 8,
+     "anim": "pop",
+     "delay": 0.05
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "card",
+      "args": [
+       null,
+       [
+        "Check defaulters every week"
+       ]
+      ],
+      "kw": {
+       "w": 800,
+       "size": 52,
+       "accent": [
+        201,
+        162,
+        39
+       ],
+       "dark": false
+      }
+     },
+     "x": 600.0,
+     "y": 1000,
+     "at": 9,
+     "anim": "left",
+     "delay": 0.15
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "icon",
+      "args": [
+       "whatsapp"
+      ],
+      "kw": {
+       "size": 130,
+       "bg": [
+        201,
+        162,
+        39
+       ]
+      }
+     },
+     "x": 150,
+     "y": 1000,
+     "at": 9,
+     "anim": "pop",
+     "delay": 0.05
+    }
+   ],
+   "until": 10,
+   "kind": "steps",
+   "seed": 6
+  },
+  {
+   "place": "office",
+   "dim": 0.7,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "Who owes,",
+      "class by class?"
+     ],
+     "hl": [
+      "class?"
+     ],
+     "size": 80,
+     "x": 540.0,
+     "y": 230,
+     "at": 10,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "browser",
+      "args": [
+       "assets/shots/school-fees-1600.webp"
+      ],
+      "kw": {
+       "w": 960
+      }
+     },
+     "x": 540.0,
+     "y": 860,
+     "at": 10,
+     "anim": "rise",
+     "delay": 0.1
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "WhatsApp reminder in one tap"
+      ],
+      "kw": {
+       "size": 46
+      }
+     },
+     "x": 540.0,
+     "y": 1315,
+     "at": 11,
+     "anim": "pop",
+     "delay": 0.2
+    }
+   ],
+   "until": 12,
+   "kind": "screen",
+   "seed": 7
+  },
+  {
+   "place": "city",
+   "dim": 0.55,
+   "no_caps": true,
+   "els": [
+    {
+     "type": "img",
+     "make": {
+      "fn": "logo",
+      "args": [],
+      "kw": {
+       "size": 190
+      }
+     },
+     "x": 540.0,
+     "y": 420,
+     "at": 12,
+     "anim": "pop",
+     "delay": 0
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Know who owes,",
+      "every week."
+     ],
+     "hl": [
+      "every",
+      "week."
+     ],
+     "size": 90,
+     "x": 540.0,
+     "y": 600,
+     "at": 12,
+     "delay": 0.2,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "Try a live demo: resolveai.cc"
+      ],
+      "kw": {
+       "size": 46
+      }
+     },
+     "x": 540.0,
+     "y": 1000,
+     "at": 12,
+     "anim": "pop",
+     "delay": 0.6
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Follow for more"
+     ],
+     "hl": [],
+     "size": 56,
+     "x": 540.0,
+     "y": 1120,
+     "at": 13,
+     "delay": 0.3,
+     "align": "center",
+     "color": "white"
+    }
+   ],
+   "until": "end",
+   "kind": "ending",
+   "seed": 8
+  }
+ ],
+ "cover": {
+  "kicker": "MONEY LEAK",
+  "big": [
+   "FEES PAST DUE?",
+   "CHECK WEEKLY"
+  ],
+  "sub": "Fee default rate, typical example",
+  "place": "school",
+  "person": [
+   "clerk",
+   "point",
+   1
+  ]
+ },
+ "sources": [
+  {
+   "fact": "ResolveAI glossary, 'What is fee default rate?': 'The fee default rate is the share of fees due that has not been paid by the due date.' Formula: 'unpaid fees past the due date / total fees due x 100'. Example: 'A school has ₹60 lakh of fees due for the term. After the due date, ₹4.8 lakh is still unpaid. The default rate is 4.8 / 60 x 100 = 8%.' Why it matters: 'Salaries and bills are paid on time whether or not fees come in on time. A default rate that is tracked by class every week, with reminders sent before and after the due date, stays far lower than one that is discovered at the end of term.' FAQ: 'Send reminders before the due date ... review a defaulter list by class every week'. (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/glossary/fee-default-rate",
+   "fetched": "2026-12-05"
+  },
+  {
+   "fact": "ResolveAI School ERP page: 'Defaulter lists by class with one-tap WhatsApp reminders to parents'; 'The defaulter list opens a ready WhatsApp message for each parent.' School demo (school.resolveai.cc, sample data) Fees > Defaulters tab: class filter, students with months overdue, 'Overdue since', amount owed, total overdue, and a WhatsApp button that opens the reminder already typed (client/src/pages/Fees.tsx, read on this date)",
+   "url": "https://www.resolveai.cc/school-management-software",
+   "fetched": "2026-12-05"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-05T20:30:00+05:30",
+  "instagram_caption": "Your fee due date has passed. How much is still unpaid?\n\nThe fee default rate is the share of fees due that is still unpaid after the due date. Take a typical school with ₹60 lakh of fees due this term: if ₹4.8 lakh is unpaid after the due date, the rate is 4.8 / 60 x 100 = 8%. This is a typical example, not a real client. Salaries and bills still go out on time, so late fees leave a gap the school has to fill.\n\nTrack the rate by class, remind parents before the due date, and check the defaulter list every week, not at the end of term.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: ResolveAI glossary (fee default rate); ResolveAI School ERP.\n\nHow often does your school office check the defaulter list?\n\n#resolveai #school #schoolfees #schoolmanagement #education",
+  "youtube_title": "Fee Default Rate: How Much of Your School Fees Is Still Unpaid?",
+  "youtube_description": "The fee default rate is unpaid fees past the due date divided by total fees due. In a typical example, ₹4.8 lakh unpaid out of ₹60 lakh due is 8%. Track it by class, remind parents before the due date and check the defaulter list every week. The school is a typical example, not a real client.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• ResolveAI, \"What Is Fee Default Rate? Formula for Schools\" (fetched Dec 5, 2026)\n• ResolveAI, \"School Management Software (Fees, Attendance, Marks)\" (fetched Dec 5, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #School"
+ },
+ "math": [
+  {
+   "expr": "60",
+   "expect": "60",
+   "note": "typical example: ₹60 lakh of fees due for the term (ResolveAI glossary)"
+  },
+  {
+   "expr": "4.8",
+   "expect": "4.8",
+   "note": "typical example: ₹4.8 lakh unpaid after the due date (ResolveAI glossary)"
+  },
+  {
+   "expr": "round(4.8 / 60 * 100)",
+   "expect": "8",
+   "note": "fee default rate in the typical example"
+  }
+ ]
+}
