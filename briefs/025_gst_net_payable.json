@@ -1,0 +1,52 @@
+{
+ "id": "025_gst_net_payable",
+ "series": "ONE SCREEN",
+ "speed": 1.15,
+ "beats": [
+  {"say": "Your G S T is due on the twentieth. Do you know the number?", "cap": "Your GST is due on the 20th. Do you know the number?",
+   "show": {"kind": "hook", "place": "warehouse", "kicker": "ONE SCREEN", "lines": ["GST due on", "the 20th."], "hl": ["20th."], "person": ["owner", "stress", 2], "badge": "KNOW THE NUMBER?"}},
+  {"say": "For monthly filers, G S T R three B is due on the twentieth.", "cap": "For monthly filers, GSTR-3B is due on the 20th.", "pause": 0.5},
+  {"say": "Picture a typical distributor this month.",
+   "show": {"kind": "number", "to": 50000, "prefix": "₹", "indian": true, "label": "GST left to pay", "sub": ["₹2.4 lakh minus ₹1.9 lakh", "typical example"], "color": "gold", "place": "warehouse"}},
+  {"say": "G S T on sales: two point four lakh rupees.", "cap": "GST on sales: ₹2.4 lakh."},
+  {"say": "G S T paid on purchases: one point nine lakh.", "cap": "GST paid on purchases: ₹1.9 lakh."},
+  {"say": "That input tax credit pays part of the tax."},
+  {"say": "Fifty thousand rupees is left to pay.", "cap": "₹50,000 is left to pay.", "pause": 0.5},
+  {"say": "Before the twentieth, check three things.", "cap": "Before the 20th, check three things.",
+   "show": {"kind": "steps", "title": "Before the 20th", "place": "warehouse", "steps": [["paper", "Sales tax vs GSTR-1"], ["check", "Credit vs GSTR-2B"], ["rupee", "Net tax ready"]], "hl": 2}},
+  {"say": "Your sales tax against G S T R one.", "cap": "Your sales tax against GSTR-1."},
+  {"say": "Your purchase credit against G S T R two B.", "cap": "Your purchase credit against GSTR-2B."},
+  {"say": "And the net amount ready before the due date.", "pause": 0.5},
+  {"say": "In the trading demo, the G S T summary shows all three numbers.", "cap": "In the trading demo, the GST summary shows all three numbers.",
+   "show": {"kind": "screen", "shot": "trading-reports", "device": "browser", "title": ["Output tax,", "credit, net."], "hl": ["net."], "callout": "Cross-check, not a filing"}},
+  {"say": "Output tax, input tax credit and net payable, for any period.", "pause": 0.5},
+  {"say": "Try a live demo at resolve A I dot C C.", "cap": "Try a live demo at resolveai.cc",
+   "show": {"kind": "ending", "lines": ["Know your GST", "before the 20th."], "hl": ["20th."]}},
+  {"say": "Follow for more."}
+ ],
+ "cover": {"kicker": "ONE SCREEN", "big": ["GST DUE ON 20TH", "KNOW THE NET"], "sub": "GST summary, typical example", "place": "warehouse", "person": ["owner", "point", 2]},
+ "sources": [
+  {"fact": "GST portal tutorial, FAQs on Form GSTR-3B: Form GSTR-3B is 'a simplified summary return'; 'Filing of Form GSTR-3B is mandatory for all normal and casual taxpayers'; the 'due date for filing of Form GSTR-3B is 20th day of the month following the month' (monthly filers; quarterly dates vary by State/UT). Outward supplies are auto-populated from GSTR-1/1A and Table 4A ITC is auto-populated from GSTR-2B. 'Interest will be computed by the system in accordance with the first proviso to Section-50'.",
+   "url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+   "fetched": "2026-12-06"},
+  {"fact": "GST portal tutorial, Utilization of Electronic Cash and Input Tax Credit: 'Credit can be utilized to pay off the liabilities'; 'ITC can be utilized for payment of tax only'; IGST credit is used first towards IGST liability 'and the amount remaining, if any' goes to CGST and SGST.",
+   "url": "https://tutorial.gst.gov.in/userguide/returns/Utilization_Principles.htm",
+   "fetched": "2026-12-06"},
+  {"fact": "ResolveAI Trading ERP page: 'Sales orders and GST invoices', 'GST summary' screen of the working demo. Trading demo (trading.resolveai.cc, sample data) Reports > GST summary tab: period filter, inward and outward taxable value with CGST, SGST and IGST by rate, and the line 'Output tax ... input tax credit ... net payable ... Use this to cross-check your GSTR-1 and GSTR-3B; it is not a filing.' (client/src/pages/Reports.tsx, read on this date)",
+   "url": "https://www.resolveai.cc/distribution-erp",
+   "fetched": "2026-12-06"}
+ ],
+ "math": [
+  {"expr": "20", "expect": "20", "note": "GSTR-3B due on the 20th of the following month for monthly filers (GST portal tutorial)"},
+  {"expr": "2.4", "expect": "2.4", "note": "typical example: ₹2.4 lakh GST on sales in the month"},
+  {"expr": "1.9", "expect": "1.9", "note": "typical example: ₹1.9 lakh GST paid on purchases (input tax credit)"},
+  {"expr": "round((2.4 - 1.9) * 100000)", "expect": "50000", "note": "typical example: GST left to pay after input tax credit, in rupees"}
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-06T20:30:00+05:30",
+  "instagram_caption": "Your GST is due on the 20th. Do you know the number?\n\nFor monthly filers, GSTR-3B is due on the 20th of the next month. Take a typical distributor: ₹2.4 lakh GST on sales and ₹1.9 lakh GST paid on purchases. The input tax credit pays part of the tax, so ₹50,000 is left to pay. This is a typical example, not a real client.\n\nBefore the 20th, check your sales tax against GSTR-1, your purchase credit against GSTR-2B, and keep the net amount ready.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: GST portal (GSTR-3B FAQs, ITC utilisation); ResolveAI Trading ERP.\n\nWhen do you first see your GST number each month?\n\n#resolveai #gst #gstr3b #distributor #wholesale",
+  "youtube_title": "GST Due on the 20th: Check This One Number First",
+  "youtube_description": "For monthly filers, GSTR-3B is due on the 20th of the next month. In a typical example, ₹2.4 lakh GST on sales minus ₹1.9 lakh input tax credit leaves ₹50,000 to pay. Check sales tax against GSTR-1, credit against GSTR-2B, and keep the net ready. The distributor is a typical example, not a real client.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• GST Portal, \"FAQs > Form GSTR-3B\" (fetched Dec 6, 2026)\n• GST Portal, \"FAQs > Utilization of Electronic Cash and Input Tax Credit\" (fetched Dec 6, 2026)\n• ResolveAI, \"ERP & Billing Software for Distributors and Wholesale Traders\" (fetched Dec 6, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #GST"
+ }
+}

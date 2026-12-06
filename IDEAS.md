@@ -27,3 +27,4 @@ Rotate industries and series. Examples are typical examples, never real clients.
 - [used 022] QUICK FACT: bed occupancy above about 85% brings risk (Bagust et al., BMJ 1999), bed-days formula, hospital dashboard beds by ward. Hospital.
 - [used C023] 4 STEPS carousel: cost one batch (material, labour and overheads, divide by good output, compare), ResolveAI batch costing glossary. Factory.
 - [used 024] MONEY LEAK: fee default rate (unpaid past due / total due, ₹4.8 lakh of ₹60 lakh = 8%, ResolveAI glossary typical example), defaulter list by class on the school demo. School.
+- [used 025] ONE SCREEN: GST due on the 20th, output tax minus input tax credit = net payable (GST portal GSTR-3B FAQs, typical example ₹2.4 lakh minus ₹1.9 lakh), GST summary on the trading demo. Distributor.
