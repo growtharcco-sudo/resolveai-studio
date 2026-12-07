@@ -1,0 +1,240 @@
+{
+ "id": "026_scope_creep",
+ "series": "MONEY LEAK",
+ "speed": 1.15,
+ "beats": [
+  {
+   "say": "Is your agency giving away twenty thousand rupees of work every month?",
+   "cap": "Is your agency giving away ₹20,000 of work every month?",
+   "show": {
+    "kind": "hook",
+    "place": "office",
+    "kicker": "MONEY LEAK",
+    "lines": [
+     "Free work,",
+     "every month?"
+    ],
+    "hl": [
+     "every",
+     "month?"
+    ],
+    "person": [
+     "staff",
+     "stress",
+     2
+    ],
+    "badge": "SCOPE CREEP"
+   }
+  },
+  {
+   "say": "It has a name. Scope creep.",
+   "pause": 0.5
+  },
+  {
+   "say": "A P M I survey found it in fifty two percent of projects.",
+   "cap": "A PMI survey found it in 52% of projects.",
+   "show": {
+    "kind": "number",
+    "to": 52,
+    "suffix": "%",
+    "label": [
+     "Projects with",
+     "scope creep"
+    ],
+    "sub": [
+     "PMI Pulse of the",
+     "Profession, 2018"
+    ],
+    "color": "red",
+    "place": "office"
+   }
+  },
+  {
+   "say": "Picture a typical agency on a sixty thousand rupee retainer.",
+   "cap": "Picture a typical agency on a ₹60,000 retainer.",
+   "show": {
+    "kind": "story",
+    "place": "office",
+    "sub": "A TYPICAL AGENCY",
+    "person": [
+     "staff",
+     "phone",
+     1
+    ],
+    "bubble": [
+     "Client: Just one",
+     "more reel this",
+     "week?"
+    ],
+    "reply": [
+     "Sure, no",
+     "problem!"
+    ]
+   }
+  },
+  {
+   "say": "The deal is twelve posts a month.",
+   "cap": "The deal is 12 posts a month."
+  },
+  {
+   "say": "But small extras push it to sixteen.",
+   "cap": "But small extras push it to 16.",
+   "pause": 0.5
+  },
+  {
+   "say": "Each post is worth five thousand rupees.",
+   "cap": "Each post is worth ₹5,000.",
+   "show": {
+    "kind": "number",
+    "to": 20000,
+    "prefix": "₹",
+    "indian": true,
+    "label": [
+     "Free work",
+     "every month"
+    ],
+    "sub": [
+     "4 extra posts x ₹5,000",
+     "typical example"
+    ],
+    "color": "red",
+    "place": "office"
+   }
+  },
+  {
+   "say": "So four extra posts is twenty thousand rupees, unpaid.",
+   "cap": "So 4 extra posts is ₹20,000, unpaid."
+  },
+  {
+   "say": "That is two point four lakh rupees a year.",
+   "cap": "That is ₹2.4 lakh a year.",
+   "pause": 0.5
+  },
+  {
+   "say": "The fix: write the scope, and log every extra as a deliverable.",
+   "show": {
+    "kind": "screen",
+    "shot": "hub-projects",
+    "device": "browser",
+    "title": [
+     "Count what",
+     "you deliver."
+    ],
+    "hl": [
+     "deliver."
+    ],
+    "callout": "Done and total, per client"
+   }
+  },
+  {
+   "say": "In the agency demo, the projects screen counts them for every client."
+  },
+  {
+   "say": "So the extras show, and you can bill them or agree a swap.",
+   "pause": 0.5
+  },
+  {
+   "say": "Try a live demo at resolve A I dot C C.",
+   "cap": "Try a live demo at resolveai.cc",
+   "show": {
+    "kind": "ending",
+    "lines": [
+     "Bill your",
+     "extra work."
+    ],
+    "hl": [
+     "extra",
+     "work."
+    ]
+   }
+  },
+  {
+   "say": "Follow for more."
+  }
+ ],
+ "cover": {
+  "kicker": "MONEY LEAK",
+  "big": [
+   "FREE WORK",
+   "₹20,000 A MONTH"
+  ],
+  "sub": "Scope creep, typical example",
+  "place": "office",
+  "person": [
+   "staff",
+   "point",
+   2
+  ]
+ },
+ "sources": [
+  {
+   "fact": "PMI (Project Management Institute), PM Network, 'Scope Patrol' (Catherine Elton, July 2018): '52 percent of projects completed in the last 12 months experienced scope creep or uncontrolled changes to the project's scope', up from 43 percent five years earlier, per PMI's 2018 Pulse of the Profession.",
+   "url": "https://www.pmi.org/learning/library/scope-creep-rising-11308",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "ResolveAI Agency Hub page: 'Deliverables with owners, due dates and status'; 'Delivery lives in chats. Who is doing what for which client is spread across WhatsApp, email and spreadsheets.'; 'The demo opens a working copy with sample data. View only, no sign-up.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/agency-management-software",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Agency Hub demo Projects screen (hub.resolveai.cc, sample data): one row per client project with Type (Retainer or One-off), Progress shown as '<done>/<total> done' plus '<n> late', Ends, Budget and Status; each project has a 'Scope / notes' field and its own Deliverables list (client/src/pages/Projects.tsx, read on this date; matches assets/shots/hub-projects)",
+   "url": "https://hub.resolveai.cc",
+   "fetched": "2026-12-07"
+  }
+ ],
+ "math": [
+  {
+   "expr": "52",
+   "expect": "52",
+   "note": "PMI Pulse of the Profession 2018: 52% of projects completed in the last 12 months had scope creep"
+  },
+  {
+   "expr": "43",
+   "expect": "43",
+   "note": "PMI: 43% five years earlier"
+  },
+  {
+   "expr": "60000",
+   "expect": "60000",
+   "note": "typical example: monthly retainer in rupees"
+  },
+  {
+   "expr": "12",
+   "expect": "12",
+   "note": "typical example: posts agreed per month"
+  },
+  {
+   "expr": "16",
+   "expect": "16",
+   "note": "typical example: posts actually delivered"
+  },
+  {
+   "expr": "60000 // 12",
+   "expect": "5000",
+   "note": "typical example: value of one post in rupees"
+  },
+  {
+   "expr": "16 - 12",
+   "expect": "4",
+   "note": "typical example: extra posts a month"
+  },
+  {
+   "expr": "(16 - 12) * (60000 // 12)",
+   "expect": "20000",
+   "note": "typical example: unpaid work a month in rupees"
+  },
+  {
+   "expr": "(16 - 12) * (60000 // 12) * 12 / 100000",
+   "expect": "2.4",
+   "note": "typical example: unpaid work a year, in lakh rupees"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-07T20:30:00+05:30",
+  "instagram_caption": "Is your agency giving away ₹20,000 of work every month?\n\nPMI's 2018 Pulse of the Profession found scope creep in 52% of projects, up from 43% five years before. Take a typical agency on a ₹60,000 retainer for 12 posts a month that ends up delivering 16. At ₹5,000 a post, the 4 extras are ₹20,000 of unpaid work a month, or ₹2.4 lakh a year. This is a typical example, not a real client.\n\nWrite the agreed scope on each project, log every extra as its own deliverable, then bill it or agree a swap.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: PMI Pulse of the Profession 2018 (PM Network); ResolveAI Agency Hub.\n\nHow do you handle the \"just one more\" requests from clients?\n\n#resolveai #agencylife #digitalagency #scopecreep #agencyowner",
+  "youtube_title": "Scope Creep: The Free Work Your Agency Gives Away",
+  "youtube_description": "PMI's 2018 Pulse of the Profession found scope creep in 52% of projects. In a typical example, an agency on a ₹60,000 retainer for 12 posts that delivers 16 gives away ₹20,000 of work a month, or ₹2.4 lakh a year. Write the scope down, log every extra as a deliverable, and bill it or agree a swap. The agency is a typical example, not a real client.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• PMI, \"Scope Patrol\" (PM Network, 2018) (fetched Dec 7, 2026)\n• ResolveAI, \"Agency Management Software: Leads, Clients & Deliverables\" (fetched Dec 7, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #AgencyLife"
+ }
+}

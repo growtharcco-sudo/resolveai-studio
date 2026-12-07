@@ -1,0 +1,593 @@
+{
+ "id": "026_scope_creep",
+ "series": "MONEY LEAK",
+ "voice": "am_liam",
+ "speed": 1.15,
+ "header": "MONEY LEAK",
+ "phrases": [
+  {
+   "say": "Is your agency giving away twenty thousand rupees of work every month?",
+   "cap": "Is your agency giving away ₹20,000 of work every month?",
+   "pause": 0.18
+  },
+  {
+   "say": "It has a name. Scope creep.",
+   "cap": "It has a name. Scope creep.",
+   "pause": 0.5
+  },
+  {
+   "say": "A P M I survey found it in fifty two percent of projects.",
+   "cap": "A PMI survey found it in 52% of projects.",
+   "pause": 0.35
+  },
+  {
+   "say": "Picture a typical agency on a sixty thousand rupee retainer.",
+   "cap": "Picture a typical agency on a ₹60,000 retainer.",
+   "pause": 0.18
+  },
+  {
+   "say": "The deal is twelve posts a month.",
+   "cap": "The deal is 12 posts a month.",
+   "pause": 0.18
+  },
+  {
+   "say": "But small extras push it to sixteen.",
+   "cap": "But small extras push it to 16.",
+   "pause": 0.5
+  },
+  {
+   "say": "Each post is worth five thousand rupees.",
+   "cap": "Each post is worth ₹5,000.",
+   "pause": 0.18
+  },
+  {
+   "say": "So four extra posts is twenty thousand rupees, unpaid.",
+   "cap": "So 4 extra posts is ₹20,000, unpaid.",
+   "pause": 0.18
+  },
+  {
+   "say": "That is two point four lakh rupees a year.",
+   "cap": "That is ₹2.4 lakh a year.",
+   "pause": 0.5
+  },
+  {
+   "say": "The fix: write the scope, and log every extra as a deliverable.",
+   "cap": "The fix: write the scope, and log every extra as a deliverable.",
+   "pause": 0.18
+  },
+  {
+   "say": "In the agency demo, the projects screen counts them for every client.",
+   "cap": "In the agency demo, the projects screen counts them for every client.",
+   "pause": 0.18
+  },
+  {
+   "say": "So the extras show, and you can bill them or agree a swap.",
+   "cap": "So the extras show, and you can bill them or agree a swap.",
+   "pause": 0.5
+  },
+  {
+   "say": "Try a live demo at resolve A I dot C C.",
+   "cap": "Try a live demo at resolveai.cc",
+   "pause": 0.18
+  },
+  {
+   "say": "Follow for more.",
+   "cap": "Follow for more.",
+   "pause": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "place": "office",
+   "dim": 0.15,
+   "els": [
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "MONEY LEAK"
+      ],
+      "kw": {
+       "size": 42
+      }
+     },
+     "x": 540.0,
+     "y": 300,
+     "at": -1,
+     "anim": "pop",
+     "delay": 0
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Free work,",
+      "every month?"
+     ],
+     "hl": [
+      "every",
+      "month?"
+     ],
+     "size": 104,
+     "x": 540.0,
+     "y": 370,
+     "at": -1,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "person",
+      "args": [
+       "staff",
+       "stress",
+       2
+      ],
+      "kw": {
+       "scale": 1.3
+      }
+     },
+     "x": 760,
+     "y": 981.0,
+     "at": -1,
+     "anim": "rise",
+     "delay": 0,
+     "float": 0
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "SCOPE CREEP"
+      ],
+      "kw": {
+       "size": 50,
+       "bg": [
+        228,
+        87,
+        46
+       ],
+       "fg": [
+        255,
+        255,
+        255
+       ]
+      }
+     },
+     "x": 330,
+     "y": 1180,
+     "at": 1,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "until": 2,
+   "kind": "hook",
+   "seed": 3
+  },
+  {
+   "place": "office",
+   "dim": 0.62,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "Projects with",
+      "scope creep"
+     ],
+     "hl": [],
+     "size": 76,
+     "x": 540.0,
+     "y": 470,
+     "at": 2,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "count",
+     "to": 52,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "indian": false,
+     "size": 210,
+     "x": 540.0,
+     "y": 700,
+     "color": "red",
+     "at": 2,
+     "delay": 0.15,
+     "dur": 1.1
+    },
+    {
+     "type": "head",
+     "lines": [
+      "PMI Pulse of the",
+      "Profession, 2018"
+     ],
+     "hl": [],
+     "size": 60,
+     "x": 540.0,
+     "y": 1040,
+     "at": 2,
+     "delay": 0.1,
+     "align": "center",
+     "color": "white"
+    }
+   ],
+   "until": 3,
+   "kind": "number",
+   "seed": 4
+  },
+  {
+   "place": "office",
+   "dim": 0.0,
+   "els": [
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "A TYPICAL AGENCY"
+      ],
+      "kw": {
+       "size": 40
+      }
+     },
+     "x": 540.0,
+     "y": 300,
+     "at": 3,
+     "anim": "pop",
+     "delay": 0
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "person",
+      "args": [
+       "staff",
+       "phone",
+       1
+      ],
+      "kw": {
+       "scale": 1.3
+      }
+     },
+     "x": 280,
+     "y": 981.0,
+     "at": 3,
+     "anim": "rise",
+     "delay": 0,
+     "float": 0
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "bubble",
+      "args": [
+       [
+        "Client: Just one",
+        "more reel this",
+        "week?"
+       ]
+      ],
+      "kw": {
+       "w": 700,
+       "tail": "left"
+      }
+     },
+     "x": 640,
+     "y": 700,
+     "at": 3,
+     "anim": "pop",
+     "delay": 0.35
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "bubble",
+      "args": [
+       [
+        "Sure, no",
+        "problem!"
+       ]
+      ],
+      "kw": {
+       "w": 640,
+       "tail": "right",
+       "bg": [
+        201,
+        162,
+        39
+       ]
+      }
+     },
+     "x": 520,
+     "y": 1020,
+     "at": 4,
+     "anim": "pop",
+     "delay": 0.2
+    }
+   ],
+   "until": 6,
+   "kind": "story",
+   "seed": 5
+  },
+  {
+   "place": "office",
+   "dim": 0.62,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "Free work",
+      "every month"
+     ],
+     "hl": [],
+     "size": 76,
+     "x": 540.0,
+     "y": 470,
+     "at": 6,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "count",
+     "to": 20000,
+     "prefix": "₹",
+     "suffix": "",
+     "dec": 0,
+     "indian": true,
+     "size": 210,
+     "x": 540.0,
+     "y": 700,
+     "color": "red",
+     "at": 6,
+     "delay": 0.15,
+     "dur": 1.1
+    },
+    {
+     "type": "head",
+     "lines": [
+      "4 extra posts x ₹5,000",
+      "typical example"
+     ],
+     "hl": [],
+     "size": 60,
+     "x": 540.0,
+     "y": 1040,
+     "at": 7,
+     "delay": 0.1,
+     "align": "center",
+     "color": "white"
+    }
+   ],
+   "until": 9,
+   "kind": "number",
+   "seed": 6
+  },
+  {
+   "place": "office",
+   "dim": 0.7,
+   "els": [
+    {
+     "type": "head",
+     "lines": [
+      "Count what",
+      "you deliver."
+     ],
+     "hl": [
+      "deliver."
+     ],
+     "size": 80,
+     "x": 540.0,
+     "y": 230,
+     "at": 9,
+     "delay": 0,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "browser",
+      "args": [
+       "assets/shots/hub-projects-1600.webp"
+      ],
+      "kw": {
+       "w": 960
+      }
+     },
+     "x": 540.0,
+     "y": 860,
+     "at": 9,
+     "anim": "rise",
+     "delay": 0.1
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "Done and total, per client"
+      ],
+      "kw": {
+       "size": 46
+      }
+     },
+     "x": 540.0,
+     "y": 1315,
+     "at": 10,
+     "anim": "pop",
+     "delay": 0.2
+    }
+   ],
+   "until": 12,
+   "kind": "screen",
+   "seed": 7
+  },
+  {
+   "place": "city",
+   "dim": 0.55,
+   "no_caps": true,
+   "els": [
+    {
+     "type": "img",
+     "make": {
+      "fn": "logo",
+      "args": [],
+      "kw": {
+       "size": 190
+      }
+     },
+     "x": 540.0,
+     "y": 420,
+     "at": 12,
+     "anim": "pop",
+     "delay": 0
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Bill your",
+      "extra work."
+     ],
+     "hl": [
+      "extra",
+      "work."
+     ],
+     "size": 90,
+     "x": 540.0,
+     "y": 600,
+     "at": 12,
+     "delay": 0.2,
+     "align": "center",
+     "color": "white"
+    },
+    {
+     "type": "img",
+     "make": {
+      "fn": "chip",
+      "args": [
+       "Try a live demo: resolveai.cc"
+      ],
+      "kw": {
+       "size": 46
+      }
+     },
+     "x": 540.0,
+     "y": 1000,
+     "at": 12,
+     "anim": "pop",
+     "delay": 0.6
+    },
+    {
+     "type": "head",
+     "lines": [
+      "Follow for more"
+     ],
+     "hl": [],
+     "size": 56,
+     "x": 540.0,
+     "y": 1120,
+     "at": 13,
+     "delay": 0.3,
+     "align": "center",
+     "color": "white"
+    }
+   ],
+   "until": "end",
+   "kind": "ending",
+   "seed": 8
+  }
+ ],
+ "cover": {
+  "kicker": "MONEY LEAK",
+  "big": [
+   "FREE WORK",
+   "₹20,000 A MONTH"
+  ],
+  "sub": "Scope creep, typical example",
+  "place": "office",
+  "person": [
+   "staff",
+   "point",
+   2
+  ]
+ },
+ "sources": [
+  {
+   "fact": "PMI (Project Management Institute), PM Network, 'Scope Patrol' (Catherine Elton, July 2018): '52 percent of projects completed in the last 12 months experienced scope creep or uncontrolled changes to the project's scope', up from 43 percent five years earlier, per PMI's 2018 Pulse of the Profession.",
+   "url": "https://www.pmi.org/learning/library/scope-creep-rising-11308",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "ResolveAI Agency Hub page: 'Deliverables with owners, due dates and status'; 'Delivery lives in chats. Who is doing what for which client is spread across WhatsApp, email and spreadsheets.'; 'The demo opens a working copy with sample data. View only, no sign-up.' (page text read from the site's published source on this date)",
+   "url": "https://www.resolveai.cc/agency-management-software",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Agency Hub demo Projects screen (hub.resolveai.cc, sample data): one row per client project with Type (Retainer or One-off), Progress shown as '<done>/<total> done' plus '<n> late', Ends, Budget and Status; each project has a 'Scope / notes' field and its own Deliverables list (client/src/pages/Projects.tsx, read on this date; matches assets/shots/hub-projects)",
+   "url": "https://hub.resolveai.cc",
+   "fetched": "2026-12-07"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-07T20:30:00+05:30",
+  "instagram_caption": "Is your agency giving away ₹20,000 of work every month?\n\nPMI's 2018 Pulse of the Profession found scope creep in 52% of projects, up from 43% five years before. Take a typical agency on a ₹60,000 retainer for 12 posts a month that ends up delivering 16. At ₹5,000 a post, the 4 extras are ₹20,000 of unpaid work a month, or ₹2.4 lakh a year. This is a typical example, not a real client.\n\nWrite the agreed scope on each project, log every extra as its own deliverable, then bill it or agree a swap.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: PMI Pulse of the Profession 2018 (PM Network); ResolveAI Agency Hub.\n\nHow do you handle the \"just one more\" requests from clients?\n\n#resolveai #agencylife #digitalagency #scopecreep #agencyowner",
+  "youtube_title": "Scope Creep: The Free Work Your Agency Gives Away",
+  "youtube_description": "PMI's 2018 Pulse of the Profession found scope creep in 52% of projects. In a typical example, an agency on a ₹60,000 retainer for 12 posts that delivers 16 gives away ₹20,000 of work a month, or ₹2.4 lakh a year. Write the scope down, log every extra as a deliverable, and bill it or agree a swap. The agency is a typical example, not a real client.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• PMI, \"Scope Patrol\" (PM Network, 2018) (fetched Dec 7, 2026)\n• ResolveAI, \"Agency Management Software: Leads, Clients & Deliverables\" (fetched Dec 7, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #AgencyLife"
+ },
+ "math": [
+  {
+   "expr": "52",
+   "expect": "52",
+   "note": "PMI Pulse of the Profession 2018: 52% of projects completed in the last 12 months had scope creep"
+  },
+  {
+   "expr": "43",
+   "expect": "43",
+   "note": "PMI: 43% five years earlier"
+  },
+  {
+   "expr": "60000",
+   "expect": "60000",
+   "note": "typical example: monthly retainer in rupees"
+  },
+  {
+   "expr": "12",
+   "expect": "12",
+   "note": "typical example: posts agreed per month"
+  },
+  {
+   "expr": "16",
+   "expect": "16",
+   "note": "typical example: posts actually delivered"
+  },
+  {
+   "expr": "60000 // 12",
+   "expect": "5000",
+   "note": "typical example: value of one post in rupees"
+  },
+  {
+   "expr": "16 - 12",
+   "expect": "4",
+   "note": "typical example: extra posts a month"
+  },
+  {
+   "expr": "(16 - 12) * (60000 // 12)",
+   "expect": "20000",
+   "note": "typical example: unpaid work a month in rupees"
+  },
+  {
+   "expr": "(16 - 12) * (60000 // 12) * 12 / 100000",
+   "expect": "2.4",
+   "note": "typical example: unpaid work a year, in lakh rupees"
+  }
+ ]
+}
