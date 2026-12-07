@@ -1,0 +1,6 @@
+{
+ "post_at": "2026-12-08T09:30:00+05:30",
+ "text": "Your hospital beds are 90% full. Is that good news?\n\nA full ward looks like good business. But it leaves no room for the next emergency.\n\nA BMJ study that modelled hospital bed use (Bagust et al., 1999) found that risks show up when average bed occupancy goes above about 85%. At 90% or more, a hospital can expect regular bed shortages and periodic bed crises.\n\nWork out your own number:\n• Bed occupancy % = inpatient days / (beds x days in the period) x 100\n• A typical 50 bed hospital has 50 x 30 = 1,500 bed days in a 30 day month.\n• If patients used 1,200 of them, occupancy is 80%.\nThis is a typical example, not a real client.\n\nThen watch it ward by ward, every day, not once a year. In our hospital ERP demo, with sample data and no sign-up, the dashboard shows beds occupied and beds by ward.\n\nWatch the short version:\nhttps://youtube.com/shorts/Ck1nj2gQxR0\n\nWhat was your hospital's bed occupancy last month?\n\n#ERP #Healthcare #HospitalManagement",
+ "link": "https://youtube.com/shorts/Ck1nj2gQxR0",
+ "image": "linkedin/L010_bed_occupancy.jpg"
+}
