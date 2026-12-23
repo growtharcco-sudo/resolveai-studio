@@ -1,0 +1,22 @@
+name: Save a finished 3D Reel (branch "renders", posts nothing)
+# When a 3D render finishes, copies its video.mp4 and cover.png into the branch "renders", replacing the last one.
+# By hand: push checks/save3d.txt with the number of the finished render run.
+on:
+  workflow_run: { workflows: ["Render a 3D Reel (free, 20 machines)"], types: [completed], branches: [main] }
+  push: { branches: [main], paths: ["checks/save3d.txt"] }
+permissions: { contents: write, actions: read }
+jobs:
+  save:
+    if: github.event_name == 'push' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          FINISHED: ${{ github.event.workflow_run.id }}
+        run: |
+          RUN="$FINISHED"; [ -n "$RUN" ] || RUN=$(head -1 checks/save3d.txt | tr -cd '0-9')
+          mkdir /tmp/out && gh run download "$RUN" -n reel3d -D /tmp/out && ls -la /tmp/out
+          cd /tmp/out && git init -q -b renders && git config user.name resolveai-bot && git config user.email bot@users.noreply.github.com
+          git add video.mp4 cover.png && git commit -qm "3D Reel from render $RUN"
+          git push -q -f "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" renders
