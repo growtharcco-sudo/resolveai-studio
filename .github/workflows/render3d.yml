@@ -25,3 +25,21 @@ jobs:
           cd work/$ID/frames && for s in *; do f=$(ls $s | head -1 | cut -d. -f1); ffmpeg -loglevel error -framerate 30 -start_number $((10#$f)) -i $s/%04d.png -vf "scale=out_color_matrix=bt709:out_range=tv,format=yuv444p" -c:v libx264 -crf 8 -preset fast -color_primaries bt709 -color_trc bt709 -colorspace bt709 ../../../${s}__$f.mp4; done
       - uses: actions/upload-artifact@v4
         with: { name: "part-${{ matrix.part }}", path: "*__*.mp4", retention-days: 5 }
+  finish:
+    needs: frames
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/kokoro, key: kokoro-v1.0 }
+      - run: pip install -q -r requirements.txt opencv-python-headless
+      - uses: actions/download-artifact@v4
+        with: { path: parts }
+      - run: |
+          ID="${{ inputs.reel }}"; [ -n "$ID" ] || ID=$(head -1 checks/render3d.txt | tr -cd 'A-Za-z0-9_')
+          python r3d/render.py $ID --voice && python r3d/finish.py $ID parts && mkdir out && cp work/$ID/video.mp4 work/$ID/cover.png out/
+      - uses: actions/upload-artifact@v4
+        with: { name: reel3d, path: out/, retention-days: 14 }

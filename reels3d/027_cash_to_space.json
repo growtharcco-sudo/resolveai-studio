@@ -1,18 +1,160 @@
-{"id": "027_cash_to_space", "phrases": [
- {"say": "This pile of cash goes all the way to space.", "cap": "This pile of cash goes all the way to space.", "shot": "yard", "pause": 0.12},
- {"say": "It's what small businesses say they are owed.", "cap": "It's what small businesses say they are owed.", "shot": "wide", "pause": 0.2},
- {"say": "Let's climb it.", "cap": "Let's climb it.", "pause": 0.3},
- {"say": "One lakh rupees, in five hundreds. Two centimetres.", "cap": "₹1 lakh, in ₹500 notes. 2 centimetres.", "shot": "table", "pause": 0.3},
- {"say": "One crore. Two metres. Already taller than you.", "cap": "₹1 crore. 2 metres. Already taller than you.", "shot": "man", "pause": 0.3},
- {"say": "Four hundred and fifteen crore. We just passed the tallest building on Earth.", "cap": "₹415 crore. We just passed the tallest building on Earth.", "shot": "city", "pause": 0.3},
- {"say": "Four and a half thousand crore. Higher than Mount Everest.", "cap": "₹4,500 crore. Higher than Mount Everest.", "shot": "everest", "pause": 0.3},
- {"say": "Fifty thousand crore. This is space.", "cap": "₹50,000 crore. This is space.", "shot": "space", "pause": 0.25},
- {"say": "And the pile is still going.", "cap": "And the pile is still going.", "pause": 0.45},
- {"say": "Fifty five thousand, two hundred and forty four crore rupees.", "cap": "₹55,244 crore.", "shot": "top", "pause": 0.35},
- {"say": "That is every late payment claim filed on the government's M S M E portal.", "cap": "That is every late payment claim filed on the government's MSME portal.", "pause": 0.2},
- {"say": "And that is only the people who filed.", "cap": "And that is only the people who filed.", "pause": 0.35},
- {"say": "The rule is simple. A buyer gets forty five days, at most.", "cap": "The rule is simple. A buyer gets 45 days, at most.", "shot": "calendar", "pause": 0.3},
- {"say": "So. Who owes you money, and since when?", "cap": "So. Who owes you money, and since when?", "shot": "phone", "pause": 0.35},
- {"say": "Put every unpaid bill on one screen. Try the demo at resolve A I dot C C.", "cap": "Put every unpaid bill on one screen. Try the demo at resolveai.cc", "pause": 0.3},
- {"say": "Or keep adding to the pile.", "cap": "Or keep adding to the pile.", "shot": "loop", "pause": 0.35}
-]}
+{
+ "id": "027_cash_to_space",
+ "phrases": [
+  {
+   "say": "This pile of cash goes all the way to space.",
+   "cap": "This pile of cash goes all the way to space.",
+   "shot": "yard",
+   "pause": 0.12
+  },
+  {
+   "say": "It's what small businesses say they are owed.",
+   "cap": "It's what small businesses say they are owed.",
+   "shot": "wide",
+   "pause": 0.2
+  },
+  {
+   "say": "Let's climb it.",
+   "cap": "Let's climb it.",
+   "pause": 0.3
+  },
+  {
+   "say": "One lakh rupees, in five hundreds. Two centimetres.",
+   "cap": "₹1 lakh, in ₹500 notes. 2 centimetres.",
+   "shot": "table",
+   "pause": 0.3
+  },
+  {
+   "say": "One crore. Two metres. Already taller than you.",
+   "cap": "₹1 crore. 2 metres. Already taller than you.",
+   "shot": "man",
+   "pause": 0.3
+  },
+  {
+   "say": "Four hundred and fifteen crore. We just passed the tallest building on Earth.",
+   "cap": "₹415 crore. We just passed the tallest building on Earth.",
+   "shot": "city",
+   "pause": 0.3
+  },
+  {
+   "say": "Four and a half thousand crore. Higher than Mount Everest.",
+   "cap": "₹4,500 crore. Higher than Mount Everest.",
+   "shot": "everest",
+   "pause": 0.3
+  },
+  {
+   "say": "Fifty thousand crore. This is space.",
+   "cap": "₹50,000 crore. This is space.",
+   "shot": "space",
+   "pause": 0.25
+  },
+  {
+   "say": "And the pile is still going.",
+   "cap": "And the pile is still going.",
+   "pause": 0.45
+  },
+  {
+   "say": "Fifty five thousand, two hundred and forty four crore rupees.",
+   "cap": "₹55,244 crore.",
+   "shot": "top",
+   "pause": 0.35
+  },
+  {
+   "say": "That is every late payment claim filed on the government's M S M E portal.",
+   "cap": "That is every late payment claim filed on the government's MSME portal.",
+   "pause": 0.2
+  },
+  {
+   "say": "And that is only the people who filed.",
+   "cap": "And that is only the people who filed.",
+   "pause": 0.35
+  },
+  {
+   "say": "The rule is simple. A buyer gets forty five days, at most.",
+   "cap": "The rule is simple. A buyer gets 45 days, at most.",
+   "shot": "calendar",
+   "pause": 0.3
+  },
+  {
+   "say": "So. Who owes you money, and since when?",
+   "cap": "So. Who owes you money, and since when?",
+   "shot": "phone",
+   "pause": 0.35
+  },
+  {
+   "say": "Put every unpaid bill on one screen. Try the demo at resolve A I dot C C.",
+   "cap": "Put every unpaid bill on one screen. Try the demo at resolveai.cc",
+   "pause": 0.3
+  },
+  {
+   "say": "Or keep adding to the pile.",
+   "cap": "Or keep adding to the pile.",
+   "shot": "loop",
+   "pause": 0.35
+  }
+ ],
+ "math": [
+  {
+   "expr": "200*0.1/10",
+   "expect": "2.0",
+   "note": "₹1 lakh = 200 notes of ₹500, about 0.1 mm each: 2 cm"
+  },
+  {
+   "expr": "20000*0.1/1000",
+   "expect": "2.0",
+   "note": "₹1 crore = 20,000 notes: 2 m"
+  },
+  {
+   "expr": "415*2",
+   "expect": "830",
+   "note": "₹415 crore: 830 m, above the 828 m Burj Khalifa"
+  },
+  {
+   "expr": "4500*2",
+   "expect": "9000",
+   "note": "₹4,500 crore: 9,000 m, above Everest (8,849 m)"
+  },
+  {
+   "expr": "50000*2/1000",
+   "expect": "100.0",
+   "note": "₹50,000 crore: 100 km, the Karman line"
+  },
+  {
+   "expr": "round(55244.29*2/1000)",
+   "expect": "110",
+   "note": "₹55,244 crore: about 110 km"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Press Information Bureau",
+   "title": "From Enterprise to Empowerment: The MSME Story (2,56,892 applications worth ₹55,244.29 crore on MSME Samadhaan, June 2026)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278107",
+   "fetched": "2026-12-24"
+  },
+  {
+   "outlet": "Ministry of MSME",
+   "title": "MSME Samadhaan portal: payment within 45 days of acceptance",
+   "url": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_Welcome.aspx",
+   "fetched": "2026-12-24"
+  },
+  {
+   "outlet": "The Skyscraper Center",
+   "title": "Burj Khalifa, 828 m",
+   "url": "https://www.skyscrapercenter.com/building/burj-khalifa/3",
+   "fetched": "2026-12-24"
+  },
+  {
+   "outlet": "Space.com",
+   "title": "The Karman Line: Where does space begin?",
+   "url": "https://www.space.com/karman-line-where-does-space-begin",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "This pile of cash goes all the way to space 🚀\n\nSmall businesses in India have filed late payment claims worth ₹55,244 crore on the government's MSME Samadhaan portal (up to June 2026). Stack that in ₹500 notes, about 0.1 mm each, and the pile is about 110 km tall. Space starts at 100 km.\n\nAnd that is only the people who filed. Buyers have to pay registered micro and small suppliers within 45 days at most, so know who owes you and since when.\n\nSee every unpaid bill on one screen: live demo with sample data at resolveai.cc, no sign-up.\n\nSource: PIB (June 2026), MSME Samadhaan. Some of these claims have since been settled.\n\nWhat is the longest a customer has ever made you wait for a payment?\n\n#resolveai #msme #smallbusiness #cashflow #3danimation",
+  "youtube_title": "This Pile Of Late Payments Reaches Space",
+  "youtube_description": "Small businesses in India have filed late payment claims worth ₹55,244 crore on the MSME Samadhaan portal (up to June 2026). In ₹500 notes, that is one pile about 110 km tall. Heights are to scale at about 0.1 mm a note; the width is enlarged so you can see it. Some of these claims have since been settled.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• Press Information Bureau, \"From Enterprise to Empowerment: The MSME Story\" (fetched Dec 24, 2026)\n• Ministry of MSME, MSME Samadhaan portal (fetched Dec 24, 2026)\n• The Skyscraper Center, \"Burj Khalifa\" (fetched Dec 24, 2026)\n• Space.com, \"The Karman Line: Where does space begin?\" (fetched Dec 24, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #MSME"
+ }
+}

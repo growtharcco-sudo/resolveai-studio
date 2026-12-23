@@ -160,3 +160,26 @@ as examples, no invented clients or results, no dashes, no "small team", no pers
 - Text: 600 to 1,300 characters, first line is the hook, short lines, one real question near the end, 3 hashtags at the
   end (#ERP plus two topic tags). Write as ResolveAI ("we"). Link written out in the text as well.
 - Commit `linkedin/` with the day's other files and push. Mention it in the day's message in one line.
+
+## F. 3D Reels (Blender, free): the flagship format
+Use for one big idea, not for a routine tip. First example: `027_cash_to_space`.
+**What the numbers say (Dec 2026):** most Shorts got 5 to 40 views; the breakouts opened on a surprise anyone understands
+("Your hospital beds are 90% full. Is that good news?", 1,107; "the whole team is on leave", 647). So a 3D Reel needs:
+1. One fact turned into something you can SEE (a pile to space, a room filling up, a clock eating a factory). If the idea
+   can't be drawn as one picture, it is not a 3D Reel.
+2. Frame 0 is already the big picture, and phrase 0 says the impossible-sounding true thing in under 2.5 seconds.
+3. A climb: each shot bigger than the last, with a meter on screen so viewers want the end. New shot every 2 to 4 seconds.
+4. Silence before the number. Then what it means for the owner, one question, one demo screen.
+5. The last line runs into the first line, so the Reel loops.
+Files: `reels3d/<id>.json` (phrases with `shot`, sources, math, post), `r<id>.py` (one function per shot, blocks from
+`r3d/lib.py`), `g<id>.py` (meter, labels, cover), `s<id>.py` (sound score, tools in `r3d/sound.py`).
+Steps:
+```
+pip install bpy==5.3.1 opencv-python-headless scipy
+python r3d/render.py <id> --voice                       # narration first: shot lengths come from it (commit the .times.json)
+python r3d/render.py <id> --still yard:0 city:60        # half-size test frames. Look at start, middle and end of EVERY shot
+echo <id> > checks/render3d.txt && git push              # 20 free GitHub machines render all frames, then join and mix
+gh run download <run> -n reel3d                          # video.mp4 + cover.png
+```
+Fact, caption and wording rules are the same as every Reel. Never draw a real banknote, logo, building brand or person.
+Say on screen when something is not to scale.

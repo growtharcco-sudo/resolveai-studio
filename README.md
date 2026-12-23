@@ -20,3 +20,4 @@ briefs/<id>.json  --pipeline/kit.py-->  specs/<id>.json  --pipeline/make_reel.py
 
 How to make a Reel: `ROUTINE.md`. One-time setup: `SETUP.md`.
 - `pipeline/carousel.py`: weekly Instagram carousel (1080x1350 slides) from a brief in `carousels/`
+- `r3d/` + `reels3d/`: 3D Reels (Blender), rendered free on 20 GitHub machines. How to: `ROUTINE.md` section F
