@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tools/check_keys.py", ".github/workflows/keys.yml", "checks/**"]
+    paths: ["tools/check_keys.py", ".github/workflows/keys.yml", "checks/keys.txt"]
 jobs:
   check:
     runs-on: ubuntu-latest
