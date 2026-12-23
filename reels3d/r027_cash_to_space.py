@@ -223,7 +223,7 @@ def city(n):
             v += [(a + x, b_ + y, c) for a, b_, c in cube_v(rnd.uniform(3.4, 5), rnd.uniform(3.4, 5), h, 0)]; f += [[q + k for q in F] for F in CUBE_F]
     for i in range(4): obj(mesh("city", *V[i], mats[i]))
     spire(7, 13, 82.8)
-    me = packs(2.7, .42); pile(me, 330, .43, (-3.2, 0, 0), jitter=.05, twist=.04, rz=.25)
+    me = packs(2.7, .42); pile(me, 460, .43, (-3.2, 0, 0), jitter=.05, twist=.04, rz=.25)
     cm = mat("#F5D7DA", 1.0, name="cl2")
     for i, (x, y, z, s) in enumerate([(-14, 14, 60, 5), (16, 26, 66, 6), (-1, 44, 56, 9), (-10, 34, 74, 6), (24, 10, 52, 4), (-22, 44, 90, 8), (24, 50, 86, 8)]):
         e = cloud((x, y, z), s, i, cm); bake(e, n, lambda f, x=x, y=y, z=z: dict(loc=(x + f * .012, y, z)))
@@ -261,7 +261,7 @@ def everest(n):
         for i, d in enumerate(sk[q].data): d.co = Vector(fv[i]) + Vector((0, math.sin(fv[i][0] * 2.2 + ph) * .35 * fv[i][0] / 3.6 * 1.6, 0))
     for fr in range(-1, n + 2):
         for q, ph in ((1, 0), (2, pi / 2)): sk[q].slider_min = -1; sk[q].value = math.cos(fr * .5 + ph); sk[q].keyframe_insert("value", frame=fr)
-    me = packs(2.6, .42); pile(me, 330, .43, (-13.5, -12, 0), jitter=.05, twist=.04, rz=.2)
+    me = packs(2.6, .42); pile(me, 460, .43, (-13.5, -12, 0), jitter=.05, twist=.04, rz=.2)
     cm = mat("#FFE9DE", 1.0, name="cl3"); rnd = random.Random(5)
     for i in range(46):
         x, y = rnd.uniform(-95, 95), rnd.uniform(-6, 150); cloud((x, y, rnd.uniform(34, 45)), rnd.uniform(10, 18), i, cm)
@@ -278,7 +278,7 @@ def floaters(n, count, zc, seed=3, r=(9, 26), size=5.2, arc=(-.62, pi + .62), ho
     for i in range(count):
         a = rnd.uniform(*arc); q = rnd.uniform(*r); z = zc + rnd.uniform(-26, 26)
         while hole and hole[1] < z < hole[2] and min(abs(math.cos(a + k * .0022 * n / 4) * q) for k in range(5)) < hole[0]: a = rnd.uniform(*arc); q = rnd.uniform(*r); z = zc + rnd.uniform(-26, 26)
-         rr = [rnd.uniform(-3, 3) for _ in range(3)]; w = [rnd.uniform(-.011, .011) for _ in range(3)]; o = obj(I[i % 4]); s = size * rnd.uniform(.7, 1.15)
+        rr = [rnd.uniform(-3, 3) for _ in range(3)]; w = [rnd.uniform(-.011, .011) for _ in range(3)]; o = obj(I[i % 4]); s = size * rnd.uniform(.7, 1.15)
         bake(o, n, lambda f, a=a, q=q, z=z, rr=rr, w=w, s=s: dict(loc=(math.cos(a + f * .0022) * q, math.sin(a + f * .0022) * q, z + math.sin(f * .02 + a) * .8), rot=[rr[k] + w[k] * f for k in range(3)], scale=s))
 
 
