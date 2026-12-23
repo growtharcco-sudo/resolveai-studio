@@ -8,3 +8,5 @@ queue/*/sheet.png
 .changed
 __pycache__/
 *.pyc
+work/
+__pycache__/
