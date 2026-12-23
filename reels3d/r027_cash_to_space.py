@@ -250,9 +250,11 @@ def everest(n):
     f = [(j * N + i, j * N + i + 1, (j + 1) * N + i + 1, (j + 1) * N + i) for j in range(N - 1) for i in range(N - 1)]
     m = bpy.data.materials.new("snow"); m.use_nodes = True; nn = m.node_tree.nodes; l = m.node_tree.links; b = nn["Principled BSDF"]; b.inputs["Roughness"].default_value = .7
     g = nn.new("ShaderNodeNewGeometry"); s = nn.new("ShaderNodeSeparateXYZ"); l.new(g.outputs["Normal"], s.inputs[0]); no = nn.new("ShaderNodeTexNoise"); no.inputs["Scale"].default_value = .22; no.inputs["Detail"].default_value = 8; l.new(g.outputs["Position"], no.inputs["Vector"])
-    ad = nn.new("ShaderNodeMath"); ad.operation = "MULTIPLY_ADD"; ad.inputs[1].default_value = .55; l.new(no.outputs[0], ad.inputs[0]); l.new(s.outputs[2], ad.inputs[2])
+    ad = nn.new("ShaderNodeMath"); ad.operation = "MULTIPLY_ADD"; ad.inputs[1].default_value = .55; l.new(no.outputs[0], ad.inputs[0]); at = nn.new("ShaderNodeAttribute"); at.attribute_name = "slope"; l.new(at.outputs["Fac"], ad.inputs[2])
     cr = nn.new("ShaderNodeValToRGB"); ramp(cr, [(.0, "#232A4A"), (.74, "#3B4470"), (.80, "#DCE6FF"), (1, "#FFFFFF")]); l.new(ad.outputs[0], cr.inputs[0]); l.new(cr.outputs[0], b.inputs["Base Color"])
-    obj(mesh("mt", v, f, m, True), (0, 26, 0)); px, py = float(top[0]), float(top[1]) + 26
+    from scipy.ndimage import gaussian_filter as gf
+    hz = gf(v[:, 2].reshape(N, N), 2.2); gy, gx = np.gradient(hz, S / (N - 1)); sl = 1 / np.sqrt(1 + gx * gx + gy * gy); mt = mesh("mt", v, f, m, True); mt.attributes.new("slope", "FLOAT", "POINT").data.foreach_set("value", sl.astype(np.float32).ravel())
+    obj(mt, (0, 26, 0)); px, py = float(top[0]), float(top[1]) + 26
     pole = capsule(.12, 4.2, mat("#D8DCE8", .3, .8), (px, py, H - .3)); g_ = 14; fv = [(x / g_ * 3.6, 0, y * 2.1) for y in (0, 1) for x in range(g_ + 1)]; ff = [(i, i + 1, g_ + 2 + i, g_ + 1 + i) for i in range(g_)]
     fl = obj(mesh("flag", fv, ff, mat("#E5484D", .6), True), (px, py, H + 1.7)); sk = [fl.shape_key_add(name="b")] + [fl.shape_key_add(name=str(i)) for i in range(2)]
     for q, ph in ((1, 0), (2, pi / 2)):
@@ -271,10 +273,12 @@ def everest(n):
 
 
 # 7 -------------------------------------------------------------------------------------------------------------------
-def floaters(n, count, zc, seed=3, r=(9, 26), size=5.2, arc=(-.62, pi + .62)):
+def floaters(n, count, zc, seed=3, r=(9, 26), size=5.2, arc=(-.62, pi + .62), hole=None):
     rnd = random.Random(seed); I = invoices()
     for i in range(count):
-        a = rnd.uniform(*arc); q = rnd.uniform(*r); z = zc + rnd.uniform(-26, 26); rr = [rnd.uniform(-3, 3) for _ in range(3)]; w = [rnd.uniform(-.011, .011) for _ in range(3)]; o = obj(I[i % 4]); s = size * rnd.uniform(.7, 1.15)
+        a = rnd.uniform(*arc); q = rnd.uniform(*r); z = zc + rnd.uniform(-26, 26)
+        while hole and hole[1] < z < hole[2] and min(abs(math.cos(a + k * .0022 * n / 4) * q) for k in range(5)) < hole[0]: a = rnd.uniform(*arc); q = rnd.uniform(*r); z = zc + rnd.uniform(-26, 26)
+         rr = [rnd.uniform(-3, 3) for _ in range(3)]; w = [rnd.uniform(-.011, .011) for _ in range(3)]; o = obj(I[i % 4]); s = size * rnd.uniform(.7, 1.15)
         bake(o, n, lambda f, a=a, q=q, z=z, rr=rr, w=w, s=s: dict(loc=(math.cos(a + f * .0022) * q, math.sin(a + f * .0022) * q, z + math.sin(f * .02 + a) * .8), rot=[rr[k] + w[k] * f for k in range(3)], scale=s))
 
 
@@ -294,7 +298,7 @@ def top(n):
     for s, sz, z, m, d in (("₹55,244", 5.6, 8.6, gold, 8), ("CRORE", 4.0, 3.7, white, 14)):
         o = text(s, sz, m, (0, -1, zt + z), depth=.13, bevel=.02)
         bake(o, n, lambda f, z=z, d=d: dict(loc=(0, -1, zt + z + .25 * math.sin(f * .035)), rot=(pi / 2, 0, mix(-1.5, 0, out((f - d) / 26, 4)) + .05 * math.sin(f * .02)), scale=max(.001, back((f - d) / 18))))
-    floaters(n, 24, zt + 2, 9, (16, 42), 5.4, (.25, pi - .95)); floaters(n, 7, zt - 9, 12, (12, 16), 4.6, (-.75, -.1)); floaters(n, 6, zt - 10, 15, (12, 16), 4.6, (pi - .5, pi + .1))
+    floaters(n, 24, zt + 2, 9, (16, 42), 5.4, (.25, pi - .95), (21, zt - 3, zt + 15)); floaters(n, 7, zt - 9, 12, (12, 16), 4.6, (-.75, -.1)); floaters(n, 6, zt - 10, 15, (12, 16), 4.6, (pi - .5, pi + .1))
     area((-26, -36, zt + 14), (0, 0, zt), 60000, 14, "#FFD18C"); area((30, -14, zt + 10), (0, 0, zt + 2), 42000, 12, "#6F9BFF"); area((0, -30, zt + 8), (0, 0, zt + 6), 9000, 18, "#FFFFFF"); area((8, 26, zt + 20), (0, 0, zt + 6), 40000, 8, "#FFB25E")
     c = camera(27); t = lambda f: smooth(f / n)
     def P(f): a = mix(-.55, .62, f / n) * out(f / 40, 2) ; q = mix(26, 34, out(f / 60)) - 3 * t(f); return (math.sin(a) * q, -math.cos(a) * q, zt + mix(16, 5.5, out(f / 44)) + 3 * t(f))
