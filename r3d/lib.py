@@ -157,7 +157,7 @@ def capsule(r, h, m, loc=(0, 0, 0), rot=(0, 0, 0), r2=None, parent=None, scale=1
 
 def text(s, size, m, loc=(0, 0, 0), rot=(math.pi / 2, 0, 0), depth=.08, bevel=.012, align="CENTER", parent=None):
     c = bpy.data.curves.new("t", "FONT"); c.body = s; c.size = size; c.extrude = depth * size; c.bevel_depth = bevel * size; c.bevel_resolution = 3
-    c.align_x = align; c.align_y = "CENTER"
+    c.align_x = align; c.align_y = "CENTER"; c.space_word = 1.9
     c.font = bpy.data.fonts.get("InterTight") or bpy.data.fonts.load(FONT); c.materials.append(m)
     return obj(c, loc, rot, parent=parent)
 
