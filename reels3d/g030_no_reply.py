@@ -12,7 +12,7 @@ def graphics(fr, t, shot, f, n, F):
     if shot == "rack": k = int(max(0, min(23, (f - 8) / 2.6 + 1))) if f >= 8 else 0; card(F, fr, f"{k} of 100", "never get a reply", 300, 1, RED if k else GOLD); mid(F, fr, label(F, "1 marble = 1% of the enquiries sent", 30), 438, .92)
     if shot in OFFS:
         g = f + OFFS[shot]; c = [sum(h <= g for h in H) for H in HITS]; op = sm((f - 60) / 10) if shot == "drop" else 1
-        if shot == "hole": op = 1 - sm((f - 40) / 10)
+        if shot == "hole": op = 1 - sm((f - 72) / 10)
         act = 0 if g < 192 else 1 if g < 237 else 2 if g < 293 else 3; im, d = F.layer(860, 176)
         for i, (s, col) in enumerate(ROWS):
             x = 8 + i * 214; on = i == act; d.rounded_rectangle([x, 4, x + 202, 172], 30, fill=(9, 12, 34, 215), outline=(col if on else (90, 96, 130)) + (255,), width=6 if on else 3); d.text((x + 101, 66), str(c[i]), font=F.B(84), fill=(col if on or c[i] else (150, 156, 185)) + (255,), anchor="mm"); d.text((x + 101, 138), s, font=F.M(25), fill=(235, 238, 250, 255), anchor="mm")
