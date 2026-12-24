@@ -1,0 +1,114 @@
+{
+ "id": "029_lost_order",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "There is a two lakh rupee order somewhere in this room.",
+   "cap": "There is a ₹2 lakh order somewhere in this room.",
+   "shot": "pit",
+   "pause": 0.2
+  },
+  {
+   "say": "Good luck finding it.",
+   "cap": "Good luck finding it.",
+   "pause": 0.35
+  },
+  {
+   "say": "Picture a typical shop. A hundred messages a day.",
+   "cap": "Picture a typical shop. 100 messages a day.",
+   "shot": "rise",
+   "pause": 0.2
+  },
+  {
+   "say": "One week. Seven hundred.",
+   "cap": "One week. 700.",
+   "pause": 0.2
+  },
+  {
+   "say": "One month. Three thousand.",
+   "cap": "One month. 3,000.",
+   "pause": 0.2
+  },
+  {
+   "say": "One year. Thirty six thousand, five hundred.",
+   "cap": "One year. 36,500.",
+   "pause": 0.35
+  },
+  {
+   "say": "Good morning. Price? Is it ready? Good morning. Good morning.",
+   "cap": "Good morning. Price? Is it ready? Good morning. Good morning.",
+   "shot": "close",
+   "pause": 0.35
+  },
+  {
+   "say": "And right at the bottom...",
+   "cap": "And right at the bottom...",
+   "shot": "dive",
+   "pause": 0.25
+  },
+  {
+   "say": "Need two hundred pieces. Urgent.",
+   "cap": "Need 200 pieces. Urgent.",
+   "shot": "gold",
+   "pause": 0.4
+  },
+  {
+   "say": "Sent eleven days ago.",
+   "cap": "Sent 11 days ago.",
+   "pause": 0.6
+  },
+  {
+   "say": "He bought them from someone else.",
+   "cap": "He bought them from someone else.",
+   "shot": "gone",
+   "pause": 0.5
+  },
+  {
+   "say": "Chat is great for talking. It is a terrible place to keep orders.",
+   "cap": "Chat is great for talking. It is a terrible place to keep orders.",
+   "shot": "shelf",
+   "pause": 0.3
+  },
+  {
+   "say": "Give every order its own place. Try the demo at resolve A I dot C C.",
+   "cap": "Give every order its own place. Try the demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Because right now...",
+   "cap": "Because right now...",
+   "shot": "loop",
+   "pause": 0.3
+  }
+ ],
+ "math": [
+  {
+   "expr": "100*7",
+   "expect": "700",
+   "note": "typical example: 100 messages a day, one week"
+  },
+  {
+   "expr": "100*30",
+   "expect": "3000",
+   "note": "typical example: one month of 30 days"
+  },
+  {
+   "expr": "100*365",
+   "expect": "36500",
+   "note": "typical example: one year"
+  },
+  {
+   "expr": "200*1000",
+   "expect": "200000",
+   "note": "typical example: 200 pieces at ₹1,000 = ₹2 lakh"
+  }
+ ],
+ "sources": [],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "There is a ₹2 lakh order somewhere in this room 💬\n\nA typical shop that gets 100 messages a day has 36,500 of them after a year. Good mornings, prices, \"is it ready?\"... and one real order that nobody saw for 11 days.\n\nChat is great for talking. It is a terrible place to keep orders. Give every order a number, a due date and an owner.\n\nSee what that looks like: live demo with sample data at resolveai.cc, no sign-up.\n\nThis is a typical example, not a real customer.\n\nHave you ever found an order in your chats too late?\n\n#resolveai #smallbusiness #ordermanagement #businesstips #3danimation",
+  "youtube_title": "There Is A ₹2 Lakh Order Lost In This Room",
+  "youtube_description": "A typical shop with 100 messages a day has 36,500 of them after a year. Somewhere in there is an order nobody answered. The numbers are a typical example, not a real customer, and the room is an illustration.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #SmallBusiness"
+ }
+}

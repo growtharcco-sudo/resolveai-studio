@@ -1,0 +1,138 @@
+{
+ "id": "028_full_disk",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "One full hard disk stopped fourteen car factories.",
+   "cap": "One full hard disk stopped 14 car factories.",
+   "shot": "giant",
+   "pause": 0.2
+  },
+  {
+   "say": "No hackers. No fire. No strike.",
+   "cap": "No hackers. No fire. No strike.",
+   "pause": 0.3
+  },
+  {
+   "say": "August twenty twenty three. Toyota is cleaning up a database.",
+   "cap": "August 2023. Toyota is cleaning up a database.",
+   "shot": "disk",
+   "pause": 0.2
+  },
+  {
+   "say": "And the disk runs out of space.",
+   "cap": "And the disk runs out of space.",
+   "pause": 0.45
+  },
+  {
+   "say": "That system ordered the parts.",
+   "cap": "That system ordered the parts.",
+   "shot": "chain",
+   "pause": 0.2
+  },
+  {
+   "say": "So, no orders.",
+   "cap": "So, no orders.",
+   "pause": 0.12
+  },
+  {
+   "say": "No parts.",
+   "cap": "No parts.",
+   "pause": 0.12
+  },
+  {
+   "say": "No cars.",
+   "cap": "No cars.",
+   "pause": 0.3
+  },
+  {
+   "say": "Twenty eight production lines. All fourteen plants in Japan.",
+   "cap": "28 production lines. All 14 plants in Japan.",
+   "shot": "plants",
+   "pause": 0.3
+  },
+  {
+   "say": "Dark.",
+   "cap": "Dark.",
+   "pause": 0.6
+  },
+  {
+   "say": "Those plants were building about thirteen thousand five hundred cars. A day.",
+   "cap": "Those plants were building about 13,500 cars. A day.",
+   "shot": "cars",
+   "pause": 0.35
+  },
+  {
+   "say": "The fix? A bigger disk.",
+   "cap": "The fix? A bigger disk.",
+   "shot": "fix",
+   "pause": 0.5
+  },
+  {
+   "say": "Now look at your business. What is the one small thing that stops everything?",
+   "cap": "Now look at your business. What is the one small thing that stops everything?",
+   "shot": "laptop",
+   "pause": 0.2
+  },
+  {
+   "say": "One Excel file? One laptop? One person on leave?",
+   "cap": "One Excel file? One laptop? One person on leave?",
+   "pause": 0.35
+  },
+  {
+   "say": "Find it before it falls. Try a demo at resolve A I dot C C.",
+   "cap": "Find it before it falls. Try a demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Because it always starts small.",
+   "cap": "Because it always starts small.",
+   "shot": "loop",
+   "pause": 0.35
+  }
+ ],
+ "math": [
+  {
+   "expr": "14",
+   "expect": "14",
+   "note": "plants stopped, Toyota (Aug 29, 2023)"
+  },
+  {
+   "expr": "28",
+   "expect": "28",
+   "note": "production lines stopped, Toyota (Aug 29, 2023)"
+  },
+  {
+   "expr": "round(13500/14)",
+   "expect": "964",
+   "note": "13,500 cars a day on average in the first half of 2023, Reuters via CarAdvice: about 964 a plant"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Toyota Motor Corporation",
+   "title": "Production order system malfunction: 28 lines in all 14 plants suspended (Aug 29, 2023)",
+   "url": "https://global.toyota/en/newsroom/corporate/39708309.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "outlet": "Tom's Hardware",
+   "title": "Toyota Shut Down 14 Factories Due to 'Insufficient Disk Space'",
+   "url": "https://www.tomshardware.com/news/toyota-shut-down-14-factories-due-to-insufficient-disk-space",
+   "fetched": "2026-12-24"
+  },
+  {
+   "outlet": "CarAdvice, citing Reuters",
+   "title": "Toyota production grinds to a halt following malfunction (13,500 vehicles a day)",
+   "url": "https://www.caradvice.com.au/news/toyota-production-grinds-to-a-halt-following-malfunction/",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "One full hard disk stopped 14 car factories 🧱\n\nIn August 2023, Toyota was doing routine maintenance on the system that orders its parts. The database ran out of disk space, the system stopped, and so did 28 production lines in all 14 of its plants in Japan. No cyberattack. The fix was moving the data to a bigger server, and production started again the next day.\n\nEvery business has one small thing like that. Find yours before it falls.\n\nTry a live demo with sample data at resolveai.cc, no sign-up.\n\nSource: Toyota statements (Aug and Sep 2023), Tom's Hardware, Reuters via CarAdvice.\n\nWhat is the one thing that would stop your business today?\n\n#resolveai #toyota #manufacturing #businesslessons #3danimation",
+  "youtube_title": "One Full Hard Disk Stopped 14 Car Factories",
+  "youtube_description": "In August 2023, the system that orders Toyota's parts ran out of disk space during maintenance. 28 production lines in all 14 of its Japanese plants stopped for about a day. Toyota said it was not a cyberattack. This is an illustration, not real footage, and ResolveAI is not connected with Toyota.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• Toyota Motor Corporation, \"Production order system malfunction: 28 lines in all 14 plants suspended (Aug 29, 2023)\" (fetched Dec 24, 2026)\n• Tom's Hardware, \"Toyota Shut Down 14 Factories Due to 'Insufficient Disk Space'\" (fetched Dec 24, 2026)\n• CarAdvice, citing Reuters, \"Toyota production grinds to a halt following malfunction (13,500 vehicles a day)\" (fetched Dec 24, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Manufacturing"
+ }
+}

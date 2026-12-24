@@ -1,0 +1,117 @@
+{
+ "id": "030_no_reply",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "Twenty three of these hundred customers will never get a reply.",
+   "cap": "23 of these 100 customers will never get a reply.",
+   "shot": "rack",
+   "pause": 0.2
+  },
+  {
+   "say": "Not a slow one. Never.",
+   "cap": "Not a slow one. Never.",
+   "pause": 0.35
+  },
+  {
+   "say": "Every marble asked a company for a price.",
+   "cap": "Every marble asked a company for a price.",
+   "shot": "drop",
+   "pause": 0.2
+  },
+  {
+   "say": "Then the clock starts.",
+   "cap": "Then the clock starts.",
+   "pause": 0.7
+  },
+  {
+   "say": "Thirty seven hear back within an hour.",
+   "cap": "37 hear back within 1 hour.",
+   "shot": "bins",
+   "pause": 0.2
+  },
+  {
+   "say": "Sixteen, within a day.",
+   "cap": "16, within a day.",
+   "pause": 0.2
+  },
+  {
+   "say": "Twenty four wait more than a day.",
+   "cap": "24 wait more than a day.",
+   "pause": 0.2
+  },
+  {
+   "say": "And these twenty three...",
+   "cap": "And these 23...",
+   "shot": "hole",
+   "pause": 0.7
+  },
+  {
+   "say": "Nothing.",
+   "cap": "Nothing.",
+   "pause": 0.55
+  },
+  {
+   "say": "That is a real test. Two thousand, two hundred and forty one companies.",
+   "cap": "That is a real test. 2,241 companies.",
+   "shot": "wall",
+   "pause": 0.3
+  },
+  {
+   "say": "So send your own company an enquiry tonight. Then start a clock.",
+   "cap": "So send your own company an enquiry tonight. Then start a clock.",
+   "shot": "night",
+   "pause": 0.35
+  },
+  {
+   "say": "Too slow? Let an automation answer first. Resolve A I dot C C.",
+   "cap": "Too slow? Let an automation answer first. resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Or drop another hundred.",
+   "cap": "Or drop another 100.",
+   "shot": "loop",
+   "pause": 0.35
+  }
+ ],
+ "math": [
+  {
+   "expr": "37+16+24+23",
+   "expect": "100",
+   "note": "HBR audit of US companies: within 1 hour, 1 to 24 hours, over 24 hours, never"
+  },
+  {
+   "expr": "2241",
+   "expect": "2241",
+   "note": "US companies audited, HBR (2011)"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Harvard Business Review",
+   "title": "The Short Life of Online Sales Leads (March 2011)",
+   "url": "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+   "fetched": "2026-12-24"
+  },
+  {
+   "outlet": "MediaPost",
+   "title": "Customer Leads Can't Wait Forever (2,241 US companies, 24% over a day, 23% never)",
+   "url": "https://www.mediapost.com/publications/article/147757/customer-leads-cant-wait-forever.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "outlet": "CustomerThink",
+   "title": "How to improve Sales response times with content (all four shares)",
+   "url": "https://customerthink.com/how-to-improve-sales-response-times-with-content/",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "23 of these 100 customers will never get a reply 😶\n\nResearchers sent a test enquiry to 2,241 companies in the US and started a clock. 37% replied within an hour, 16% within a day, 24% took longer than a day, and 23% never replied at all.\n\nTry it on your own company tonight: send an enquiry from a number nobody knows, and time the answer.\n\nToo slow? An automation can answer first, then hand the lead to a person. See the lead pipeline in a live demo at resolveai.cc, no sign-up.\n\nSource: Harvard Business Review, 2011 (US companies).\n\nHow long did your own company take to reply?\n\n#resolveai #sales #customerservice #automation #3danimation",
+  "youtube_title": "23 Of These 100 Customers Never Get A Reply",
+  "youtube_description": "Researchers audited 2,241 US companies with a test enquiry (Harvard Business Review, 2011). 37% replied within an hour, 16% within a day, 24% took more than a day and 23% never replied. Each marble stands for 1% of the companies.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• Harvard Business Review, \"The Short Life of Online Sales Leads (March 2011)\" (fetched Dec 24, 2026)\n• MediaPost, \"Customer Leads Can't Wait Forever (2,241 US companies, 24% over a day, 23% never)\" (fetched Dec 24, 2026)\n• CustomerThink, \"How to improve Sales response times with content (all four shares)\" (fetched Dec 24, 2026)\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Sales"
+ }
+}

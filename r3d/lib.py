@@ -43,6 +43,7 @@ def reset(samples=14, res=(1080, 1920), look="AgX - Medium High Contrast", expos
     r.use_persistent_data = True; r.image_settings.file_format = "PNG"; r.image_settings.color_mode = "RGB"; r.image_settings.compression = 5
     s.view_settings.view_transform = "AgX"; s.view_settings.look = look; s.view_settings.exposure = exposure
     s.world = bpy.data.worlds.new("w")
+    import phys; phys.HOOKS.clear(); bpy.app.handlers.frame_change_pre.append(lambda sc, dg=None: phys.frame_hooks(sc))
     return s
 
 
