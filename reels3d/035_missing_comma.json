@@ -1,0 +1,106 @@
+{
+ "id": "035_missing_comma",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "One missing comma cost this dairy five million dollars.",
+   "cap": "One missing comma cost this dairy $5 million.",
+   "shot": "comma",
+   "pause": 0.35
+  },
+  {
+   "say": "It was not even their comma. It was in the law.",
+   "cap": "It was not even their comma. It was in the law.",
+   "pause": 0.35
+  },
+  {
+   "say": "No overtime pay, it said, for packing for shipment or distribution.",
+   "cap": "No overtime pay, it said, for \"packing for shipment or distribution\".",
+   "shot": "words",
+   "pause": 0.3
+  },
+  {
+   "say": "The dairy read two jobs. Packing. And distribution.",
+   "cap": "The dairy read two jobs. Packing. And distribution.",
+   "pause": 0.3
+  },
+  {
+   "say": "The drivers read one job. Packing.",
+   "cap": "The drivers read one job. Packing.",
+   "pause": 0.35
+  },
+  {
+   "say": "And the drivers never packed. They drove.",
+   "cap": "And the drivers never packed. They drove.",
+   "shot": "trucks",
+   "pause": 0.35
+  },
+  {
+   "say": "The court could not be sure. So the drivers won.",
+   "cap": "The court could not be sure. So the drivers won.",
+   "shot": "court",
+   "pause": 0.4
+  },
+  {
+   "say": "All hundred and twenty seven of them.",
+   "cap": "All 127 of them.",
+   "shot": "crowd",
+   "pause": 0.45
+  },
+  {
+   "say": "Now read your last quotation. Transport as applicable. Included? Or extra?",
+   "cap": "Now read your last quotation. \"Transport as applicable.\" Included? Or extra?",
+   "shot": "quote",
+   "pause": 0.35
+  },
+  {
+   "say": "If two people can read it two ways, they will.",
+   "cap": "If two people can read it two ways, they will.",
+   "pause": 0.35
+  },
+  {
+   "say": "Put every charge on its own line. Try the demo at resolve A I dot C C.",
+   "cap": "Put every charge on its own line. Try the demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Or find out what a comma costs.",
+   "cap": "Or find out what a comma costs.",
+   "shot": "loop",
+   "pause": 0.35
+  }
+ ],
+ "math": [
+  {
+   "expr": "5",
+   "expect": "5",
+   "note": "US$ million settlement, Oakhurst Dairy, Feb 2018 (Bloomberg Law, ABA Journal)"
+  },
+  {
+   "expr": "127",
+   "expect": "127",
+   "note": "drivers in the settlement (Bloomberg Law)"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloomberg Law",
+   "title": "Oakhurst Dairy's $5M settlement driven by grammar rules (Feb 9, 2018)",
+   "url": "https://news.bloomberglaw.com/litigation/oakhurst-dairys-5m-settlement-driven-by-grammar-rules",
+   "fetched": "2026-12-25"
+  },
+  {
+   "outlet": "ABA Journal",
+   "title": "Dairy company settles overtime suit that hinged on lack of Oxford comma",
+   "url": "https://www.abajournal.com/news/article/dairy_company_settles_overtime_suit_that_hinged_on_lack_of_oxford_comma",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "One missing comma cost a dairy $5 million 🥛\n\nA US state law said no overtime for \"packing for shipment or distribution\" of food. With a comma after shipment, that is two jobs. Without it, it can be one: packing. Oakhurst Dairy's drivers did not pack, they drove. An appeals court found the line unclear and sided with the drivers, and in 2018 the company agreed to pay $5 million to 127 of them, without admitting fault.\n\nNow check your quotation. \"Transport as applicable\" means included to your customer and extra to you.\n\nPut every charge on its own line. Live demo with sample data at resolveai.cc, no sign-up.\n\nSource: Bloomberg Law, ABA Journal (2018).\n\nWhich line in your quotation causes the most arguments?\n\n#resolveai #contracts #smallbusiness #grammar #3danimation",
+  "youtube_title": "One Missing Comma Cost This Dairy $5 Million",
+  "youtube_description": "A US state law listed 'packing for shipment or distribution' with no comma before 'or'. Oakhurst Dairy's drivers argued it did not cover them, an appeals court found the line ambiguous, and in 2018 the company agreed to a $5 million settlement with 127 drivers, admitting no fault. This is an illustration, not real footage.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• Bloomberg Law: https://news.bloomberglaw.com/litigation/oakhurst-dairys-5m-settlement-driven-by-grammar-rules\n• ABA Journal: https://www.abajournal.com/news/article/dairy_company_settles_overtime_suit_that_hinged_on_lack_of_oxford_comma\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Business"
+ }
+}

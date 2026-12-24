@@ -36,4 +36,7 @@ Rotate industries and series. Examples are typical examples, never real clients.
 - [used 031] 3D: Mars Climate Orbiter lost to a unit mix-up (NASA), two sheets that never match.
 - [used 032] 3D: 27 human genes renamed because of Excel (2020), item codes that Excel changes.
 - [used 033] 3D: Ever Given, 400 ships waiting (2021), the one person who approves everything.
+- [used 034] 3D: Mumbai's dabbawalas, 200,000 lunchboxes a day (Harvard), a code on every order.
+- [used 035] 3D: Oakhurst Dairy's missing comma, $5 million (2018), "transport as applicable" on a quotation.
+- [used 036] 3D: Knight Capital, one of eight servers missed, $460 million (SEC), the salesman with the old price list.
 - 3D, next: a wrong checkbox on a confusing bank screen sent about $900 million by mistake (verify first).

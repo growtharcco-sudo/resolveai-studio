@@ -1,0 +1,111 @@
+{
+ "id": "036_one_server",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "This company lost four hundred and sixty million dollars in forty five minutes.",
+   "cap": "This company lost $460 million in 45 minutes.",
+   "shot": "flood",
+   "pause": 0.3
+  },
+  {
+   "say": "Nobody stole it.",
+   "cap": "Nobody stole it.",
+   "pause": 0.45
+  },
+  {
+   "say": "It had eight servers. New software went on seven.",
+   "cap": "It had 8 servers. New software went on 7.",
+   "shot": "eight",
+   "pause": 0.3
+  },
+  {
+   "say": "Somebody forgot the eighth.",
+   "cap": "Somebody forgot the 8th.",
+   "pause": 0.5
+  },
+  {
+   "say": "Then the stock market opened.",
+   "cap": "Then the stock market opened.",
+   "shot": "open",
+   "pause": 0.35
+  },
+  {
+   "say": "And the eighth server woke up its old code.",
+   "cap": "And the 8th server woke up its old code.",
+   "pause": 0.3
+  },
+  {
+   "say": "Two hundred and twelve customer orders came in. Four million went out.",
+   "cap": "212 customer orders came in. 4 million went out.",
+   "shot": "orders",
+   "pause": 0.35
+  },
+  {
+   "say": "By the time they stopped it, the money was gone.",
+   "cap": "By the time they stopped it, the money was gone.",
+   "shot": "gone",
+   "pause": 0.5
+  },
+  {
+   "say": "You have this too. The new price list went to seven salesmen.",
+   "cap": "You have this too. The new price list went to 7 salesmen.",
+   "shot": "sales",
+   "pause": 0.25
+  },
+  {
+   "say": "The eighth is still selling at the old price.",
+   "cap": "The 8th is still selling at the old price.",
+   "pause": 0.5
+  },
+  {
+   "say": "Change it once, and everyone sees it. Try the demo at resolve A I dot C C.",
+   "cap": "Change it once, and everyone sees it. Try the demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Because one old copy is enough.",
+   "cap": "Because one old copy is enough.",
+   "shot": "loop",
+   "pause": 0.35
+  }
+ ],
+ "math": [
+  {
+   "expr": "460",
+   "expect": "460",
+   "note": "US$ million, 'more than $460 million', SEC (Oct 16, 2013)"
+  },
+  {
+   "expr": "8-1",
+   "expect": "7",
+   "note": "servers that got the new code"
+  },
+  {
+   "expr": "4000000//212",
+   "expect": "18867",
+   "note": "orders sent for each customer order: 4 million / 212"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "US Securities and Exchange Commission",
+   "title": "SEC Charges Knight Capital With Violations of Market Access Rule (Oct 16, 2013)",
+   "url": "https://www.sec.gov/news/press-release/2013-222",
+   "fetched": "2026-12-25"
+  },
+  {
+   "outlet": "SiliconANGLE",
+   "title": "How poor DevOps culture led to a $465M trading loss for Knight Capital (Oct 25, 2013)",
+   "url": "https://siliconangle.com/2013/10/25/how-poor-devops-culture-lead-to-a-465m-trading-loss-for-knight-capital/",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "This company lost $460 million in 45 minutes 📉\n\nIn August 2012, Knight Capital put new trading software on seven of its eight servers. The eighth was missed. When the market opened, that one server ran old code and helped turn 212 customer orders into more than 4 million orders. The loss: more than $460 million.\n\nThe office version: you change a price, seven salesmen get the new list, and the eighth keeps quoting the old one.\n\nKeep one price list that everyone opens. Live demo with sample data at resolveai.cc, no sign-up.\n\nSource: US SEC (2013), SiliconANGLE. The salesmen are a typical example.\n\nHow do you tell your team that a price has changed?\n\n#resolveai #stockmarket #sales #businesslessons #3danimation",
+  "youtube_title": "This Company Lost $460 Million In 45 Minutes",
+  "youtube_description": "In August 2012 Knight Capital updated seven of its eight servers. The eighth ran old code when the market opened, sent millions of orders and the firm lost more than $460 million (SEC, 2013). This is an illustration, not real footage. The salesmen are a typical example.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• US Securities and Exchange Commission: https://www.sec.gov/news/press-release/2013-222\n• SiliconANGLE: https://siliconangle.com/2013/10/25/how-poor-devops-culture-lead-to-a-465m-trading-loss-for-knight-capital/\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #StockMarket"
+ }
+}

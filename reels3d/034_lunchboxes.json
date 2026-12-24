@@ -1,0 +1,103 @@
+{
+ "id": "034_lunchboxes",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "Two lakh lunchboxes. One city. Almost never a wrong one.",
+   "cap": "2 lakh lunchboxes. One city. Almost never a wrong one.",
+   "shot": "river",
+   "pause": 0.35
+  },
+  {
+   "say": "No computer. No barcode.",
+   "cap": "No computer. No barcode.",
+   "pause": 0.3
+  },
+  {
+   "say": "Every morning, a dabbawala picks one up from a kitchen in Mumbai.",
+   "cap": "Every morning, a dabbawala picks one up from a kitchen in Mumbai.",
+   "shot": "home",
+   "pause": 0.25
+  },
+  {
+   "say": "On the lid, a few painted marks. The station. The building. The floor.",
+   "cap": "On the lid, a few painted marks. The station. The building. The floor.",
+   "shot": "lid",
+   "pause": 0.35
+  },
+  {
+   "say": "Then it changes hands. Three times. Sometimes twelve.",
+   "cap": "Then it changes hands. 3 times. Sometimes 12.",
+   "shot": "train",
+   "pause": 0.3
+  },
+  {
+   "say": "And at lunch, it lands on the right desk.",
+   "cap": "And at lunch, it lands on the right desk.",
+   "shot": "lunch",
+   "pause": 0.45
+  },
+  {
+   "say": "Harvard came to study it. The professor's answer? The secret is the system.",
+   "cap": "Harvard came to study it. The professor's answer? The secret is the system.",
+   "shot": "prof",
+   "pause": 0.35
+  },
+  {
+   "say": "Now look at your orders. Does every one carry its own code?",
+   "cap": "Now look at your orders. Does every one carry its own code?",
+   "shot": "orders",
+   "pause": 0.35
+  },
+  {
+   "say": "Give each order a number, a place and a person. Try the demo at resolve A I dot C C.",
+   "cap": "Give each order a number, a place and a person. Try the demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Small marks. Every time. That is how you move...",
+   "cap": "Small marks. Every time. That is how you move...",
+   "shot": "loop",
+   "pause": 0.25
+  }
+ ],
+ "math": [
+  {
+   "expr": "50*4000",
+   "expect": "200000",
+   "note": "boxes drawn in the opening shot; Harvard d3 page: 200,000+ customers a day"
+  },
+  {
+   "expr": "2*100000",
+   "expect": "200000",
+   "note": "2 lakh = 200,000"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Harvard Business School, Digital Initiative",
+   "title": "Mumbai Dabbawalas Vs Top Gear",
+   "url": "https://d3.harvard.edu/platform-rctom/submission/mumbai-dabbawalas-vs-top-gear/index.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "outlet": "The World",
+   "title": "What Harvard learned studying India's lunch box delivery system",
+   "url": "https://theworld.org/stories/2014/04/16/what-harvard-learned-studying-indias-lunch-box-delivery-system-0",
+   "fetched": "2026-12-25"
+  },
+  {
+   "outlet": "UC Berkeley, The Discipline of Organizing",
+   "title": "The Dabbawalas of Mumbai",
+   "url": "https://berkeley.pressbooks.pub/tdo4p/?p=183",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "2 lakh lunchboxes a day, and almost never a wrong one 🍱\n\nMumbai's dabbawalas move about 200,000 home-cooked lunches a day by bicycle, on foot and by local train. A box can pass through 3 to 12 pairs of hands. What keeps it on track is a few painted marks on the lid: which station, which building, which floor.\n\nHarvard Business School studied them. The professor's explanation was simple: the system.\n\nYour orders can work the same way. One number, one place, one person for each.\n\nLive demo with sample data at resolveai.cc, no sign-up.\n\nSource: Harvard Business School, The World (2014), UC Berkeley. Counts vary by source and year.\n\nHave you ever received somebody else's dabba?\n\n#resolveai #mumbai #dabbawala #operations #3danimation",
+  "youtube_title": "2 Lakh Lunchboxes A Day. Almost Never A Wrong One.",
+  "youtube_description": "Mumbai's dabbawalas move about 200,000 lunchboxes a day using a few painted marks on the lid, and hardly ever make a mistake. Harvard Business School studied the system. Counts vary by source and year. This is an illustration, not real footage.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• Harvard Business School, Digital Initiative: https://d3.harvard.edu/platform-rctom/submission/mumbai-dabbawalas-vs-top-gear/index.html\n• The World: https://theworld.org/stories/2014/04/16/what-harvard-learned-studying-indias-lunch-box-delivery-system-0\n• UC Berkeley, The Discipline of Organizing: https://berkeley.pressbooks.pub/tdo4p/?p=183\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Mumbai"
+ }
+}

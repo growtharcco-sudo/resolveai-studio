@@ -188,3 +188,6 @@ objects, domino rows that hit on chosen frames, 3D chat bubbles), `r3d/ui.py` (c
 `028_full_disk` (dominoes), `029_lost_order` (flood of messages), `030_no_reply` (marble run with exact counts).
 A finished render is saved in the branch `renders`, one folder per Reel. Watch it fully, show the owner, queue only after a yes.
 `r3d/space.py` (planets, spacecraft, fire) and `r3d/sea.py` (water, canal, container ships, digger) are ready-made worlds.
+`r3d/town.py` (lunchboxes, dabbawalas, streets, bicycles, clocks), `r3d/farm.py` (hills, cows, barn, milk trucks, giant comma) and `r3d/servers.py` (robots with faces, flying slips, coins, neon hall) are too.
+Slips or notes that fly must leave the face or main object visible: use `split` and `side` in `fountain()`.
+Never count up through made-up steps (for example "minute 32 of 45") when the source gives only the total.
