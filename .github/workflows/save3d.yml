@@ -2,7 +2,7 @@ name: Save a finished 3D Reel (branch "renders", posts nothing)
 # When a 3D render finishes, copies its video.mp4 and cover.png into the branch "renders", one folder per Reel.
 # By hand: push checks/save3d.txt with the number of the finished render run.
 on:
-  workflow_run: { workflows: ["Render a 3D Reel (free, 20 machines)"], types: [completed], branches: [main] }
+  workflow_run: { workflows: ["Render a 3D Reel (free, 20 machines)", "Join a 3D Reel again (posts nothing)"], types: [completed], branches: [main] }
   push: { branches: [main], paths: ["checks/save3d.txt"] }
 concurrency: save3d
 permissions: { contents: write, actions: read }

@@ -40,6 +40,6 @@ jobs:
         with: { path: parts }
       - run: |
           ID="${{ inputs.reel }}"; [ -n "$ID" ] || ID=$(head -1 checks/render3d.txt | tr -cd 'A-Za-z0-9_')
-          python r3d/render.py $ID --voice && python r3d/finish.py $ID parts && mkdir out && cp work/$ID/video.mp4 work/$ID/cover.png out/ && echo $ID > out/id.txt
+          python r3d/render.py $ID --voice && git checkout -q reels3d/$ID.times.json && python r3d/finish.py $ID parts && mkdir out && cp work/$ID/video.mp4 work/$ID/cover.png out/ && echo $ID > out/id.txt
       - uses: actions/upload-artifact@v4
         with: { name: reel3d, path: out/, retention-days: 14 }

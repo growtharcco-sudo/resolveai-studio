@@ -1,0 +1,23 @@
+name: Join a 3D Reel again (posts nothing)
+# When the frames are fine but the joining failed or graphics changed: line 1 of checks/join3d.txt = Reel id, line 2 = number of the render run.
+on: { push: { branches: [main], paths: ["checks/join3d.txt"] } }
+permissions: { contents: read, actions: read }
+jobs:
+  finish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "RUN=$(sed -n 2p checks/join3d.txt | tr -cd '0-9')" >> $GITHUB_ENV
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/kokoro, key: kokoro-v1.0 }
+      - run: pip install -q -r requirements.txt opencv-python-headless
+      - uses: actions/download-artifact@v4
+        with: { path: parts, pattern: "part-*", run-id: "${{ env.RUN }}", github-token: "${{ github.token }}" }
+      - run: |
+          ID=$(head -1 checks/join3d.txt | tr -cd 'A-Za-z0-9_')
+          python r3d/render.py $ID --voice && git checkout -q reels3d/$ID.times.json && python r3d/finish.py $ID parts && mkdir out && cp work/$ID/video.mp4 work/$ID/cover.png out/ && echo $ID > out/id.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: reel3d, path: out/, retention-days: 14 }
