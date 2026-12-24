@@ -48,7 +48,10 @@ def hz(m): return 440 * 2 ** ((m - 69) / 12)
 def master(mix, voice, out, gain=.5):
     """Duck the music under the narrator, then loudness for Reels (about -14 LUFS)."""
     import soundfile as sf
-    raw = out[:-4] + ".bed.wav"; m = mix.out(); m = m / max(1e-6, np.abs(m).max()) * .8; sf.write(raw, m, SR)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-i", voice, "-filter_complex",
-        f"[1:a]aresample={SR},aformat=channel_layouts=stereo,apad,asplit=2[v][k];[0:a]volume={gain}[b];[b][k]sidechaincompress=threshold=0.03:ratio=3.2:attack=12:release=240[d];[d][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.2:LRA=9,aresample={SR}[o]",
-        "-map", "[o]", "-c:a", "pcm_s16le", out], check=True)
+    m = mix.out(); m = m / max(1e-6, np.abs(m).max()) * .8; n = len(m); pad = 4 * SR; raw, vo, tmp = (out[:-4] + e for e in (".bed.wav", ".vo.wav", ".long.wav"))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", voice, "-ar", str(SR), "-ac", "1", vo], check=True); v, _ = sf.read(vo); v = np.pad(v, (0, max(0, n + pad - len(v))))[:n + pad]
+    sf.write(vo, np.stack([v, v], 1), SR); sf.write(raw, np.pad(m, ((0, pad), (0, 0)) if m.ndim == 2 else (0, pad)), SR)   # both sides padded: ffmpeg may drop the last second otherwise
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-i", vo, "-filter_complex",
+        f"[1:a]aformat=channel_layouts=stereo,asplit=2[v][k];[0:a]volume={gain}[b];[b][k]sidechaincompress=threshold=0.03:ratio=3.2:attack=12:release=240[d];[d][v]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.2:LRA=9,aresample={SR}[o]",
+        "-map", "[o]", "-c:a", "pcm_s16le", tmp], check=True)
+    w, _ = sf.read(tmp); assert len(w) >= n, f"sound too short: {len(w) / SR:.2f} of {n / SR:.2f} s"; sf.write(out, w[:n], SR, subtype="PCM_16")

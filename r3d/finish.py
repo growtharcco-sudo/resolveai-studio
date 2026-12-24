@@ -88,4 +88,5 @@ if __name__ == "__main__":
     if only: sys.exit()
     assert n == total, (n, total); enc.stdin.close(); assert enc.wait() == 0; os.replace(f"{W_}/silent.tmp.mp4", f"{W_}/silent.mp4")
     import sound; m = importlib.import_module("s" + rid).score(TL, tm["total"], tm["times"]); sound.master(m, f"{W_}/voice.wav", f"{W_}/audio.wav")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{W_}/silent.mp4", "-i", f"{W_}/audio.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-t", str(total / FPS), "-movflags", "+faststart", f"{W_}/video.mp4"], check=True); print("done", f"{W_}/video.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{W_}/silent.mp4", "-i", f"{W_}/audio.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-t", str(total / FPS), "-movflags", "+faststart", f"{W_}/video.mp4"], check=True)
+    au = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=duration", "-of", "csv=p=0", f"{W_}/video.mp4"], capture_output=True, text=True).stdout.strip().rstrip(",")); assert au > total / FPS - .1, f"sound ends early: {au} of {total / FPS}"; print("done", f"{W_}/video.mp4")
