@@ -1,0 +1,112 @@
+{
+ "id": "031_lost_spacecraft",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "A unit mix up destroyed this one hundred and twenty five million dollar spacecraft.",
+   "cap": "A unit mix-up destroyed this $125 million spacecraft.",
+   "shot": "burn",
+   "pause": 0.25
+  },
+  {
+   "say": "Two teams worked on it.",
+   "cap": "Two teams worked on it.",
+   "shot": "teams",
+   "pause": 0.2
+  },
+  {
+   "say": "One used pounds. The other used metric.",
+   "cap": "One used pounds. The other used metric.",
+   "pause": 0.3
+  },
+  {
+   "say": "Nobody noticed.",
+   "cap": "Nobody noticed.",
+   "pause": 0.5
+  },
+  {
+   "say": "So for nine months, it flew to Mars. Slightly wrong.",
+   "cap": "So for nine months, it flew to Mars. Slightly wrong.",
+   "shot": "cruise",
+   "pause": 0.35
+  },
+  {
+   "say": "It arrived a hundred and seventy kilometres too low.",
+   "cap": "It arrived 170 kilometres too low.",
+   "shot": "low",
+   "pause": 0.3
+  },
+  {
+   "say": "And went silent. Forever.",
+   "cap": "And went silent. Forever.",
+   "shot": "silent",
+   "pause": 0.7
+  },
+  {
+   "say": "Now look at your office. Sales has one sheet. Accounts has another.",
+   "cap": "Now look at your office. Sales has one sheet. Accounts has another.",
+   "shot": "office",
+   "pause": 0.25
+  },
+  {
+   "say": "Same customer. Two different numbers.",
+   "cap": "Same customer. Two different numbers.",
+   "pause": 0.45
+  },
+  {
+   "say": "Keep one number, in one place. Try the demo at resolve A I dot C C.",
+   "cap": "Keep one number, in one place. Try the demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Because this is all it takes.",
+   "cap": "Because this is all it takes.",
+   "shot": "loop",
+   "pause": 0.35
+  }
+ ],
+ "math": [
+  {
+   "expr": "125",
+   "expect": "125",
+   "note": "US$ million, cost of the orbiter (CNN via NCES, Sept 30, 1999)"
+  },
+  {
+   "expr": "170",
+   "expect": "170",
+   "note": "km too close to the surface (NASA safety case study, Aug 2009)"
+  },
+  {
+   "expr": "480000-408000",
+   "expect": "72000",
+   "note": "typical example: the same customer in two sheets, two digits swapped"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "NASA",
+   "title": "System Failure Case Studies: Lost In Translation (Aug 2009)",
+   "url": "https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2009-08-01-themarsclimateorbitermishap.pdf",
+   "fetched": "2026-12-25"
+  },
+  {
+   "outlet": "NASA JPL",
+   "title": "Mars Climate Orbiter Team Finds Likely Cause of Loss (Sept 30, 1999)",
+   "url": "https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "outlet": "NCES, quoting CNN",
+   "title": "NASA's metric confusion caused Mars Orbiter loss ($125 million)",
+   "url": "https://nces.ed.gov/pubs2009/metadata/exhibit1_1.asp",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "A unit mix-up destroyed this $125 million spacecraft 🚀\n\nIn 1999, NASA's Mars Climate Orbiter reached Mars after nine months, about 170 km too low, and was never heard from again. One team's software worked in English units, the other's in metric, and the mismatch went unnoticed.\n\nMost offices have a small version of this. Sales has one sheet, accounts has another, and the same customer has two different balances.\n\nKeep one number in one place. Live demo with sample data at resolveai.cc, no sign-up.\n\nSource: NASA case study (2009), NASA JPL (1999). The office numbers are a typical example.\n\nWhich two sheets never match in your office?\n\n#resolveai #nasa #space #businesslessons #3danimation",
+  "youtube_title": "A Unit Mix-Up Destroyed This $125 Million Spacecraft",
+  "youtube_description": "In 1999 NASA lost the Mars Climate Orbiter because ground software used English units while the rest worked in metric. After nine months of flight it approached Mars about 170 km too close to the surface and went silent. This is an illustration, not real footage, and ResolveAI is not connected with NASA. The office numbers are a typical example.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• NASA: https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2009-08-01-themarsclimateorbitermishap.pdf\n• NASA JPL: https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/\n• NCES, quoting CNN: https://nces.ed.gov/pubs2009/metadata/exhibit1_1.asp\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Space"
+ }
+}

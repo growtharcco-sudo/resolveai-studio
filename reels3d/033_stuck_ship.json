@@ -1,0 +1,107 @@
+{
+ "id": "033_stuck_ship",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "This one ship stopped four hundred others.",
+   "cap": "This one ship stopped 400 others.",
+   "shot": "ship",
+   "pause": 0.2
+  },
+  {
+   "say": "For six days.",
+   "cap": "For 6 days.",
+   "pause": 0.4
+  },
+  {
+   "say": "March twenty twenty one. The Suez Canal. Strong winds.",
+   "cap": "March 2021. The Suez Canal. Strong winds.",
+   "shot": "slide",
+   "pause": 0.2
+  },
+  {
+   "say": "And the Ever Given turns sideways.",
+   "cap": "And the Ever Given turns sideways.",
+   "pause": 0.4
+  },
+  {
+   "say": "It is four hundred metres long. Longer than the Eiffel Tower is tall.",
+   "cap": "It is 400 metres long. Longer than the Eiffel Tower is tall.",
+   "shot": "size",
+   "pause": 0.3
+  },
+  {
+   "say": "And this came to dig it out.",
+   "cap": "And this came to dig it out.",
+   "shot": "digger",
+   "pause": 0.8
+  },
+  {
+   "say": "Behind it, more than four hundred ships. Waiting.",
+   "cap": "Behind it, more than 400 ships. Waiting.",
+   "shot": "queue",
+   "pause": 0.35
+  },
+  {
+   "say": "Every company has a canal like this. One person who approves everything.",
+   "cap": "Every company has a canal like this. One person who approves everything.",
+   "shot": "office",
+   "pause": 0.3
+  },
+  {
+   "say": "And today, he is on leave.",
+   "cap": "And today, he is on leave.",
+   "pause": 0.6
+  },
+  {
+   "say": "See what is stuck, before it blocks the rest. Try the demo at resolve A I dot C C.",
+   "cap": "See what is stuck, before it blocks the rest. Try the demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Or wait. Like they did, when...",
+   "cap": "Or wait. Like they did, when...",
+   "shot": "loop",
+   "pause": 0.3
+  }
+ ],
+ "math": [
+  {
+   "expr": "400-330",
+   "expect": "70",
+   "note": "Ever Given 400 m; Eiffel Tower 330 m"
+  },
+  {
+   "expr": "29-23",
+   "expect": "6",
+   "note": "stuck March 23, freed March 29, 2021"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "NBC News",
+   "title": "The Suez Canal is open again (more than 400 vessels waited)",
+   "url": "https://www.nbcnews.com/news/world/suez-canal-open-again-impact-ever-given-blockage-will-be-n1262453",
+   "fetched": "2026-12-25"
+  },
+  {
+   "outlet": "Civil Engineering Magazine, ASCE",
+   "title": "Removing the Ever Given from the Suez Canal is just the beginning (May 2021)",
+   "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2021/05/removing-the-ever-given-from-the-suez-canal-is-just-the-beginning",
+   "fetched": "2026-12-25"
+  },
+  {
+   "outlet": "Fortune",
+   "title": "A ship longer than the Eiffel Tower runs aground in Suez Canal (March 24, 2021)",
+   "url": "https://fortune.com/2021/03/24/giant-bottleneck-global-trade-massive-container-ship-stuck-suez-canal/",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "This one ship stopped 400 others 🚢\n\nIn March 2021 the Ever Given, 400 metres long, got stuck sideways in the Suez Canal. For six days nothing could pass, and more than 400 ships piled up behind it. About 12% of world trade uses that canal.\n\nEvery company has a canal like this: one person who approves everything. When he is on leave, the whole line waits.\n\nPick one approval today and name a second person who can say yes. Then see what is stuck, on one screen: live demo with sample data at resolveai.cc, no sign-up.\n\nSource: NBC News, ASCE, Fortune (2021).\n\nWho is the canal in your company?\n\n#resolveai #suezcanal #evergiven #management #3danimation",
+  "youtube_title": "This One Ship Stopped 400 Others For 6 Days",
+  "youtube_description": "In March 2021 the 400 metre Ever Given got stuck in the Suez Canal for six days and more than 400 ships had to wait. About 12% of global trade goes through the canal. This is an illustration, not real footage, and ResolveAI is not connected with the ship or its owners.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• NBC News: https://www.nbcnews.com/news/world/suez-canal-open-again-impact-ever-given-blockage-will-be-n1262453\n• Civil Engineering Magazine, ASCE: https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/article/2021/05/removing-the-ever-given-from-the-suez-canal-is-just-the-beginning\n• Fortune: https://fortune.com/2021/03/24/giant-bottleneck-global-trade-massive-container-ship-stuck-suez-canal/\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Business"
+ }
+}

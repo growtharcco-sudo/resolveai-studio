@@ -1,0 +1,106 @@
+{
+ "id": "032_excel_genes",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "Scientists renamed twenty seven human genes. Because of Excel.",
+   "cap": "Scientists renamed 27 human genes. Because of Excel.",
+   "shot": "helix",
+   "pause": 0.35
+  },
+  {
+   "say": "This gene was called March one.",
+   "cap": "This gene was called MARCH1.",
+   "shot": "cell",
+   "pause": 0.2
+  },
+  {
+   "say": "Type it into Excel, and it becomes the first of March.",
+   "cap": "Type it into Excel, and it becomes 1 March.",
+   "pause": 0.35
+  },
+  {
+   "say": "Sept two? Second of September.",
+   "cap": "SEPT2? 2 September.",
+   "pause": 0.35
+  },
+  {
+   "say": "One study checked papers that shared gene lists in Excel. About one in five had errors like this.",
+   "cap": "One study checked papers that shared gene lists in Excel. About 1 in 5 had errors like this.",
+   "shot": "papers",
+   "pause": 0.35
+  },
+  {
+   "say": "So the scientists gave up. And renamed the genes.",
+   "cap": "So the scientists gave up. And renamed the genes.",
+   "shot": "rename",
+   "pause": 0.4
+  },
+  {
+   "say": "Now think about your item codes.",
+   "cap": "Now think about your item codes.",
+   "shot": "codes",
+   "pause": 0.3
+  },
+  {
+   "say": "Three dash four. Zero zero one two five.",
+   "cap": "3-4. 00125.",
+   "pause": 0.35
+  },
+  {
+   "say": "What has Excel quietly changed?",
+   "cap": "What has Excel quietly changed?",
+   "pause": 0.4
+  },
+  {
+   "say": "Use a system that does not guess. Try the demo at resolve A I dot C C.",
+   "cap": "Use a system that does not guess. Try the demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Or do what the scientists did.",
+   "cap": "Or do what the scientists did.",
+   "shot": "loop",
+   "pause": 0.35
+  }
+ ],
+ "math": [
+  {
+   "expr": "27",
+   "expect": "27",
+   "note": "human genes renamed in about a year (The Verge, The Register, Progress, Aug 2020)"
+  },
+  {
+   "expr": "round(100/5)",
+   "expect": "20",
+   "note": "about one fifth of papers with Excel gene lists had gene name errors (Ziemann et al., Genome Biology 2016)"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Progress Educational Trust",
+   "title": "Genes renamed because of Excel (Aug 2020)",
+   "url": "https://www.progress.org.uk/?p=54646",
+   "fetched": "2026-12-25"
+  },
+  {
+   "outlet": "The Register",
+   "title": "Geneticists issue new naming guidelines after Excel turns genes into dates (Aug 6, 2020)",
+   "url": "https://www.theregister.com/2020/08/06/excel_gene_names/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "outlet": "Genome Biology",
+   "title": "Gene name errors are widespread in the scientific literature (2016)",
+   "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1044-7",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "Scientists renamed 27 human genes because of Excel 🧬\n\nA gene called MARCH1 kept turning into 1-Mar. SEPT2 became 2-Sep. A 2016 study found gene name errors in about 1 in 5 papers that shared gene lists in Excel. In 2020 the naming committee announced the fix: change the genes. MARCH1 is now MARCHF1.\n\nYour item codes have the same problem. Type 3-4 and you can get 3-Apr. Type 00125 and the zeros disappear.\n\nTip: format the column as Text before you type or paste codes. Or keep them in a system that does not guess: live demo at resolveai.cc, no sign-up.\n\nSource: The Register and Progress (2020), Genome Biology (2016).\n\nWhat is the worst thing Excel has ever changed on you?\n\n#resolveai #excel #exceltips #science #3danimation",
+  "youtube_title": "Scientists Renamed 27 Human Genes Because Of Excel",
+  "youtube_description": "Excel kept turning gene names such as MARCH1 and SEPT2 into dates, so about 27 human genes were renamed. A 2016 study found gene name errors in about one fifth of papers with Excel gene lists. Tip: format the column as Text before you type or paste codes. ResolveAI is not connected with Microsoft.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• Progress Educational Trust: https://www.progress.org.uk/?p=54646\n• The Register: https://www.theregister.com/2020/08/06/excel_gene_names/\n• Genome Biology: https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1044-7\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Excel"
+ }
+}

@@ -187,3 +187,4 @@ More tools (Dec 2026): `r3d/sets.py` (room, desk, tablet with a real demo screen
 objects, domino rows that hit on chosen frames, 3D chat bubbles), `r3d/ui.py` (cards, pills, cover). Examples:
 `028_full_disk` (dominoes), `029_lost_order` (flood of messages), `030_no_reply` (marble run with exact counts).
 A finished render is saved in the branch `renders`, one folder per Reel. Watch it fully, show the owner, queue only after a yes.
+`r3d/space.py` (planets, spacecraft, fire) and `r3d/sea.py` (water, canal, container ships, digger) are ready-made worlds.
