@@ -16,8 +16,10 @@ def fall(n, off, heat):
     for k, (c, s, st, no, base) in enumerate((("#FF2E08", 1.45, 1.7, 2.6, .10), ("#FF6A12", 1.22, 1.8, 3.4, .16), ("#FFA63A", 1.0, 1.8, 4.2, .16))):
         g = lathe([(r_ * s, z * s) for r_, z in P], glow(c, st, .05, (.62, .72, .80)[k], (.94, .97, 1.)[k], base, no, f"plasma{k}", .22), 96, rot=q)
         fl = g.data.materials[0].node_tree.nodes.get("flow"); em = [x for x in g.data.materials[0].node_tree.nodes if x.type == "EMISSION"][0].inputs[1]
+        nt = g.data.materials[0].node_tree; mx = [x for x in nt.nodes if x.type == "MIX_SHADER"][0]; lk = mx.inputs[0].links[0]; sk = lk.from_socket; nt.links.remove(lk); mu = nt.nodes.new("ShaderNodeMath"); mu.operation = "MULTIPLY"; nt.links.new(sk, mu.inputs[0]); nt.links.new(mu.outputs[0], mx.inputs[0])   # cold flame is invisible, not black
         for f in range(-1, n + 2):
-            em.default_value = st * heat(f) * (1 + .18 * math.sin(f * 1.3 + k) + .12 * math.sin(f * 2.9)); em.keyframe_insert("default_value", frame=f)
+            mu.inputs[1].default_value = clamp(heat(f) / .3); mu.inputs[1].keyframe_insert("default_value", frame=f)
+            em.default_value = st * max(.3, heat(f)) * (1 + .18 * math.sin(f * 1.3 + k) + .12 * math.sin(f * 2.9)); em.keyframe_insert("default_value", frame=f)
             if fl: fl.inputs["Location"].default_value = (0, 0, -(f + off) * .06); fl.inputs["Location"].keyframe_insert("default_value", frame=f)
         bake(g, n, lambda f: dict(scale=max(.001, .55 + .45 * heat(f)) * (1 + .02 * math.sin(f * 1.7 + k))))
     embers(n, 420, lambda f: (0, 0, 0), tuple(-DIR * .30), .035, spread=1.5, life=(14, 44), on=lambda f: heat(max(0, f)) ** 2)
