@@ -1,0 +1,118 @@
+{
+ "id": "038_wide_trains",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "This train does not fit its own station.",
+   "cap": "This train does not fit its own station.",
+   "shot": "crash",
+   "pause": 0.25
+  },
+  {
+   "say": "And France ordered three hundred and forty one of them.",
+   "cap": "And France ordered 341 of them.",
+   "pause": 0.45
+  },
+  {
+   "say": "They were a few centimetres too wide.",
+   "cap": "They were a few centimetres too wide.",
+   "shot": "gap",
+   "pause": 0.4
+  },
+  {
+   "say": "Somebody did measure. But only the newer platforms.",
+   "cap": "Somebody did measure. But only the newer platforms.",
+   "shot": "measure",
+   "pause": 0.35
+  },
+  {
+   "say": "Most of the platforms were over fifty years old.",
+   "cap": "Most of the platforms were over 50 years old.",
+   "shot": "old",
+   "pause": 0.4
+  },
+  {
+   "say": "So they had to cut back one thousand three hundred platforms.",
+   "cap": "So they had to cut back 1,300 platforms.",
+   "shot": "cut",
+   "pause": 0.25
+  },
+  {
+   "say": "The bill? Fifty million euros.",
+   "cap": "The bill? €50 million.",
+   "shot": "bill",
+   "pause": 0.5
+  },
+  {
+   "say": "Now open your stock sheet. It says forty boxes.",
+   "cap": "Now open your stock sheet. It says 40 boxes.",
+   "shot": "sheet",
+   "pause": 0.3
+  },
+  {
+   "say": "Go and count.",
+   "cap": "Go and count.",
+   "pause": 0.5
+  },
+  {
+   "say": "Thirty one.",
+   "cap": "31.",
+   "pause": 0.5
+  },
+  {
+   "say": "Count first, then order. Try the demo at resolve A I dot C C.",
+   "cap": "Count first, then order. Try the demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Or you find out when the train arrives.",
+   "cap": "Or you find out when the train arrives.",
+   "shot": "loop",
+   "pause": 0.3
+  }
+ ],
+ "math": [
+  {
+   "expr": "341",
+   "expect": "341",
+   "note": "trains on order, Associated Press"
+  },
+  {
+   "expr": "8700-1300",
+   "expect": "7400",
+   "note": "platforms that did not need work: 1,300 of 8,700 (French National Assembly answer)"
+  },
+  {
+   "expr": "40-9",
+   "expect": "31",
+   "note": "typical example: stock sheet 40, real count 31"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "NPR",
+   "title": "Too Beaucoup: France's New Trains Are Wider Than Its Platforms (May 22, 2014)",
+   "url": "https://www.npr.org/sections/thetwo-way/2014/05/22/314888843/too-beaucoup-france-s-new-trains-are-wider-than-its-platforms",
+   "fetched": "2026-12-26"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "SNCF orders trains too wide for many platforms (May 2014)",
+   "url": "https://www.cnbc.com/id/101691429",
+   "fetched": "2026-12-26"
+  },
+  {
+   "outlet": "Associated Press via Fox News",
+   "title": "French failure to check new trains against platforms proves costly",
+   "url": "https://www.foxnews.com/world/french-failure-to-check-new-trains-against-platforms-proves-costly-_-50-million-euros-to-fix.print",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "France ordered 341 new trains. They did not fit the stations 🚆\n\nIn 2014 it came out that new regional trains were a few centimetres too wide for about 1,300 of France's 8,700 platforms. The measurements covered platforms built in the last 30 years. Most platforms were more than 50 years old. Cutting them back was put at €50 million. The rail companies said the trains met international standards and the work was planned.\n\nThe office version: the stock sheet says 40, somebody takes an order for 40, and the shelf has 31.\n\nCount before you promise. Live demo with sample data at resolveai.cc, no sign-up.\n\nSource: AP, NPR, CNBC (2014). The stock count is a typical example.\n\nIf you counted your stock today, would it match the sheet?\n\n#resolveai #trains #inventory #businesslessons #3danimation",
+  "youtube_title": "France Ordered 341 Trains That Did Not Fit The Station",
+  "youtube_description": "In 2014 it came out that France's new regional trains were a few centimetres too wide for about 1,300 of its 8,700 platforms. The data covered platforms built in the last 30 years, while most were over 50 years old. The fix was put at 50 million euros. The rail companies said the trains met international standards. This is an illustration, not real footage. The stock count is a typical example.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• NPR: https://www.npr.org/sections/thetwo-way/2014/05/22/314888843/too-beaucoup-france-s-new-trains-are-wider-than-its-platforms\n• CNBC: https://www.cnbc.com/id/101691429\n• Associated Press via Fox News: https://www.foxnews.com/world/french-failure-to-check-new-trains-against-platforms-proves-costly-_-50-million-euros-to-fix.print\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Trains"
+ }
+}

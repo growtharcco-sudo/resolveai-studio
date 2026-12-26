@@ -1,0 +1,107 @@
+{
+ "id": "039_free_flights",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "Buy this vacuum cleaner. Get two free flights to America.",
+   "cap": "Buy this vacuum cleaner. Get 2 free flights to America.",
+   "shot": "fly",
+   "pause": 0.3
+  },
+  {
+   "say": "It was a real offer. In 1992.",
+   "cap": "It was a real offer. In 1992.",
+   "pause": 0.45
+  },
+  {
+   "say": "The vacuum cost about a hundred pounds. The flights? Six hundred.",
+   "cap": "The vacuum cost about £100. The flights? £600.",
+   "shot": "scale",
+   "pause": 0.45
+  },
+  {
+   "say": "So people bought vacuum cleaners they did not even want.",
+   "cap": "So people bought vacuum cleaners they did not even want.",
+   "shot": "crowd",
+   "pause": 0.3
+  },
+  {
+   "say": "More than two hundred thousand people.",
+   "cap": "More than 200,000 people.",
+   "pause": 0.45
+  },
+  {
+   "say": "The offer cost the company around fifty million pounds.",
+   "cap": "The offer cost the company around £50 million.",
+   "shot": "suck",
+   "pause": 0.5
+  },
+  {
+   "say": "Now look at your festival offer. You buy at eight fifty. You sell at a thousand.",
+   "cap": "Now look at your festival offer. You buy at ₹850. You sell at ₹1,000.",
+   "shot": "shop",
+   "pause": 0.25
+  },
+  {
+   "say": "Twenty percent off. Now you lose fifty on every sale.",
+   "cap": "20% off. Now you lose ₹50 on every sale.",
+   "shot": "loss",
+   "pause": 0.5
+  },
+  {
+   "say": "Check the margin before the offer. Try the demo at resolve A I dot C C.",
+   "cap": "Check the margin before the offer. Try the demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Do the maths. Before you tell the world...",
+   "cap": "Do the maths. Before you tell the world...",
+   "shot": "loop",
+   "pause": 0.25
+  }
+ ],
+ "math": [
+  {
+   "expr": "600-100",
+   "expect": "500",
+   "note": "pounds: value of the two flights less the minimum spend"
+  },
+  {
+   "expr": "1000*80//100",
+   "expect": "800",
+   "note": "typical example: 1,000 with 20% off"
+  },
+  {
+   "expr": "850-800",
+   "expect": "50",
+   "note": "loss on each sale, rupees"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "NZ Herald",
+   "title": "Seven times a marketing stunt was a victim of its own success",
+   "url": "https://nzherald.co.nz/business/seven-times-a-marketing-stunt-was-a-victim-of-its-own-success/LUE27X2V2OWY7L27JN2OTXI3ZU",
+   "fetched": "2026-12-26"
+  },
+  {
+   "outlet": "The Hustle",
+   "title": "The worst sales promotion in history",
+   "url": "https://thehustle.co/the-worst-sales-promotion-in-history",
+   "fetched": "2026-12-26"
+  },
+  {
+   "outlet": "Oxford University Press",
+   "title": "Forming Contracts: Giving away international flight tickets",
+   "url": "https://learninglink.oup.com/access/content/arvind-student/arvind-videos-part-1-forming-contracts-video-3-giving-away-international-flight-tickets",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "Buy a vacuum cleaner, get 2 free flights to America ✈️\n\nThis was a real offer. In 1992, Hoover in the UK promised two free return flights to anyone who spent £100. The flights were worth about £600. The company expected around 50,000 buyers. More than 200,000 came, many only for the tickets. The cost was put at about £50 million, court cases ran for years, and the business was later sold.\n\nThe shop version: you buy at ₹850 and sell at ₹1,000. A 20% offer means ₹800. You lose ₹50 on every sale, so the busier the day, the bigger the loss.\n\nCheck your margin first. Live demo with sample data at resolveai.cc, no sign-up.\n\nSource: NZ Herald, The Hustle, Oxford University Press. Estimates of the cost vary. The shop is a typical example.\n\nHave you ever run an offer that cost more than it earned?\n\n#resolveai #marketing #discount #businesslessons #3danimation",
+  "youtube_title": "Buy A Vacuum Cleaner, Get 2 Free Flights To America",
+  "youtube_description": "In 1992 Hoover in the UK offered two free flights to anyone who spent £100. The flights were worth about £600, more than 200,000 people took part and the cost was put at around £50 million. Estimates vary by source. This is an illustration, not real footage. The shop is a typical example.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• NZ Herald: https://nzherald.co.nz/business/seven-times-a-marketing-stunt-was-a-victim-of-its-own-success/LUE27X2V2OWY7L27JN2OTXI3ZU\n• The Hustle: https://thehustle.co/the-worst-sales-promotion-in-history\n• Oxford University Press: https://learninglink.oup.com/access/content/arvind-student/arvind-videos-part-1-forming-contracts-video-3-giving-away-international-flight-tickets\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Marketing"
+ }
+}

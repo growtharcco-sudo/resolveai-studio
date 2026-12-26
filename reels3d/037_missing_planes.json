@@ -1,0 +1,97 @@
+{
+ "id": "037_missing_planes",
+ "speed": 1.15,
+ "phrases": [
+  {
+   "say": "These bombers came home full of holes.",
+   "cap": "These bombers came home full of holes.",
+   "shot": "planes",
+   "pause": 0.25
+  },
+  {
+   "say": "Where would you add armour?",
+   "cap": "Where would you add armour?",
+   "pause": 0.5
+  },
+  {
+   "say": "Most people point at the holes.",
+   "cap": "Most people point at the holes.",
+   "shot": "holes",
+   "pause": 0.4
+  },
+  {
+   "say": "Wrong. Look where there are none. The engines.",
+   "cap": "Wrong. Look where there are none. The engines.",
+   "shot": "engine",
+   "pause": 0.4
+  },
+  {
+   "say": "Planes hit there mostly never came back.",
+   "cap": "Planes hit there mostly never came back.",
+   "shot": "sea",
+   "pause": 0.5
+  },
+  {
+   "say": "In World War Two, a mathematician studied exactly this.",
+   "cap": "In World War 2, a mathematician studied exactly this.",
+   "shot": "board",
+   "pause": 0.4
+  },
+  {
+   "say": "Now look at your business. You hear from the customers who stay.",
+   "cap": "Now look at your business. You hear from the customers who stay.",
+   "shot": "shop",
+   "pause": 0.35
+  },
+  {
+   "say": "The ones who left said nothing.",
+   "cap": "The ones who left said nothing.",
+   "shot": "leave",
+   "pause": 0.5
+  },
+  {
+   "say": "Find who stopped buying, and call them. Try the demo at resolve A I dot C C.",
+   "cap": "Find who stopped buying, and call them. Try the demo at resolveai.cc",
+   "shot": "screen",
+   "pause": 0.3
+  },
+  {
+   "say": "Because not every answer comes home.",
+   "cap": "Because not every answer comes home.",
+   "shot": "loop",
+   "pause": 0.3
+  }
+ ],
+ "math": [
+  {
+   "expr": "12",
+   "expect": "12",
+   "note": "bombers drawn in the opening shot (illustration)"
+  },
+  {
+   "expr": "16-3",
+   "expect": "13",
+   "note": "typical example: customers who stay when 3 of 16 leave"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "American Mathematical Society",
+   "title": "The Legend of Abraham Wald (Bill Casselman, June 2016)",
+   "url": "https://www.ams.org/samplings/feature-column/fc-2016-06",
+   "fetched": "2026-12-26"
+  },
+  {
+   "outlet": "Hackaday",
+   "title": "Abraham Wald's problem solving lesson is to seek what's not there (2019)",
+   "url": "https://hackaday.com/2019/08/01/abraham-walds-problem-solving-lesson-is-to-seek-whats-not-there",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "instagram_caption": "These bombers came home full of holes. Where would you add armour? ✈️\n\nMost people point at the holes. But those planes made it back, so those hits were survivable. The planes hit in weak spots like the engine were less likely to return, so nobody saw their holes.\n\nMathematician Abraham Wald studied damage to returning aircraft in World War 2. The popular version adds a dramatic meeting about armour. The records do not show that part, but the logic is his.\n\nYour customers work the same way. The ones who stay give feedback. The ones who left are silent.\n\nMake a list of who stopped buying in the last 3 months, and call five of them. Live demo with sample data at resolveai.cc, no sign-up.\n\nSource: American Mathematical Society (2016). The customers are a typical example.\n\nWhen did you last call a customer who stopped buying?\n\n#resolveai #psychology #customers #businesslessons #3danimation",
+  "youtube_title": "Where Would You Add Armour? Most People Get This Wrong",
+  "youtube_description": "Bombers came home full of holes. The planes that were hit in weak spots like the engine were less likely to return, so the missing holes matter most. Abraham Wald studied aircraft damage in World War 2; the popular story about his advice on armour is not in the records, as the American Mathematical Society explains. This is an illustration, not real footage. The customers are a typical example.\n\nTry a live demo with sample data at https://www.resolveai.cc (no sign-up).\n\nSources:\n• American Mathematical Society: https://www.ams.org/samplings/feature-column/fc-2016-06\n• Hackaday: https://hackaday.com/2019/08/01/abraham-walds-problem-solving-lesson-is-to-seek-whats-not-there\n\nResolveAI: ERP software and AI automation for established businesses. Instagram: @resolveai.software\n\n#Shorts #ResolveAI #Psychology"
+ }
+}

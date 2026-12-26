@@ -46,7 +46,7 @@ def instances(pos, rot, kinds, protos, f0=0, scale=None):
     """Draw simulated objects as instances of protos (objects). kinds[i] picks one. True motion blur through velocity."""
     n = pos.shape[1]; me = bpy.data.meshes.new("pts"); me.vertices.add(n)
     for a, t in (("p", "FLOAT_VECTOR"), ("dp", "FLOAT_VECTOR"), ("r", "FLOAT_VECTOR"), ("dr", "FLOAT_VECTOR"), ("f", "FLOAT"), ("k", "INT"), ("s", "FLOAT")): me.attributes.new(a, t, "POINT")
-    me.attributes["k"].data.foreach_set("value", np.asarray(kinds, np.int32)); me.attributes["s"].data.foreach_set("value", np.ones(n, np.float32) if scale is None else np.asarray(scale, np.float32))
+    me.attributes["k"].data.foreach_set("value", np.asarray(kinds, np.int32)); me.attributes["s"].data.foreach_set("value", np.ones(n, np.float32) if scale is None else np.asarray(scale if np.ndim(scale) == 1 else scale[0], np.float32))
     col = bpy.data.collections.new("protos")
     for i, o in enumerate(protos):
         o.name = f"p{i:03d}"
@@ -67,6 +67,7 @@ def instances(pos, rot, kinds, protos, f0=0, scale=None):
         f = max(0, min(F - 1, sc.frame_current - f0)); e = min(F - 1, f + 1); a = me.attributes
         dp = pos[e] - pos[f]; bad = np.abs(dp).max(1) > 5; dp = np.where(bad[:, None], 0, dp)
         for k, q in (("p", pos[f]), ("dp", dp), ("r", rot[f]), ("dr", rot[e] - rot[f])): a[k].data.foreach_set("vector", np.ascontiguousarray(q, np.float32).ravel())
+        if scale is not None and np.ndim(scale) == 2: a["s"].data.foreach_set("value", np.ascontiguousarray(scale[f], np.float32))
         a["f"].data.foreach_set("value", np.full(n, sc.frame_current, np.float32)); me.update(); me.update_tag()
     HOOKS.append(upd); return ob
 

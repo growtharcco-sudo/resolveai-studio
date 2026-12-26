@@ -39,4 +39,7 @@ Rotate industries and series. Examples are typical examples, never real clients.
 - [used 034] 3D: Mumbai's dabbawalas, 200,000 lunchboxes a day (Harvard), a code on every order.
 - [used 035] 3D: Oakhurst Dairy's missing comma, $5 million (2018), "transport as applicable" on a quotation.
 - [used 036] 3D: Knight Capital, one of eight servers missed, $460 million (SEC), the salesman with the old price list.
+- [used 037] 3D: bombers with bullet holes, "where would you add armour?" (Wald; AMS says the armour advice is legend), customers who left silently.
+- [used 038] 3D: France's 341 trains too wide for 1,300 platforms (2014), stock sheet says 40, shelf has 31.
+- [used 039] 3D: Hoover UK's free flights offer (1992), 20% off with a 15% margin.
 - 3D, next: a wrong checkbox on a confusing bank screen sent about $900 million by mistake (verify first).
