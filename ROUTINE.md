@@ -189,6 +189,7 @@ objects, domino rows that hit on chosen frames, 3D chat bubbles), `r3d/ui.py` (c
 A finished render is saved in the branch `renders`, one folder per Reel. Watch it fully, show the owner, queue only after a yes.
 `r3d/space.py` (planets, spacecraft, fire) and `r3d/sea.py` (water, canal, container ships, digger) are ready-made worlds.
 `r3d/planes.py` (bomber, airliner, sea of clouds, growing smoke) and `r3d/rail.py` (train, track, platforms, station house, sparks) are ready-made worlds.
+Signs and price boards stay out of the caption band (about 68 to 78 percent down the frame). Use dark text on white or yellow signs; white on red loses contrast under the lights.
 Famous stories can be partly legend: check a serious source first, and say in the caption which part is not proven.
 `r3d/town.py` (lunchboxes, dabbawalas, streets, bicycles, clocks), `r3d/farm.py` (hills, cows, barn, milk trucks, giant comma) and `r3d/servers.py` (robots with faces, flying slips, coins, neon hall) are too.
 Slips or notes that fly must leave the face or main object visible: use `split` and `side` in `fountain()`.

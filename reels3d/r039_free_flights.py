@@ -57,7 +57,7 @@ def scale(n):
         bake(e, n, lambda f: dict(loc=(s * 2.45 * math.cos(A(f)), .8, 5.25 - s * 2.45 * math.sin(A(f))), rot=(0, .03 * math.sin(f * .2 + s) + .08 * bounce((f - 60) / FPS, .2) * (f > 60), 0))); return e
     L, R = pan(-1), pan(1); v = vacuum(.50); v.parent = L; v.location = (0, 0, -2.66); v.rotation_euler = (0, 0, .35)
     for i, (c, h) in enumerate((("#2E7BE0", 48), ("#F2A01E", 55))): j = jet(.27, c); j.parent = R; bake(j, n, lambda f, i=i, h=h: dict(loc=(mix(4.5, -.05 + .1 * i, out((f - h + 16) / 16, 2)), -.1 + .2 * i, mix(3.2, -2.42 + .55 * i, out((f - h + 16) / 16, 2))), rot=(0, 0, 1.2 - 2.0 * i * .5), scale=.27 if f > h - 16 else .001))
-    for t, x, z, h, c in (("£100", -1.55, 1.15, 26, "#F4F6FF"), ("£600", 1.55, .85, 66, "#FF2E3A")): p = plate(t, 2.1, .95, c, "#14161F" if c != "#FF2E3A" else "#FFFFFF", .66); bake(p, n, lambda f, x=x, z=z, h=h: dict(loc=(x, -1.6, z), scale=max(.001, back((f - h) / 8)) * (1 + .1 * math.exp(-max(0, f - h - 8) / 6))))
+    for t, x, z, h, c in (("£100", -1.35, 6.35, 26, "#F4F6FF"), ("£600", 1.35, 6.35, 66, "#FFC21A")): p = plate(t, 2.1, .95, c, "#14161F" if c != "#FF2E3A" else "#FFFFFF", .66); bake(p, n, lambda f, x=x, z=z, h=h: dict(loc=(x, -1.6, z), rot=(.24, 0, 0), scale=max(.001, back((f - h) / 8)) * (1 + .1 * math.exp(-max(0, f - h - 8) / 6))))
     three(1.35, 0, 3.4); area((0, -7, 6), (0, 0, 3.4), 340, 3); c = camera(30, 5); fly(c, n, lambda f: (mix(-2.4, 1.2, smooth(f / n)), mix(-11.2, -10.4, smooth(f / n)), mix(4.4, 3.6, smooth(f / n))), lambda f: (0, 0, 3.25), focus=lambda f: 11.2, roll=lambda f: mix(-.04, .02, f / n), shake=.001)
 
 
