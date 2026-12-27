@@ -1,2 +1,2 @@
 039_free_flights
-run 23
+run 24
